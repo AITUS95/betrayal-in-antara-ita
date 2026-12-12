@@ -1,0 +1,83 @@
+{
+ "_titoli": "Pagina-titolo gotica 'Chapter Two' (fotogrammi 0-4 circa, in dissolvenza con la prima didascalia), non toccata.",
+ "_note": "id 14-19 ('William!', 'Oh, Willy!') lasciati invariati: identici in italiano. id 41 e 42-44 sono duplicati/non testo. clean.png: regione pagina sinistra sostituita con il fotogramma 31 (pagina vuota) perché la mediana conteneva il testo dell'ultima didascalia. 'frames' espliciti (semantica 'fixed') su id 21, 22, 40: elimina alfa spurie e copre la dissolvenza finale.",
+ "2": {
+  "it": "erminata la\ncavalcata quotidiana, il mattino dopo Lord Nathan Escobar rientrò a casa.",
+  "keep": [
+   [
+    72,
+    66,
+    107,
+    103
+   ]
+  ],
+  "tbox": [
+   55,
+   91,
+   226,
+   170
+  ],
+  "align": "left",
+  "valign": "top",
+  "indent": 53
+ },
+ "8": "\"Striglialo e assicurati che beva molta acqua fresca. E tienilo lontano dagli altri cavalli!\"",
+ "7": "\"Sì, vostra grazia.\"",
+ "9": "\"Non voglio che anche Zephyr si prenda questa dannata malattia che affligge le mie scuderie.\"",
+ "20": "\"Allora, andiamo o vuoi startene lì a fantasticare come un allocco tutto il giorno?\"",
+ "21": {
+  "it": "William la fissò con aria assente, poi si riscosse dalle sue fantasticherie...",
+  "frames": {
+   "21": 1.0
+  }
+ },
+ "22": {
+  "it": "e uscì a grandi passi dalla porta, lasciando che Kaelyn e Aren lo seguissero.",
+  "frames": {
+   "22": 1.0
+  }
+ },
+ "24": "\"Ticoro? Pensavo di dover conoscere il tuo mago di corte...\"",
+ "26": "\"Tutti i cavalli tranne Zephyr hanno preso la malattia. Dobbiamo andare a Ticoro a piedi.\"",
+ "29": "\"Sì. Ti porterò da Finch prima di partire per Ticoro. Anche con il ritardo, dovrei arrivare comunque prima del Consorte.\"",
+ "30": "\"Tuo padre --\"",
+ "32": "\"-- non mi ha mai proibito di andare. Sento di doverlo a Gregor --\"",
+ "33": "\"-- e vuoi dimostrare a tuo padre che vali più di un semplice messaggero di lusso.\"",
+ "34": "\"Non ricordo di aver invitato nessuno.\"",
+ "35": "\"Ma voi mi avete salvata da quegli uomini malvagi, tanto malvagi! Mi avete salvata da un destino peggiore della morte!\"",
+ "37": "\"Davvero, sei venuto in mio aiuto. Mi sembra giusto restarti vicina, nel caso possa ricambiare il favore.\"",
+ "38": "\"Siete troppo gentile, mio signore.\"",
+ "39": "\"Be', uhm. D'accordo. Immagino che tu possa venire a cucinare... ma tieni per te i tuoi commenti, intesi?\"",
+ "40": {
+  "it": "L'inchino esagerato di Kaelyn passò inosservato a William, che si allontanò deciso da casa sua.",
+  "pitch": 18,
+  "frames": {
+   "35": 1.0,
+   "36": 1.0,
+   "37": 1.0,
+   "38": 1.0,
+   "39": 1.0,
+   "40": 1.0,
+   "41": 1.0,
+   "42": 1.0,
+   "43": 1.0,
+   "44": 1.0,
+   "45": 1.0,
+   "46": 1.0,
+   "47": 1.0,
+   "48": 1.0,
+   "49": 1.0,
+   "50": 1.0,
+   "51": 1.0,
+   "52": 1.0,
+   "53": 1.0,
+   "54": 1.0,
+   "55": 1.0,
+   "56": 1.0,
+   "57": 1.0,
+   "58": 1.0,
+   "59": 1.0,
+   "60": 1.0
+  }
+ }
+}

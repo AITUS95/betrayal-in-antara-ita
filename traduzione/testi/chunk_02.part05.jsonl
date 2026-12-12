@@ -1,0 +1,70 @@
+{"id": "10300:21", "it": " Attrazione"}
+{"id": "10300:22", "it": " Nessuno"}
+{"id": "10300:23", "it": " Avvelenato"}
+{"id": "10300:24", "it": " Ammazzaspettri"}
+{"id": "10300:25", "it": "@ controllò lo zaino, scoraggiat$.  \"Non credo di poter portare nient'altro.\""}
+{"id": "10300:26", "it": "@ arrossì mentre svuotava il borsellino.  \"Mi dispiace\", disse, restituendo la merce al mercante.  \"Pare che non abbia abbastanza denaro.\""}
+{"id": "10300:27", "it": "L'oggetto non ha prodotto alcun effetto."}
+{"id": "10300:28", "it": "@ controllò lo zaino, scoraggiat$.  \"Non credo di poter portare altro.\""}
+{"id": "10300:29", "it": "Non c'è abbastanza spazio."}
+{"id": "10300:30", "it": "@ ci armeggiò per un po', ma per # era così scomodo e innaturale che alla fine ci rinunciò."}
+{"id": "10300:31", "it": "No"}
+{"id": "10300:32", "it": "Fai clic qui per accedere all'inventario secondario attuale."}
+{"id": "10300:33", "it": "Fai clic qui per accedere alle scorte di cibo e denaro del gruppo.  Al momento il gruppo ha cibo per %d giorni e %d burlas."}
+{"id": "10300:34", "it": "%d burlas"}
+{"id": "10300:35", "it": "Il calderaio esaminò l'oggetto.  \"Posso ripararlo per %d burlas.\"\r\n\r\nAccettare?"}
+{"id": "10300:36", "it": "Il mercante lo esaminò con occhio critico.  \"Vi do %d burlas per questo oggetto: %s.\"\r\n\r\nVenderlo?"}
+{"id": "10300:37", "it": "@ diede un'altra occhiata e decise che preferiva non perderlo di vista."}
+{"id": "10300:38", "it": "\r\nSpeciale: tutte le frecce scoccate diventano frecce infuocate."}
+{"id": "10300:39", "it": "\r\nSpeciale: consente due tiri per ogni uso."}
+{"id": "10300:40", "it": "\r\nCariche: %d"}
+{"id": "10300:41", "it": "Fai clic qui per usare nel mondo l'oggetto selezionato dell'inventario."}
+{"id": "10300:42", "it": "Sì"}
+{"id": "10400:0", "it": "Fai clic qui per annullare le modifiche e uscire dall'interfaccia delle abilità."}
+{"id": "10400:1", "it": "Fai clic qui per confermare le modifiche e uscire dall'interfaccia delle abilità."}
+{"id": "10400:2", "it": "Valore attuale:  %d su %d"}
+{"id": "10400:3", "it": "Equilibra: divide il tempo in parti uguali tra tutte le abilità selezionate."}
+{"id": "10400:4", "it": "Abilità con l'arco; influisce sulla probabilità di un personaggio di colpire il bersaglio a distanza in combattimento.  Gli incantatori non hanno questa abilità."}
+{"id": "10400:5", "it": "Tiro con l'arco"}
+{"id": "10400:6", "it": "Un effetto che coinvolge più di un bersaglio, di solito in un'area circolare."}
+{"id": "10400:7", "it": "Area"}
+{"id": "10400:8", "it": "Capacità di valutare un avversario; influisce sulla probabilità di un personaggio di scoprire le statistiche, le condizioni e/o le debolezze di un nemico in combattimento."}
+{"id": "10400:9", "it": "Valutazione"}
+{"id": "10400:10", "it": "Altera lo stato di un bersaglio o gli conferisce una condizione."}
+{"id": "10400:11", "it": "Causa"}
+{"id": "10400:12", "it": "Persuasione, influenza e dominio sugli altri."}
+{"id": "10400:13", "it": "Fascino"}
+{"id": "10400:14", "it": "Neve, ghiaccio e basse temperature."}
+{"id": "10400:15", "it": "Freddo"}
+{"id": "10400:16", "it": "Genera spontaneamente una sostanza o un effetto."}
+{"id": "10400:17", "it": "Creare"}
+{"id": "10400:18", "it": "Danni fisici o ferite."}
+{"id": "10400:19", "it": "Danno"}
+{"id": "10400:20", "it": "Capacità di difendersi, schivare e parare; influisce sulla probabilità di un personaggio di evitare i colpi in combattimento."}
+{"id": "10400:21", "it": "Difesa"}
+{"id": "10400:22", "it": "Rivela oggetti, condizioni o effetti che altrimenti resterebbero nascosti."}
+{"id": "10400:23", "it": "Rilevare"}
+{"id": "10400:24", "it": "Fulmini ed elettricità."}
+{"id": "10400:25", "it": "Elettricità"}
+{"id": "10400:26", "it": "Fiamme, calore e alte temperature."}
+{"id": "10400:27", "it": "Fuoco"}
+{"id": "10400:28", "it": "Comprensione delle probabilità, capacità di bluffare; influisce sulla probabilità di un personaggio di vincere al gioco d'azzardo."}
+{"id": "10400:29", "it": "Gioco d'azzardo"}
+{"id": "10400:30", "it": "Capacità di negoziare; influisce sulla probabilità di un personaggio di ottenere un prezzo migliore quando compra o vende merci."}
+{"id": "10400:31", "it": "Contrattazione"}
+{"id": "10400:32", "it": "Illuminazione, visibilità e luminosità."}
+{"id": "10400:33", "it": "Luce"}
+{"id": "10400:34", "it": "Influisce sulla probabilità di un personaggio di disinnescare trappole e di usare i grimaldelli per aprire forzieri chiusi a chiave."}
+{"id": "10400:35", "it": "Scasso"}
+{"id": "10400:36", "it": "L'ampio spettro delle forze arcane."}
+{"id": "10400:37", "it": "Magia"}
+{"id": "10400:38", "it": "Abilità offensiva con armi da mischia; influisce sulla probabilità di un personaggio di colpire un avversario in combattimento."}
+{"id": "10400:39", "it": "Mischia"}
+{"id": "10400:40", "it": "Capacità di pescare nei fiumi e di estrarre minerali preziosi dalla terra."}
+{"id": "10400:41", "it": "Raccolta"}
+{"id": "10400:42", "it": "Moto, velocità e manovrabilità."}
+{"id": "10400:43", "it": "Movimento"}
+{"id": "10400:44", "it": "Gas, veleni e tossine nocivi per le creature viventi."}
+{"id": "10400:45", "it": "Veleno"}
+{"id": "10400:46", "it": "Agisce su un bersaglio oltre la portata fisica dell'incantatore."}
+{"id": "10400:48", "it": "Dissolve o elimina un effetto, una sostanza o una condizione."}

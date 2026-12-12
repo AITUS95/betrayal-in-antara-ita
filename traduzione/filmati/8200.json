@@ -1,0 +1,120 @@
+{
+ "_titoli": "Pagina-titolo gotica 'Chapter Eight' (pagina destra) nei fotogrammi 0-5 (in dissolvenza 2-5): non toccata.",
+ "9": {
+  "it": "utte le Ombre",
+  "keep": [
+   [
+    58,
+    236,
+    93,
+    274
+   ]
+  ],
+  "tbox": [
+   97,
+   256,
+   230,
+   272
+  ],
+  "align": "left",
+  "valign": "top",
+  "indent": 0
+ },
+ "11": {
+  "it": "erano maghi potenti, scelti uno a uno per proteggere l'Imperatore.",
+  "align": "center"
+ },
+ "13": "Prendevano il loro compito molto sul serio, così quando il Capitano della Guardia disse loro che teneva dei sospetti in custodia,",
+ "14": {
+  "it": "le Ombre arrivarono.",
+  "align": "center"
+ },
+ "15": {
+  "it": "Le Ombre non dissero nulla,",
+  "align": "center"
+ },
+ "17": "ma William, Aren e Kaelyn capirono e aprirono loro le proprie menti.",
+ "16": "Le Ombre non erano né gentili, né crudeli o brutali. Erano dirette. Ed efficienti.",
+ "18": {
+  "it": "\"La testa mi rimbomba come un tamburo farrrl.\"",
+  "align": "center"
+ },
+ "22": "\"L'ultima volta che stavo così male, almeno la notte prima me l'ero goduta.\"",
+ "23": "\"Se sottoporsi volontariamente a un'ispezione è così, meno male che non avevo niente da nascondere.\"",
+ "24": "\"Be', almeno questa cella ha più classe. Si vede che stiamo salendo di rango.\"",
+ "27": "\"Quello che voglio sapere è come lo Spettro sia entrato nel palazzo.",
+ "29": "Questo posto è pieno di allarmi, protezioni e incantesimi difensivi... una creatura eterea come quella avrebbe dovuto farli scattare tutti.\"",
+ "28": "\"Non guardare me. Non ho mai notato niente di strano nel Consorte. D'altra parte, non è che stessi guardando davvero. Sto imparando strada facendo, ricordi?\"",
+ "32": "\"Voi verrete con me.\"",
+ "34": "\"Dove ci portate adesso?\"",
+ "35": "\"Silenzio!\"",
+ "36": "\"Vi riceverà là dentro. Badate a come parlate.\"",
+ "38": {
+  "it": "I tre compagni rimasero sbalorditi nel trovarsi faccia a faccia con l'Imperatore in persona. Si ricomposero quanto bastava per inginocchiarsi come prescriveva l'etichetta.",
+  "pitch": 17,
+  "tbox": [
+   44,
+   236,
+   404,
+   305
+  ],
+  "valign": "bottom",
+  "align": "center"
+ },
+ "39": {
+  "it": "\"Secondo i miei consiglieri, il Consorte aveva dentro di sé una specie di scudo riflettente, che teneva una bolla di mana attorno a questo...",
+  "mbox": [
+   48,
+   252,
+   400,
+   305
+  ],
+  "pitch": 17,
+  "tbox": [
+   44,
+   250,
+   404,
+   305
+  ],
+  "valign": "bottom",
+  "align": "center"
+ },
+ "40": {
+  "it": "Spettro, alimentandolo e celandolo. Non avevano mai visto nulla di simile. Almeno ora sappiamo perché il Consorte è stato rapito.",
+  "mbox": [
+   48,
+   252,
+   400,
+   305
+  ],
+  "pitch": 17,
+  "tbox": [
+   44,
+   250,
+   404,
+   305
+  ],
+  "valign": "bottom",
+  "align": "center"
+ },
+ "41": {
+  "it": "Le vostre proteste d'innocenza suonano sincere. Mi dicono però che uno di voi ha già visto queste... cose... in passato. Raccontatemi.\"",
+  "mbox": [
+   48,
+   252,
+   400,
+   305
+  ],
+  "pitch": 17,
+  "tbox": [
+   44,
+   250,
+   404,
+   305
+  ],
+  "valign": "bottom",
+  "align": "center"
+ },
+ "43": "Kaelyn raccontò la sua esperienza nei boschi con gli Spettri. L'Imperatore ascoltò attentamente, chiedendo dettagli e cercando altre informazioni.",
+ "_note": "clean.png: zona dell'immagine a destra resa piatta (originale in clean_orig.png) per evitare fantasmi."
+}

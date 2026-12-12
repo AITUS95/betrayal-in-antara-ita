@@ -1,0 +1,77 @@
+{"id": "11100:0", "it": "Pulsante Riposo: %s il riposo"}
+{"id": "11100:1", "it": "avvia"}
+{"id": "11100:2", "it": "ferma"}
+{"id": "11100:3", "it": "Non potendo pagare un altro giorno, il gruppo se ne andò."}
+{"id": "11100:4", "it": "Il locandiere sorrise al gruppo.  \"Le stanze costano %d burlas al giorno, da pagare in anticipo.\"\r\n\r\n@ controllò il borsellino e scosse la testa.  \"A quanto pare stanotte si dorme di nuovo sotto le stelle.\""}
+{"id": "11100:5", "it": "Il locandiere accolse calorosamente il gruppo.  \"Spero che abbiate dormito bene!  Vi fermate anche stanotte, allora?\""}
+{"id": "11100:6", "it": "Il locandiere mostrò loro cosa c'era di libero.  \"Le migliori dell'Impero, ve lo assicuro.  %d burlas a notte per tutti voi, e il prezzo è giusto quanto Kor è saggio.  Volete che vi sistemi?\""}
+{"id": "11100:7", "it": "Ripara automaticamente l'equipaggiamento danneggiato prima di riposare."}
+{"id": "11100:8", "it": "Autoriparazione"}
+{"id": "11100:9", "it": "Ore di riposo: premi il pulsante su o giù per impostare quante ore riposerà il gruppo (fino a 24)."}
+{"id": "11100:10", "it": "Ore di riposo"}
+{"id": "11100:11", "it": "Ore per %s:"}
+{"id": "11100:12", "it": "guarire"}
+{"id": "11100:13", "it": "ristorarsi"}
+{"id": "11100:14", "it": "%d di %d"}
+{"id": "11100:15", "it": "Meridiana: l'ombra dello gnomone sulla meridiana indica l'ora attuale.  L'ombra rossa indica quando il gruppo si sveglierà.  Si può impostare con il selettore o con le gemme attorno alla meridiana.  Un doppio clic su una gemma avvia l'orologio, e il gruppo riposa finché l'ombra non punta a quella gemma."}
+{"id": "11200:0", "it": "Cambiare il tipo di questa annotazione?"}
+{"id": "11200:1", "it": "Forziere."}
+{"id": "11200:2", "it": "Forziere"}
+{"id": "11200:3", "it": "Perla %s"}
+{"id": "11200:4", "it": "Questo è un forziere %s."}
+{"id": "11200:6", "it": "Leva %s"}
+{"id": "11200:9", "it": "Ingresso sotterraneo."}
+{"id": "11200:10", "it": "Ingresso"}
+{"id": "11200:11", "it": "Cancellare questa annotazione?"}
+{"id": "11200:12", "it": "Gomma: per rimuovere un'annotazione, fai clic su questo pulsante mentre una nota è selezionata, trascina una nota su questo pulsante, oppure trascina questo pulsante sulla nota."}
+{"id": "11200:13", "it": "Esci: chiudi la mappa."}
+{"id": "11200:14", "it": "Pulsante filtro %s"}
+{"id": "11200:15", "it": "Filtro"}
+{"id": "11200:16", "it": "Questa è una locanda o una taverna."}
+{"id": "11200:18", "it": "Spiacenti, questa parte della mappa non può contenere altre annotazioni.  Rimuovine qualcuna prima di aggiungerne altre."}
+{"id": "11200:19", "it": "Blocco cassetto: fai clic per bloccare il cassetto aperto, o per sbloccarlo se è già bloccato."}
+{"id": "11200:20", "it": "Cambia vista: passa dalla vista locale a quella del mondo e viceversa."}
+{"id": "11200:21", "it": "Qui ci sono più annotazioni."}
+{"id": "11200:22", "it": "Qui ci sono diverse annotazioni.  Fai clic per vedere l'elenco completo."}
+{"id": "11200:23", "it": "Timbro annotazione %s"}
+{"id": "11200:24", "it": "Annotazione"}
+{"id": "11200:27", "it": "Qui c'è qualcosa di interessante."}
+{"id": "11200:28", "it": "Altro"}
+{"id": "11200:29", "it": "Sacco."}
+{"id": "11200:31", "it": "Questo è un sacco."}
+{"id": "11200:32", "it": "Negozio."}
+{"id": "11200:33", "it": "Negozio"}
+{"id": "11200:34", "it": "Tempio."}
+{"id": "11200:35", "it": "Tempio"}
+{"id": "11200:36", "it": "Ingrandisci: guarda la zona più da vicino."}
+{"id": "11200:37", "it": "Riduci: guarda la zona da più lontano."}
+{"id": "11510:0", "it": "La capitale di Pianda conservava ancora il suo fascino campagnolo.  Tra gli edifici bassi e gli spazi aperti, gente sorridente sbrigava le proprie faccende senza alcuna fretta."}
+{"id": "11510:1", "it": "Tenuta Escobar: la dimora della famiglia di William da generazioni e sede dell'autorità del governatore."}
+{"id": "11510:2", "it": "L'Alcova dello Scrivano: la cartoleria più rispettata della provincia."}
+{"id": "11510:3", "it": "Il Dono di Bandera: così chiamata da una celebre storia dei giullari, la locanda, nota per l'allegria e per la birra ancora migliore, era uno dei ritrovi preferiti di William."}
+{"id": "11510:4", "it": "L'Incudine: l'edificio non aveva insegna, ma il tintinnio squillante del metallo sul metallo lo annunciava come una forgia più chiaramente di qualsiasi tavola di legno."}
+{"id": "11520:0", "it": "Le leggende parlavano di strade lastricate d'oro.  Anche se nessuna moneta adornava l'acciottolato, gli edifici di marmo e la gente elegante testimoniavano la leggendaria ricchezza della città."}
+{"id": "11520:1", "it": "Accademia di Pernath: il più antico e vasto deposito di sapere dell'Impero, l'Accademia ospitava studiosi da tutto Ramar."}
+{"id": "11520:2", "it": "Difensori dell'Impero: un imponente emporio che da generazioni ha la fama di trattare solo il miglior equipaggiamento protettivo."}
+{"id": "11520:3", "it": "Da Bailey: la discrezione era la parola d'ordine da Bailey, dove separé appartati e stanze sicure garantivano a mercanti e politici un po' di riservatezza."}
+{"id": "11520:4", "it": "Maxwell: il più antico istituto finanziario del centro economico di Antara.  Tutte le grandi Casate nobili davano del tu a Maxwell, i cui possedimenti si estendevano per tutto l'Impero."}
+{"id": "11530:0", "it": "Tozzi edifici appollaiati su palafitte affondavano nel terreno paludoso di Ganath, dove la gente si era ricavata una casa dalla palude.  La cittadina, umida e fangosa, sembrava fatta apposta per il carattere rozzo e testardo dei Ghan."}
+{"id": "11530:1", "it": "La Sputacchiera di Perla: l'enorme locanda poggiava su robusti piloni e offriva un rifugio all'asciutto.  Le risate fragorose che venivano da dentro promettevano allegria e, forse, buon cibo."}
+{"id": "11530:2", "it": "Lama in Spalla: una provincia brulicante di mercenari garantiva un commercio costante di armi-- abbastanza costante da permettere a un mercante di spade di crescere e prosperare."}
+{"id": "11540:0", "it": "Dopo la devastazione di Chuno, Grandeur era divenuta il centro del governo chunese.  I progettisti si erano sforzati di ampliare la città in armonia con la natura invece che in conflitto con essa, creando un rifugio costiero organico e pacifico."}
+{"id": "11540:1", "it": "Tempio di Senaedrin: le sacerdotesse di Senaedrin sono state al centro della vita chunese fin dal disastro della Desolazione, diventando l'anima attorno a cui Chuno è stata ricostruita."}
+{"id": "11540:2", "it": "Arcana: data la vicinanza della Desolazione, questa bottega non aveva difficoltà a tenersi ben fornita di oggetti insoliti e curiosità.\r\n"}
+{"id": "11540:3", "it": "Locanda sul Mare: spesso i viaggiatori sceglievano la via settentrionale attraverso Chuno solo per potersi fermare in questo idilliaco rifugio sul mare."}
+{"id": "11550:0", "it": "Il crocevia del commercio piandano brulicava di mercanti, artigiani, viaggiatori e contadini che si muovevano indaffarati-- ma sempre con un cenno e un sorriso cordiale per chi passava."}
+{"id": "11550:1", "it": "Mercato: il fulcro di gran parte della vita della città; le botteghe e le bancarelle all'aperto riempivano l'aria di suoni e profumi per attirare la gente."}
+{"id": "11550:2", "it": "Seconda Pelle: sebbene l'armeria fosse specializzata in lavori in cuoio, a volte teneva anche articoli di altro genere."}
+{"id": "11550:3", "it": "Importazioni Impareggiabili: una vertiginosa tavolozza di aromi avvolgeva la bottega, dove spezie esotiche da tutto Ramar stuzzicavano i passanti."}
+{"id": "11550:4", "it": "Locanda Pascoli più Verdi: il flusso continuo di viaggiatori a Midova rendeva i posti letto preziosissimi.  Le camerate comuni, più che le stanze private, erano la norma."}
+{"id": "11550:5", "it": "Finanziere Cittadino: con la quantità di denaro che passava di mano a Midova, non sorprendeva certo trovare un banchiere di Burlen che offriva i suoi servigi."}
+{"id": "11560:0", "it": "In molte città i quartieri del porto avevano una pessima reputazione.  Nathby non era NIENT'ALTRO che un quartiere del porto.  L'intera città avrebbe avuto bisogno di una mano di vernice-- e di un bagno."}
+{"id": "11560:1", "it": "Il Lupo di Mare: pur sorgendo ben lontano dall'acqua, le assi di legno della taverna non sfuggivano ai danni dell'aria salmastra."}
+{"id": "11560:2", "it": "Cianfrusaglie: la bottega malandata, che offriva scarti e articoli vari di dubbio valore, era senza dubbio la boutique più raffinata di Nathby."}
+{"id": "11560:3", "it": "Il Bacio della Sirena: molti marinai avevano passato la notte nelle minuscole stanze di questa locanda.  Molti di più ci avevano passato un'ora."}
+{"id": "11560:4", "it": "Recuperi di Arnold: perlustrando i moli in cerca di armi perdute, scudi arrugginiti e qualche oggetto ripescato dalle navi affondate, il proprietario sbarcava il lunario rivendendo ad altri i suoi ritrovamenti."}
+{"id": "11560:5", "it": "Cantiere navale: grazie alle recenti scorrerie dei pirati e alla fine dello sciopero dei trasporti marittimi, il cantiere era diventato il luogo più frenetico della città."}
+{"id": "11560:6", "it": "La Fanciulla Vogliosa: i clienti venivano in questa taverna per molte ragioni, nessuna delle quali riguardava il cibo o le bevande."}

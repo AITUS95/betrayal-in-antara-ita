@@ -1,0 +1,173 @@
+{
+ "0": "\"Sarò io la seconda. Non posso chiedere a un altro un sacrificio che io stessa non farei. Sono una Sheffield. Sono la figlia di mio padre.\"",
+ "1": "\"Lo sei davvero, piccola mia. E ti voglio bene con tutto il cuore.\"",
+ "2": {
+  "it": "\"Oh, padre...\nAnch'io vi voglio bene.\"",
+  "tbox": [
+   48,
+   89,
+   228,
+   200
+  ],
+  "align": "center",
+  "indent": 0
+ },
+ "6": {
+  "it": "\"L'Imperatore saprà soltanto che avete compiuto il sacrificio estremo per sua figlia, per il Principe di Chailan e per il bene dell'Impero. Lo giuro.\"",
+  "pitch": 17
+ },
+ "7": "\"Lo direte a Jason... e a mia moglie?\"",
+ "8": "\"Glielo dirò.\"",
+ "9": "\"Bene, allora. Procediamo.\"",
+ "15": {
+  "it": "La forma dello Spettro\nturbinò mentre",
+  "tbox": [
+   48,
+   89,
+   228,
+   200
+  ],
+  "align": "center",
+  "indent": 0,
+  "frames": {
+   "10": 1.0,
+   "11": 1.0,
+   "12": 1.0,
+   "13": 1.0,
+   "14": 1.0,
+   "15": 1.0,
+   "16": 1.0,
+   "17": 1.0,
+   "18": 1.0,
+   "19": 1.0,
+   "20": 1.0,
+   "21": 1.0,
+   "22": 1.0,
+   "23": 1.0,
+   "24": 1.0,
+   "25": 1.0
+  },
+  "_note": "frames ridotti a 10-25 per evitare fantasmi nei fotogrammi 32-33"
+ },
+ "22": "liberava le anime della Figlia-erede e del Consorte. Le due sfere di luce rimasero sospese per un istante,",
+ "20": "poi sfrecciarono verso ovest attraverso la roccia, in direzione del Palazzo.",
+ "21": {
+  "it": "\"Ho fatto quanto pattuito.\"",
+  "tbox": [
+   48,
+   89,
+   228,
+   200
+  ],
+  "align": "center",
+  "indent": 0
+ },
+ "25": "\"Agirà in fretta e senza dolore. Ho... aggiunto della menta, per togliere il sapore amaro.\"",
+ "26": "\"Grazie.\"",
+ "28": "Libero dal suo vincolo, lo Spettro reclama le anime offerte spontaneamente dagli Sheffield.",
+ "29": {
+  "it": "\"Ricorda.\nMai più.\"",
+  "tbox": [
+   48,
+   89,
+   228,
+   200
+  ],
+  "align": "center",
+  "indent": 0
+ },
+ "34": {
+  "it": "\"Mai più.\"",
+  "tbox": [
+   48,
+   89,
+   228,
+   200
+  ],
+  "align": "center",
+  "indent": 0
+ },
+ "40": "Partito lo Spettro, nella stanza calò il silenzio, rotto solo dal crepitio della pergamena in fiamme.",
+ "51": "I tre amici rimasero insieme a contemplare la devastazione intorno a loro: la loro avventura era finalmente giunta al termine.",
+ "52": {
+  "it": "\"È finita.\"",
+  "tbox": [
+   48,
+   89,
+   228,
+   200
+  ],
+  "align": "center",
+  "indent": 0,
+  "frames": {
+   "62": 1.0,
+   "63": 1.0,
+   "64": 1.0,
+   "65": 1.0,
+   "66": 1.0,
+   "67": 1.0,
+   "68": 1.0,
+   "69": 1.0,
+   "70": 1.0,
+   "71": 1.0,
+   "72": 1.0,
+   "73": 1.0,
+   "74": 1.0,
+   "75": 0.5,
+   "92": 0.5,
+   "93": 0.5,
+   "94": 0.5,
+   "95": 0.5
+  }
+ },
+ "_note": "clean.png: pagina sinistra (x35-231, y40-269) sostituita con la pagina vuota del fotogramma 33 di 9030 (il fondo originale conteneva testo sbiadito).",
+ "56": {
+  "it": "\"È finita.\"",
+  "tbox": [
+   48,
+   89,
+   228,
+   200
+  ],
+  "align": "center",
+  "indent": 0,
+  "best": 84,
+  "frames": {
+   "75": 0.5,
+   "76": 1.0,
+   "77": 1.0,
+   "78": 1.0,
+   "79": 1.0,
+   "80": 1.0,
+   "81": 1.0,
+   "82": 1.0,
+   "83": 1.0,
+   "84": 1.0,
+   "85": 1.0,
+   "86": 1.0,
+   "87": 1.0,
+   "88": 1.0,
+   "89": 1.0,
+   "90": 1.0,
+   "91": 1.0,
+   "92": 0.5,
+   "93": 0.5,
+   "94": 0.5,
+   "95": 0.5,
+   "96": 0.5,
+   "97": 0.5,
+   "98": 0.5,
+   "99": 0.5,
+   "100": 0.5
+  },
+  "_note": "stessa frase di 52 durante la dissolvenza al nero: best/frames forzati"
+ },
+ "41": {
+  "it": "",
+  "_note": "frammento della tendina (wipe) di 40: solo cancellazione"
+ },
+ "46": {
+  "it": "",
+  "_note": "frammento della tendina (wipe) di 40: solo cancellazione"
+ }
+}

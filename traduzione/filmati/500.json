@@ -1,0 +1,65 @@
+{
+ "_titoli": "Pagina-titolo gotica 'Prologue' (scura, non gialla, non toccata): fotogrammi ~2-10, in dissolvenza con la didascalia 4.",
+ "4": {
+  "it": "remendo fu l'attacco, e del tutto immotivato. Capendo che era inutile resistere,",
+  "keep": [
+   [
+    72,
+    44,
+    114,
+    68
+   ],
+   [
+    72,
+    69,
+    105,
+    80
+   ]
+  ],
+  "tbox": [
+   57,
+   69,
+   196,
+   180
+  ],
+  "align": "left",
+  "indent": 54,
+  "frames": {
+   "6": 0.25,
+   "7": 0.4,
+   "8": 0.55,
+   "9": 0.7,
+   "10": 0.8,
+   "11": 0.9,
+   "12": 1.0,
+   "13": 1.0,
+   "14": 1.0
+  },
+  "_frames": "override: l'analisi trova la didascalia solo da 8 e il fit dell'alpha crea fantasmi nei fotogrammi 2-4 (pagina senza testo) ; aggiunti 5-11 (dissolvenza: altrimenti resta l'inglese)",
+  "alpha_manual": true
+ },
+ "7": "l'equipaggio abbandonò la nave alle fiamme voraci.",
+ "8": "L'equipaggio . . . e due passeggeri.",
+ "9": "Estranei spinti dal fato",
+ "10": "sulla stessa piccola scialuppa.",
+ "12": "Remando disperatamente verso la salvezza ....",
+ "13": "\"Ce la faremo.\"",
+ "16": "... e inseguiti da qualcosa",
+ "19": {
+  "it": "uscito da un incubo.",
+  "tbox": [
+   70,
+   89,
+   215,
+   104
+  ]
+ },
+ "20": {
+  "it": "",
+  "_n": "resto di 'out of a nightmare.' mentre la cornice che si ingrandisce lo copre: solo cancellato"
+ },
+ "21": {
+  "it": "",
+  "_n": "come 20"
+ }
+}

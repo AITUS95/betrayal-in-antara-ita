@@ -1,0 +1,184 @@
+{
+ "_note": "id 0,19,23,24 non testo; 30 dissolvenza. 'The Consort' qui è lo sposo (figura maschile): reso con 'il Consorte'. clean.png: pagina sinistra (x20-230, y20-265) sostituita con il fotogramma 25 (banda di testo y84-104 coperta con pergamena di y106-126): riduce i fantasmi.",
+ "1": {
+  "it": "\"Ah, William, eccoti qui.\"",
+  "frames": {
+   "0": 1.0
+  }
+ },
+ "2": {
+  "it": "\"William, ho parlato con Mastro Tessitore Binetti. La settimana prossima vorrei che ti accordassi con lui sul nostro contratto per il nuovo anno.",
+  "frames": {
+   "1": 1.0
+  }
+ },
+ "3": {
+  "it": "Poi ho bisogno che tu ispezioni l'operato del nostro amministratore a Balmestri. Cercami dopo la cerimonia e ne riparleremo.\"",
+  "frames": {
+   "2": 1.0
+  }
+ },
+ "4": {
+  "it": "\"Lo farò, padre.\"",
+  "frames": {
+   "3": 1.0
+  }
+ },
+ "5": {
+  "it": "\"Bene. Ah, Lord Verazza!\nVolevo proprio parlarvi di...\"",
+  "frames": {
+   "4": 1.0
+  }
+ },
+ "6": {
+  "it": "\"Pare che sarai parecchio impegnato.\"",
+  "frames": {
+   "5": 1.0
+  }
+ },
+ "7": {
+  "it": "\"Sì. Non ho avuto un attimo libero da quando sono tornato da Januli.\"",
+  "frames": {
+   "6": 1.0
+  }
+ },
+ "8": {
+  "it": "\"Chi è quello?\"",
+  "frames": {
+   "7": 1.0
+  }
+ },
+ "9": {
+  "it": "\"Jason Sheffield. O meglio, Lord Sheffield.",
+  "frames": {
+   "8": 1.0
+  }
+ },
+ "10": {
+  "it": "Ora è a capo della sua Casata. E se la cava molto meglio del previsto, a dire il vero.\"",
+  "frames": {
+   "9": 1.0
+  }
+ },
+ "11": {
+  "it": "\"Di certo l'aiuto economico dell'Imperatore è servito.\"",
+  "frames": {
+   "10": 1.0
+  }
+ },
+ "12": {
+  "it": "\"Jason si sente in debito con me perché non ho detto all'Imperatore del ruolo di Selana nel rapimento del Consorte.\"",
+  "frames": {
+   "11": 1.0
+  }
+ },
+ "13": {
+  "it": "\"Per essere il suo promesso sposo, sembri prendere piuttosto bene la morte di Selana.\"",
+  "frames": {
+   "12": 1.0
+  }
+ },
+ "14": {
+  "it": "\"Mi dispiace che non ci sia più, ma... be'... non volevo davvero sposarla. Era un accordo politico.",
+  "frames": {
+   "13": 1.0
+  }
+ },
+ "15": {
+  "it": "A conti fatti, ora la Casata Sheffield ci è probabilmente più fedele di quanto l'avrebbe resa il nostro matrimonio. Selana non era cattiva, cercava solo di proteggere la sua Casata. Solo che... non era la persona giusta per me.\"",
+  "frames": {
+   "14": 1.0
+  },
+  "align": "center",
+  "tbox": [
+   36,
+   221,
+   408,
+   306
+  ]
+ },
+ "16": {
+  "it": "\"No. Non lo era.\"",
+  "frames": {
+   "15": 1.0
+  }
+ },
+ "17": {
+  "it": "\"Bei posti.\"",
+  "frames": {
+   "16": 1.0
+  }
+ },
+ "18": {
+  "it": "\"Non conta cosa conosci, ma chi conosci.\"",
+  "frames": {
+   "17": 1.0
+  }
+ },
+ "20": {
+  "it": "Tutti si alzarono. Due colonne di soldati, sia Chailan sia antarani, marciarono",
+  "frames": {
+   "18": 1.0
+  }
+ },
+ "22": {
+  "it": "nella sala. Quando tutti furono entrati, levarono i loro",
+  "frames": {
+   "19": 1.0
+  }
+ },
+ "21": {
+  "it": "sottili stocchi gli uni verso gli altri, formando una serie di archi.",
+  "frames": {
+   "20": 1.0
+  }
+ },
+ "25": {
+  "it": "Il Consorte avanzò regale lungo la navata fino al palco. All'unisono, i soldati abbassarono le spade.",
+  "frames": {
+   "21": 1.0
+  }
+ },
+ "26": {
+  "it": "La Figlia-erede scivolò lungo la navata nei vivaci colori di Henne.",
+  "frames": {
+   "22": 1.0
+  }
+ },
+ "27": {
+  "it": "Gli sposi si salutarono formalmente e Fellich Marr salì sul palco.",
+  "frames": {
+   "23": 1.0
+  }
+ },
+ "28": {
+  "it": "In quanto Mano dei Figli di Henne, toccava a lui l'onore di celebrare la cerimonia che avrebbe unito due persone",
+  "frames": {
+   "24": 1.0
+  }
+ },
+ "29": {
+  "it": "e due nazioni.",
+  "frames": {
+   "25": 1.0
+  }
+ },
+ "31": {
+  "it": "Aren osservava affascinato lo svolgersi delle nozze imperiali. William,",
+  "over_pic": true
+ },
+ "32": {
+  "it": "che aveva altro per la testa,",
+  "over_pic": true
+ },
+ "33": {
+  "it": "perse il filo della cerimonia.",
+  "over_pic": true,
+  "tbox": [
+   46,
+   89,
+   178,
+   140
+  ]
+ }
+}

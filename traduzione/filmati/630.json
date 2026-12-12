@@ -1,0 +1,167 @@
+{
+ "_note": "0 = dissolvenza di 3; 1,2,4,7-12,14,16-19,21-23,27,32,33,41,42,45-47,49,53 non sono testo. clean.png: pagina sinistra sostituita con pergamena senza testo (mediana dei fotogrammi 7-37).",
+ "_titoli": "fotogrammi 0-3 circa: pagina-titolo gotica 'Epilogue' (non toccata)",
+ "3": {
+  "it": "rascorsero due mesi.",
+  "keep": [
+   [
+    146,
+    258,
+    186,
+    296
+   ]
+  ],
+  "tbox": [
+   189,
+   283,
+   400,
+   297
+  ],
+  "align": "left",
+  "indent": 0,
+  "over_pic": true
+ },
+ "5": {
+  "it": "La folla gremiva la Corte del Tabernacolo di Ticoro,",
+  "over_pic": true
+ },
+ "6": {
+  "it": "Venivano da ogni quartiere della città,",
+  "over_pic": true
+ },
+ "13": {
+  "it": "da ogni angolo dell'Impero e oltre. Nobili e popolani si mescolavano",
+  "over_pic": true
+ },
+ "15": {
+  "it": "fra loro, dimenticate per un giorno le differenze di ceto, levando insieme grida di gioia e scrutando impazienti la scalinata del Tabernacolo.",
+  "over_pic": true
+ },
+ "20": {
+  "it": "Le guardie d'onore stavano impettite sull'attenti, ma l'allegria era contagiosa e a tratti un sorriso incrinava il volto di pietra di un soldato. Del resto, non capitava tutti i giorni che la Figlia-erede dell'Impero si sposasse.",
+  "over_pic": true
+ },
+ "24": {
+  "it": "\"...Finch sarà un po' burbero, ma l'ho sempre trovato abbastanza simpatico.\"",
+  "over_pic": true,
+  "tbox": [
+   48,
+   262,
+   402,
+   304
+  ],
+  "align": "center",
+  "valign": "bottom",
+  "pitch": 15
+ },
+ "25": {
+  "it": "\"Già, ma tu non sei il suo apprendista.\"",
+  "over_pic": true
+ },
+ "26": {
+  "it": "\"Vuoi smetterla di agitarti? Mi rendi nervoso.\"",
+  "over_pic": true,
+  "frames": {
+   "20": 1.0,
+   "24": 0.5
+  }
+ },
+ "28": {
+  "it": "\"Scusa. La camicia mi pizzica.\"",
+  "over_pic": true
+ },
+ "29": {
+  "it": "\"Aren, quella camicia l'ha cucita uno dei migliori sarti dell'Impero.\"",
+  "over_pic": true,
+  "frames": {
+   "21": 1.0
+  }
+ },
+ "30": {
+  "it": "\"Lo so. Pizzica lo stesso.\"",
+  "over_pic": true
+ },
+ "31": {
+  "it": "\"Ah ah, eccovi qui.",
+  "over_pic": true,
+  "frames": {
+   "33": 1.0
+  }
+ },
+ "36": {
+  "it": "Siete in ritardo.",
+  "over_pic": true,
+  "tbox": [
+   70,
+   89,
+   230,
+   101
+  ],
+  "align": "center"
+ },
+ "37": {
+  "it": "Signori, vi andrebbe di scortarmi? Non starebbe bene che una dama entrasse da sola.\"",
+  "over_pic": true
+ },
+ "34": {
+  "it": "\"Puoi togliere il ragazzo dalla fattoria...\"",
+  "over_pic": true
+ },
+ "35": {
+  "it": "\"Non sono mai stato in una fattoria!\"",
+  "over_pic": true
+ },
+ "38": {
+  "it": "\"Aren, saresti così caro da pulire il mento a William?",
+  "over_pic": true
+ },
+ "39": {
+  "it": "\"È solo che... io...\"",
+  "over_pic": true
+ },
+ "40": {
+  "it": "Mi pare che stia sbavando.\"",
+  "over_pic": true
+ },
+ "43": {
+  "it": "\"È bello vederti, Kaelyn. Come ti tratta la vita a Palazzo?\"",
+  "over_pic": true
+ },
+ "44": {
+  "it": "\"È tutto un 'milady' di qua e 'milady' di là... mi dà la nausea.\"",
+  "over_pic": true
+ },
+ "48": {
+  "it": "\"Ah, il prezzo della gratitudine.\"",
+  "over_pic": true
+ },
+ "50": {
+  "it": "\"L'Imperatore era così grato che non potevo rifiutare il suo invito. A dire il vero, mi è piaciuto stare con la principessa: abbiamo molto in comune.\"",
+  "over_pic": true
+ },
+ "51": {
+  "it": "\"Oh, anche lei è testarda e ha la lingua tagliente?\"",
+  "over_pic": true
+ },
+ "52": {
+  "it": "\"Dici sempre cose così carine.\"",
+  "over_pic": true
+ },
+ "54": {
+  "it": "\"Quindi resterai a Palazzo per un po'?\"",
+  "over_pic": true
+ },
+ "55": {
+  "it": "\"No, l'Imperatore mi ha nominato suo diplomatico. Vuole che lo aiuti a migliorare i rapporti tra l'Impero e i Grrrlf. Presto tornerò a casa.\"",
+  "over_pic": true,
+  "tbox": [
+   60,
+   236,
+   392,
+   304
+  ],
+  "align": "center",
+  "valign": "center",
+  "pitch": 16
+ }
+}

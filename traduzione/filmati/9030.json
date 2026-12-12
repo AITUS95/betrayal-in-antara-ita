@@ -1,0 +1,192 @@
+{
+ "10": {
+  "it": "unque, ce l'hai?\"",
+  "keep": [
+   [
+    152,
+    258,
+    192,
+    296
+   ]
+  ],
+  "tbox": [
+   195,
+   283,
+   404,
+   298
+  ],
+  "align": "left",
+  "valign": "top",
+  "indent": 0
+ },
+ "15": "\"Credo di aver preso qualcosa.\"",
+ "13": {
+  "it": "Il varco dimensionale risucchiò\nil cavo attorcigliato di vapori.",
+  "mbox": [
+   126,
+   272,
+   324,
+   303
+  ],
+  "pitch": 17,
+  "keep": [
+   [
+    88,
+    246,
+    326,
+    272
+   ]
+  ]
+ },
+ "17": "Un silenzio inquietante riempì la stanza di presagi.",
+ "18": {
+  "it": "\"Che succede?\"",
+  "over_pic": false,
+  "tbox": [
+   48,
+   89,
+   228,
+   200
+  ],
+  "align": "center"
+ },
+ "20": {
+  "it": "\"Non lo so bene. Sento il filamento che sonda... che sonda...",
+  "over_pic": false,
+  "tbox": [
+   60,
+   89,
+   228,
+   200
+  ],
+  "align": "left"
+ },
+ "22": {
+  "it": "L'ho preso!\"",
+  "over_pic": false,
+  "tbox": [
+   48,
+   89,
+   228,
+   200
+  ],
+  "align": "center"
+ },
+ "23": {
+  "it": "\"Magnifico. È troppo tardi per ributtarlo indietro?\"",
+  "over_pic": false,
+  "tbox": [
+   48,
+   89,
+   228,
+   200
+  ],
+  "align": "center"
+ },
+ "24": {
+  "it": "\"Io... credo di aver bisogno d'aiuto!\"",
+  "over_pic": false,
+  "tbox": [
+   48,
+   89,
+   228,
+   200
+  ],
+  "align": "center"
+ },
+ "26": {
+  "it": "\"Cosa possiamo fare?\"",
+  "over_pic": false,
+  "tbox": [
+   48,
+   89,
+   228,
+   200
+  ],
+  "align": "center"
+ },
+ "29": {
+  "it": "\"Tirate!\"",
+  "over_pic": false,
+  "tbox": [
+   48,
+   89,
+   228,
+   200
+  ],
+  "align": "center"
+ },
+ "34": {
+  "it": "Tutti e quattro si lanciarono sul cavo magico, tirando con tutte le forze contro la furia all'altro capo.",
+  "over_pic": true,
+  "pitch": 17,
+  "tbox": [
+   42,
+   254,
+   404,
+   302
+  ],
+  "align": "center",
+  "valign": "bottom"
+ },
+ "39": "All'improvviso, senza preavviso...",
+ "45": "\"Ci sto lavorando!\"",
+ "46": "Una trave in fiamme piombò su William da dietro.",
+ "49": "Kaelyn si mosse in fretta.",
+ "50": {
+  "it": "\"Tutto bene?\"",
+  "over_pic": false,
+  "tbox": [
+   48,
+   89,
+   228,
+   200
+  ],
+  "align": "center"
+ },
+ "53": {
+  "it": "\"Sì... bel placcaggio. Ora direi che siamo pari.\"",
+  "over_pic": false,
+  "tbox": [
+   48,
+   89,
+   228,
+   200
+  ],
+  "align": "center"
+ },
+ "54": {
+  "it": "\"Eh no. Ora sei tu in debito con me.\"",
+  "over_pic": false,
+  "tbox": [
+   48,
+   89,
+   228,
+   200
+  ],
+  "align": "center"
+ },
+ "58": "\"Questa non me l'aspettavo!\"",
+ "_note": "clean.png modificato a mano: pagina sinistra (x40-231, y40-268) presa dal fotogramma 33 (pagina vuota), perche' il fondo pulito originale conteneva l'immagine a doppia pagina e generava fantasmi nelle didascalie a fumetto. Originale salvato in scratchpad. Inoltre la fascia x232-409, y250-285 presa dal fotogramma 34.",
+ "40": "\"Aren!\"",
+ "41": "\"William!!!\"",
+ "31": {
+  "it": "",
+  "mbox": [
+   82,
+   255,
+   373,
+   268
+  ],
+  "keep": [
+   [
+    258,
+    124,
+    316,
+    155
+   ]
+  ],
+  "over_pic": true,
+  "_note": "id 31 (rilevamento non-testo del fotogramma 37) riusato solo per cancellare la prima riga di 34, che sta sopra l'immagine: evita fantasmi di 34 nei fotogrammi vicini"
+ }
+}

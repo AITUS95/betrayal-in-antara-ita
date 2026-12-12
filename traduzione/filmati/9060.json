@@ -1,0 +1,67 @@
+{
+ "2": "\"Mi evocate di nuovo?! Perché?!\"",
+ "3": "\"Hai preso qualcosa che non ti appartiene. Due anime umane. Le rivogliamo indietro.\"",
+ "4": "\"Quell'umano ha rubato le mie uova. Io ho preso le anime, lui mi ha reso le uova. Il nostro patto è concluso.\"",
+ "5": "\"Già. Ma come le tue uova sono importanti per te, quelle anime sono importanti per noi. Ti chiediamo di restituirle.\"",
+ "6": "\"Le mie uova si schiuderanno presto. Queste anime nutriranno i miei piccoli.\"",
+ "10": "\"Bene. Non rinuncia alla pappa dei piccoli.\"",
+ "12": "\"Non serve stare qui a discutere con un gas di palude. Uccidiamolo e liberiamo le anime.\"",
+ "11": "\"Senza l'incantesimo adatto, le nostre spade sono inutili contro di lui.\"",
+ "13": "\"E se facessimo uno scambio?",
+ "14": "Prendi la sua anima, invece.\"",
+ "17": "\"È morto, Aren. E poi, è stato lui a causare tutto questo.\"",
+ "18": "\"L'anima di quello si sta già dissolvendo. Non nutrirebbe i miei piccoli.\"",
+ "19": "\"Allora prendi la mia.\"",
+ "20": "\"Padre, no!\"",
+ "21": "\"Kaelyn ha ragione, Selana.\nLa colpa è della nostra casata.\"",
+ "23": "\"Non resterò a guardare mentre altri rimediano ai nostri errori. Gli Sheffield hanno avuto parte in questa tragedia. Per preservare il nostro onore, gli Sheffield devono avere pari parte nel riparare il danno.",
+ "24": "Selana, è un sacrificio che compio di mia volontà. L'onore della Casata viene prima di tutto. È ciò in cui credo e ciò che ho cercato di insegnarti.\"",
+ "22": "\"Ma la Casata ha bisogno di voi, padre. Jason è uno sciocco-- non sa badare a nulla. E nostra madre?\"",
+ "28": "\"Sei sempre stata dura con tuo fratello, ma è più sveglio di quanto credi.",
+ "29": {
+  "it": "È pronto. Quanto a tua madre... non ho mai conosciuto, in quarantacinque anni, una donna più degna d'onore. Soffrirà, ma capirà.",
+  "tbox": [
+   50,
+   89,
+   228,
+   200
+  ],
+  "align": "left",
+  "indent": 0
+ },
+ "30": {
+  "it": "Lo ripeto.\nPrendi la mia in cambio.\"",
+  "tbox": [
+   48,
+   89,
+   228,
+   200
+  ],
+  "align": "center",
+  "indent": 0
+ },
+ "32": "\"Cosa mi impedisce di aggiungere la tua anima-- tutte le vostre anime-- a quelle che ho già? I miei piccoli avranno molta fame quando nasceranno.\"",
+ "33": "\"Perché, se accetti lo scambio, ti garantiremo che non verrai mai più evocato. Nessuno ruberà le tue uova, nessuno ti strapperà ai tuoi piccoli. In cambio di ciò che chiediamo, ti offriamo libertà e isolamento.\"",
+ "36": {
+  "it": "\"Non desidero rivedere mai più la vostra specie.\nMa non rinuncerò a due anime per averne una.",
+  "mbox": [
+   74,
+   271,
+   368,
+   304
+  ]
+ },
+ "37": "Lo scambio deve essere alla pari.\"",
+ "16": {
+  "it": "\"Kaelyn!\"",
+  "tbox": [
+   48,
+   89,
+   228,
+   200
+  ],
+  "align": "center",
+  "indent": 0
+ },
+ "_note": "clean.png: pagina sinistra (x35-231, y40-269) sostituita con la pagina vuota del fotogramma 33 di 9030 (il fondo originale conteneva testo sbiadito)."
+}

@@ -1,0 +1,126 @@
+{
+ "_note": "id 1 = versione attenuata di 0 (dissolvenza); 2-6,11-13,15,21,22,26-28 non sono testo. Capolettera gotica W di id 0 non riproducibile in italiano: cancellata e frase scritta per intero.",
+ "0": {
+  "it": "\"Bene, sistemata la faccenda, è proprio bello riaverti a casa.\"",
+  "tbox": [
+   96,
+   270,
+   362,
+   304
+  ],
+  "align": "center",
+  "valign": "center",
+  "pitch": 16,
+  "mbox": [
+   92,
+   248,
+   365,
+   307
+  ],
+  "frames": {
+   "6": 0.5,
+   "7": 0.5,
+   "8": 0.5,
+   "9": 0.5,
+   "10": 0.454,
+   "11": 0.483,
+   "12": 0.595,
+   "13": 0.62,
+   "14": 0.768,
+   "15": 0.8,
+   "16": 0.896,
+   "17": 0.987,
+   "18": 1.0
+  }
+ },
+ "7": {
+  "it": "\"Padre, i-io non posso restare.\"",
+  "over_pic": true
+ },
+ "8": {
+  "it": "\"Ma di certo non devi partire prima di domattina. Almeno ceneremo insieme.\"",
+  "over_pic": true
+ },
+ "9": {
+  "it": "\"Non so... Restano ancora alcune ore di luce. Potrei avvantaggiarmi un po' nel viaggio.\"",
+  "over_pic": true
+ },
+ "10": {
+  "it": "\"Qualcosa non va, Kaelyn? Non è da te rifiutare un pasto gratis.",
+  "over_pic": true,
+  "frames": {
+   "21": 0.247,
+   "22": 1.0,
+   "23": 0.981,
+   "24": 0.908,
+   "25": 0.846,
+   "26": 0.819,
+   "27": 0.778,
+   "28": 0.726,
+   "29": 0.679,
+   "30": 0.644,
+   "31": 0.589,
+   "32": 0.537,
+   "33": 0.481
+  }
+ },
+ "14": {
+  "it": "Sono sempre tuo padre, sai. Essere una maga non cambia le cose.\"",
+  "over_pic": true
+ },
+ "16": {
+  "it": "\"Lo so, papà. Mi servirà solo un po' di tempo per abituarmi.\"",
+  "over_pic": true
+ },
+ "17": {
+  "it": "\"Capisco.",
+  "over_pic": true
+ },
+ "18": {
+  "it": "Be', non so bene cosa ci sia da mangiare, ma qualcosa di sicuro lo rimediamo...\"",
+  "over_pic": true
+ },
+ "19": {
+  "it": "\"Raal, ti va di cenare con noi?\"",
+  "over_pic": true
+ },
+ "20": {
+  "it": "\"Qualcosa troveremo, dovessimo anche cucinare il vecchio Raal.\"",
+  "over_pic": true
+ },
+ "23": {
+  "it": "\"Purché non debba unirmi a voi come cena, ne sarei onorato.\"",
+  "over_pic": true
+ },
+ "24": {
+  "it": "\"Immagino che non ci siano altri piccoli segreti che mi hai tenuto nascosti, vero?\"",
+  "over_pic": true
+ },
+ "25": {
+  "it": "\"Sono tuo padre, figliola. Perché dovrei dirti tutto?\"",
+  "over_pic": true
+ },
+ "1": {
+  "it": " ",
+  "_why": "solo cancellazione della frase inglese attenuata nei fotogrammi 1-5 (dissolvenza da nero)",
+  "best": 4,
+  "frames": {
+   "1": 1.0,
+   "2": 1.0,
+   "3": 1.0,
+   "4": 1.0,
+   "5": 1.0,
+   "6": 0.5,
+   "7": 0.5,
+   "8": 0.5,
+   "9": 0.5
+  },
+  "mbox": [
+   92,
+   248,
+   365,
+   307
+  ],
+  "over_pic": true
+ }
+}

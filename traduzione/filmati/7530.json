@@ -1,0 +1,156 @@
+{
+ "_note": "Rilevamenti non elencati: non testo (dettagli delle immagini). id 22 ha il capolettera decorato 'S' (conservato in keep). 'the Consort' = Farril, maschio: 'il Consorte' come in 660/690. clean.png: righe y185-239 (x40-409) sostituite con il fotogramma 11 (stessa immagine senza testo): dimezza il fantasma di id 22 nei fotogrammi 9-11.",
+ "22": {
+  "it": "ede del potere da generazioni, il Palazzo Imperiale è una sontuosa struttura eretta a gloria della prima famiglia di Antara.",
+  "frames": {
+   "12": 1.0
+  },
+  "keep": [
+   [
+    108,
+    230,
+    146,
+    275
+   ]
+  ],
+  "tbox": [
+   66,
+   257,
+   388,
+   305
+  ],
+  "align": "left",
+  "valign": "top",
+  "indent": 71,
+  "pitch": 17
+ },
+ "23": {
+  "it": "Costruito dall'Imperatore Valorian per celebrare il consolidamento dell'Impero, il palazzo è diventato un monumento all'eccesso, ampliato da ogni Imperatore o Imperatrice successivi.",
+  "frames": {
+   "13": 1.0
+  }
+ },
+ "24": {
+  "it": "Quando i cancelli minori sono aperti, chiunque può entrare a chiedere udienza a Sua Altezza.",
+  "frames": {
+   "14": 1.0
+  }
+ },
+ "25": {
+  "it": "Oggi, però, i cancelli minori sono chiusi. Oggi si celebra la cerimonia di presentazione del Consorte alla Corte Imperiale.",
+  "frames": {
+   "15": 1.0
+  }
+ },
+ "26": {
+  "it": "\"Mi sento come una pecora da concorso il giorno della fiera.\"",
+  "frames": {
+   "16": 1.0
+  }
+ },
+ "27": {
+  "it": "\"Sciocchezze. Sembri proprio un gentiluomo. Ora smettila di agitarti e rilassati.\"",
+  "frames": {
+   "17": 1.0
+  }
+ },
+ "28": {
+  "it": "\"Sto per vedere l'Imperatore e tu ti aspetti che mi rilassi?\"",
+  "frames": {
+   "18": 1.0
+  }
+ },
+ "29": {
+  "it": "\"Oh, eccovi qui. Come siete eleganti, tutti e due!\"",
+  "frames": {
+   "19": 1.0
+  }
+ },
+ "32": {
+  "it": "\"Perché non sei vestita? La cerimonia sta per cominciare!\"",
+  "frames": {
+   "20": 1.0
+  }
+ },
+ "31": {
+  "it": "\"Sono vestita.\"",
+  "frames": {
+   "21": 1.0
+  }
+ },
+ "33": {
+  "it": "\"Non sono riusciti a trovarti un abito, o-- o qualcosa?\"",
+  "frames": {
+   "22": 1.0
+  }
+ },
+ "34": {
+  "it": "\"Oh sì, mi pare che si fosse parlato di abiti... poi hanno cambiato idea.\"",
+  "frames": {
+   "23": 1.0
+  }
+ },
+ "35": {
+  "it": "\"Ma Kaelyn, non mi stupirei se ci fosse l'intera Shira.\"",
+  "frames": {
+   "24": 1.0
+  }
+ },
+ "36": {
+  "it": "\"Allora sarà meglio muoverci prima che prendano tutti i posti migliori!\"",
+  "frames": {
+   "25": 1.0
+  }
+ },
+ "37": {
+  "it": "Venite?\"",
+  "frames": {
+   "26": 1.0
+  }
+ },
+ "39": {
+  "it": "Mentre entravano in fila nella sala, il Capitano della Guardia Imperiale li teneva d'occhio con sguardo severo.",
+  "frames": {
+   "27": 1.0
+  }
+ },
+ "38": {
+  "it": "\"Figlio di serpe.\"",
+  "frames": {
+   "28": 1.0
+  }
+ },
+ "40": {
+  "it": "\"Ero sicuro che ci avrebbe messi sotto chiave, anche dopo averci interrogati uno per uno in privato. Meno male che le nostre versioni combaciavano.\"",
+  "frames": {
+   "29": 1.0
+  }
+ },
+ "41": {
+  "it": "\"È facile... quando si dice la verità.\"",
+  "frames": {
+   "30": 1.0
+  }
+ },
+ "42": {
+  "it": "\"Lo so, ma non pensavo che ci avrebbe creduto--...\"",
+  "frames": {
+   "31": 1.0
+  }
+ },
+ "46": {
+  "it": "...wow!\"",
+  "frames": {
+   "32": 1.0
+  }
+ },
+ "48": {
+  "it": "\"Mi pare di vedere dei posti liberi laggiù.\"",
+  "frames": {
+   "33": 1.0,
+   "34": 1.0,
+   "35": 1.0,
+   "36": 1.0
+  }
+ }
+}

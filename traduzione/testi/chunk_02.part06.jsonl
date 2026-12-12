@@ -1,0 +1,70 @@
+{"id": "10400:49", "it": "Rimuovere"}
+{"id": "10400:50", "it": "Abilità di manutenzione dell'equipaggiamento; influisce su quanto bene un personaggio sa riparare armi e armature usurate o danneggiate."}
+{"id": "10400:51", "it": "Riparazione"}
+{"id": "10400:52", "it": "Contrasta o inibisce una sostanza, un effetto o una condizione."}
+{"id": "10400:53", "it": "Resistere"}
+{"id": "10400:54", "it": "Prudenza, vigilanza e capacità di seguire le tracce; influisce sulla probabilità di un personaggio di individuare ed evitare imboscate e forzieri con trappole."}
+{"id": "10400:55", "it": "Esplorazione"}
+{"id": "10400:56", "it": "Agisce su se stessi o su un alleato."}
+{"id": "10400:57", "it": "Sé/Alleato"}
+{"id": "10400:58", "it": "Capacità di dirigere l'energia magica con precisione; influisce sulla probabilità di un personaggio di colpire il bersaglio con incantesimi a distanza.  Solo gli incantatori hanno questa abilità, al posto del tiro con l'arco."}
+{"id": "10400:59", "it": "Precisione magica"}
+{"id": "10400:60", "it": "Capacità di manipolare l'energia magica; influisce sul ritmo di sviluppo magico di un personaggio e sulla precisione degli incantesimi a distanza.  Solo gli incantatori hanno questa abilità.\r\n\r\nIl tempo dedicato a questa abilità viene a sua volta ripartito tra le diverse abilità magiche.  Il valore di questa abilità è la media dei valori di tutte le abilità magiche."}
+{"id": "10400:61", "it": "Incantesimi"}
+{"id": "10400:62", "it": "Capacità di muoversi in silenzio e nascondersi nell'ombra; influisce sulla probabilità di un personaggio di cogliere di sorpresa gli avversari."}
+{"id": "10400:63", "it": "Furtività"}
+{"id": "10400:64", "it": "Prestanza fisica, muscolatura, costituzione e tempra."}
+{"id": "10400:66", "it": "Agisce su un bersaglio tramite il contatto fisico."}
+{"id": "10400:67", "it": "Tocco"}
+{"id": "10400:68", "it": "Pioggia, acqua e altri liquidi."}
+{"id": "10400:69", "it": "Acqua"}
+{"id": "10400:70", "it": "Valore massimo:  %d"}
+{"id": "10400:71", "it": "Si sta già studiando il numero massimo di abilità.  Non se ne possono studiare altre finché non se ne rimuove una."}
+{"id": "10400:72", "it": "Fai clic qui per passare all'interfaccia delle abilità comuni."}
+{"id": "10400:73", "it": "Al momento è selezionata la ripartizione automatica delle abilità. Salvando qui le modifiche questa funzione verrà disattivata. Salvare?"}
+{"id": "10400:74", "it": "Valore precedente: %d"}
+{"id": "10400:75", "it": "Le abilità sono state modificate.  Salvare le modifiche?"}
+{"id": "10400:76", "it": "Fai clic qui per passare all'interfaccia di lancio degli incantesimi."}
+{"id": "10400:77", "it": "Fai clic qui per passare all'interfaccia di creazione degli incantesimi."}
+{"id": "10400:78", "it": "Fai clic qui per passare all'interfaccia delle abilità magiche."}
+{"id": "10400:79", "it": "Tempo di studio: %d%%"}
+{"id": "10400:80", "it": "Grafico del tempo: mostra la percentuale di tempo libero dedicata a ciascuna abilità selezionata.  Non si possono studiare più di cinque abilità alla volta.\r\n\r\nPer dedicare più o meno tempo a un'abilità, ridimensiona il suo spicchio trascinandone il bordo o uno spicchio adiacente."}
+{"id": "10500:0", "it": "Il crogiolo sale e diventa meno opaco man mano che si studia un incantesimo.  Quando il crogiolo raggiunge la cima dello schermo, l'incantesimo viene aggiunto al repertorio dell'incantatore."}
+{"id": "10500:1", "it": "Esci dalla creazione degli incantesimi."}
+{"id": "10500:2", "it": "Incantesimi: scegli un incantesimo dal repertorio dell'incantatore."}
+{"id": "10500:3", "it": "Mostra le abilità magiche."}
+{"id": "10500:4", "it": "Uscire senza selezionare un incantesimo da studiare?"}
+{"id": "10500:5", "it": "Il piedistallo mostra il nome dell'incantesimo che si sta studiando."}
+{"id": "10500:6", "it": "Al momento non si sta studiando alcun incantesimo."}
+{"id": "10501:0", "it": "Aumenta la forza di: $ punti        Bersaglio: incantatore o alleato\r\n\r\nAumenta la forza del bersaglio.  L'adrenalina cala di 2 punti a ogni azione del bersaglio."}
+{"id": "10501:1", "it": "Adrenalina"}
+{"id": "10501:2", "it": "Durata: # azioni                    Bersaglio: incantatore o alleato\r\n\r\nDà al bersaglio libertà di movimento e di azione nelle zone di controllo nemiche."}
+{"id": "10501:3", "it": "Passaggio Imperioso"}
+{"id": "10501:4", "it": "Durata: # fasi\r\n\r\nCrea una zona di 5 caselle di diametro in cui non si possono avviare o creare nuovi incantesimi o effetti magici."}
+{"id": "10501:5", "it": "Vuoto Etereo"}
+{"id": "10501:6", "it": "Durata: # fasi                     Bersaglio: incantatore o alleato\r\n\r\nProtegge dai danni l'incantatore o l'alleato bersaglio."}
+{"id": "10501:7", "it": "Armatura di Luce"}
+{"id": "10501:8", "it": "Durata: 5 fasi                     Bersaglio: nemico\r\n\r\nAcceca il bersaglio, riducendo DIFESA, MISCHIA, TIRO CON L'ARCO e PRECISIONE MAGICA del 40% e la GITTATA del 50%."}
+{"id": "10501:9", "it": "Occhio Cieco"}
+{"id": "10501:10", "it": "Durata: #x2 fasi   Forza iniziale: $   Bersaglio: qualsiasi casella\r\n\r\nCrea una nube mobile di ghiaccio e neve larga 3 caselle.  Chiunque si trovi nella bufera subisce danni pari alla forza della bufera, che diminuisce ogni due fasi."}
+{"id": "10501:11", "it": "Bufera"}
+{"id": "10501:12", "it": "Durata: # azioni                    Bersaglio: nemico adiacente\r\n\r\nFa cambiare schieramento al bersaglio, che combatte per l'incantatore.  L'ammaliamento funziona solo finché il bersaglio ha ancora alleati non ammaliati."}
+{"id": "10501:13", "it": "Canto di Rachel"}
+{"id": "10501:14", "it": "Durata: # fasi\r\n\r\nCrea un anello di gas soffocante intorno all'incantatore.  Il gas infligge 1 danno da veleno all'inizio di ogni fase e riduce DIFESA, MISCHIA, TIRO CON L'ARCO e PRECISIONE MAGICA del 10%."}
+{"id": "10501:15", "it": "Nube Soffocante"}
+{"id": "10501:16", "it": "Danni: $ punti                       Bersaglio: nemico in linea di vista\r\n\r\nScaglia schegge di ghiaccio contro il bersaglio."}
+{"id": "10501:17", "it": "Taglio Gelido"}
+{"id": "10501:18", "it": "Durata: # fasi   Danni: 5-8 per fase   Bersaglio: nemico adiacente\r\n\r\nFa bruciare il bersaglio di fuoco magico."}
+{"id": "10501:19", "it": "Combustione"}
+{"id": "10501:20", "it": "Bersaglio: nemico in linea di vista\r\n\r\nRivela tutte le informazioni diagnostiche sul bersaglio."}
+{"id": "10501:21", "it": "Comunione"}
+{"id": "10501:22", "it": "Durata: # fasi                     Bersaglio: casella in linea di vista\r\n\r\nCrea una cupola di oscurità larga 3 caselle, che aumenta la DIFESA del 20% e riduce MISCHIA, TIRO CON L'ARCO e PRECISIONE MAGICA del 40%.  Il movimento attraverso la cupola è dimezzato."}
+{"id": "10501:23", "it": "Notte Senza Luna"}
+{"id": "10501:24", "it": "Danni: 30-45                          Bersaglio: nemico adiacente\r\n\r\nManda un'ondata di gelo attraverso il corpo del bersaglio, infliggendo danni crescenti per ogni oggetto di metallo che il bersaglio ha equipaggiato (e danneggiando tali oggetti)."}
+{"id": "10501:25", "it": "Gelo Profondo"}
+{"id": "10501:26", "it": "Danni: 24                             Bersaglio: nemico adiacente\r\n\r\nSottrae l'acqua dal corpo del bersaglio."}
+{"id": "10501:27", "it": "Disidratazione"}
+{"id": "10501:28", "it": "Rivela i passaggi vicini quando si è sottoterra."}
+{"id": "10501:29", "it": "Stella dello Speleologo"}
+{"id": "10501:30", "it": "Rileva i nemici che portano armi o frecce avvelenate."}
+{"id": "10501:31", "it": "Fiuto della Vipera"}

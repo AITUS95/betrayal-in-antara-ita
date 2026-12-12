@@ -1,0 +1,115 @@
+{
+ "_titoli": "Pagina-titolo gotica 'Chapter Nine' (fotogrammi 0-6, in dissolvenza): non toccata.",
+ "8": {
+  "it": "utto ciò è strano.\"",
+  "keep": [
+   [
+    165,
+    262,
+    209,
+    297
+   ]
+  ],
+  "tbox": [
+   212,
+   282,
+   404,
+   297
+  ],
+  "align": "left",
+  "valign": "top",
+  "indent": 0
+ },
+ "10": "\"Cosa?\"",
+ "12": "\"Non c'è nessuno a guardia del castello.\"",
+ "11": "\"E allora? Non è che si aspettino un'invasione.\"",
+ "13": {
+  "it": "\"Non è questo il punto. Fuori dal portone ci sono sempre delle guardie. È una questione d'onore, di etichetta. Lord Sheffield ci tiene molto.\"",
+  "pitch": 17
+ },
+ "14": "\"Troppa calma. Non mi piace affatto, William.\"",
+ "15": "\"Ti capisco. Stiamo all'erta.\"",
+ "16": "\"Avete sentito?\"",
+ "17": "\"Veniva dal cortile, più avanti.\"",
+ "18": "\"Per i denti di Kor!\"",
+ "22": "\"Non può essere successo molto tempo fa.\"",
+ "23": "\"Come fai a dirlo?\nRipensandoci, non voglio saperlo.\"",
+ "24": "\"Non penserai che la Guardia Imperiale...?\"",
+ "25": "\"No, non la Guardia.",
+ "29": {
+  "it": "Pirati.\"",
+  "mbox": [
+   192,
+   281,
+   268,
+   297
+  ],
+  "over_pic": true,
+  "tbox": [
+   42,
+   283,
+   263,
+   296
+  ],
+  "align": "right",
+  "valign": "bottom",
+  "_note": "clean.png contiene il testo sbiadito: uso inpaint",
+  "frames": {
+   "30": 1.0,
+   "31": 1.0,
+   "32": 1.0,
+   "33": 1.0,
+   "34": 1.0,
+   "35": 1.0,
+   "36": 1.0,
+   "37": 1.0,
+   "38": 1.0,
+   "39": 1.0,
+   "40": 1.0,
+   "41": 1.0,
+   "42": 1.0,
+   "43": 1.0,
+   "44": 1.0,
+   "59": 0.5
+  }
+ },
+ "30": {
+  "it": "Pirati.\"",
+  "mbox": [
+   192,
+   281,
+   268,
+   297
+  ],
+  "over_pic": true,
+  "tbox": [
+   42,
+   283,
+   263,
+   296
+  ],
+  "align": "right",
+  "valign": "bottom",
+  "best": 52,
+  "frames": {
+   "45": 1.0,
+   "46": 1.0,
+   "47": 1.0,
+   "48": 1.0,
+   "49": 1.0,
+   "50": 1.0,
+   "51": 1.0,
+   "52": 1.0,
+   "53": 1.0,
+   "54": 1.0,
+   "55": 1.0,
+   "56": 1.0,
+   "57": 1.0,
+   "58": 1.0,
+   "59": 0.5,
+   "60": 0.5,
+   "61": 0.5
+  },
+  "_note": "stessa frase di 29 durante la dissolvenza al nero (45-64): best/frames forzati perche' la stima alfa fallisce sul fondo che si scurisce; allineata a destra perche' la virgoletta originale (non coperta dalla maschera) cada sotto quella italiana"
+ }
+}

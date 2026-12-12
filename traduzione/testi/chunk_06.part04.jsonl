@@ -1,0 +1,70 @@
+{"id": "11600:0", "it": "Perla: fai clic o trascina per spostare le perle tra il cassetto e la tramoggia."}
+{"id": "11600:1", "it": "Scambi: i simboli di scambio indicano quali perle si possono scambiare con altre perle.  L'insieme di perle su un lato di uno scambio può essere scambiato con quello sull'altro lato."}
+{"id": "11600:2", "it": "Esci: abbandona l'enigma senza risolverlo."}
+{"id": "11600:3", "it": "Combinazione: mostra l'insieme di perle che deve trovarsi nella tramoggia per aprire il forziere.  L'ordine non conta, ma nella tramoggia non devono esserci perle in più."}
+{"id": "11600:4", "it": "Cassetto: lascia cadere qui le perle per scambiarle con altre perle.  Quando l'insieme di perle nel cassetto corrisponde a un lato di uno scambio, un clic sul cassetto esegue lo scambio."}
+{"id": "11700:0", "it": "Tira una leva per sollevare la linguetta corrispondente."}
+{"id": "11700:1", "it": "Tira la leva di ripristino a destra per riportare tutte le leve e le linguette nella posizione iniziale."}
+{"id": "20617:0", "it": "if getstate[combat[20617]] == won then\r\n   setstate[bflag[369]:true]\r\nelse\r\n   noop"}
+{"id": "23615:0", "it": "if getstate[combat[23615]] == won then\r\n   setstate[bflag[275]:true]\r\nelse\r\n   noop"}
+{"id": "31000:0", "it": "Quest'uomo ignora i tuoi tentativi di parlargli."}
+{"id": "31000:1", "it": "È con lui che devi parlare se vuoi ubriacarti per bene."}
+{"id": "31000:2", "it": "Dovresti, potresti, parlare con quest'uomo?"}
+{"id": "31000:3", "it": "Continua a darti le spalle e a parlare con il tizio oltre la ringhiera."}
+{"id": "31000:4", "it": "È impegnato in una discussione piuttosto accesa con l'uomo dai capelli lunghi."}
+{"id": "31000:5", "it": "Il Leone Sputante è chiuso per la notte.  Riprova dopo le 7 del mattino."}
+{"id": "31000:6", "it": "La Taverna del Leone Sputante è il posto dove ubriacarsi e darsi alla pazza gioia."}
+{"id": "31000:7", "it": "Taverna dell'Aria Fresca"}
+{"id": "31000:8", "it": "Guarda, è Chris."}
+{"id": "31000:9", "it": "Questi tre uomini non hanno alcun interesse a parlare con gente come te."}
+{"id": "31000:10", "it": "Questi due amici di vecchia data si stanno dando da fare per ubriacarsi oltre ogni limite."}
+{"id": "31010:0", "it": "Le finestre buie e le porte sbarrate facevano capire che il locale era chiuso per la notte.  Non volendo disturbare, il gruppo decise di aspettare fino al mattino."}
+{"id": "31010:2", "it": "La Vena Madre "}
+{"id": "31020:2", "it": "Locanda del Boccale Traboccante "}
+{"id": "31030:2", "it": "La Lama Azzurra "}
+{"id": "31040:1", "it": "Aren sorrise al lieve gorgoglio della fontana e diede una lunga, attenta occhiata al Leone Sputante.  Aveva passato lì tutta la vita, a badare ai cavalli degli ospiti e ad ascoltare i viaggiatori raccontare di luoghi lontani.  Ora quei luoghi li stava vedendo con i propri occhi, e sapeva che un capitolo della sua vita si era chiuso."}
+{"id": "31040:2", "it": "Locanda del Leone Sputante "}
+{"id": "31050:2", "it": "Il Pomolo Lucidato "}
+{"id": "31060:2", "it": "Taverna della Ruota Matura "}
+{"id": "31070:2", "it": "Da Lucan "}
+{"id": "31080:2", "it": "Locanda della Valle Ombrosa "}
+{"id": "31090:2", "it": "Merci di Mark "}
+{"id": "31100:2", "it": "Locanda del Porto Sicuro "}
+{"id": "31110:2", "it": "Portafortuna "}
+{"id": "31120:2", "it": "Locanda della Pecora Nera "}
+{"id": "31130:2", "it": "I Giardini di Gloria "}
+{"id": "31140:2", "it": "Locanda Dono di Bandera "}
+{"id": "31150:2", "it": "L'Alcova dello Scrivano "}
+{"id": "31160:2", "it": "Locanda Pascoli più Verdi "}
+{"id": "31170:2", "it": "Seconda Pelle "}
+{"id": "31180:1", "it": "Le porte dell'edificio erano chiuse a chiave.  Un avviso affisso alla porta diceva: \"Chiuso temporaneamente per ordine dei revisori imperiali.\"\r\n\r\n\"Qualcuno si è dimenticato di ungere la mano giusta\", ipotizzò William.  \"Non invidio il banchiere-- quelle ispezioni possono essere spietate.\""}
+{"id": "31180:3", "it": "Finanzieri Cittadini"}
+{"id": "31190:1", "it": "La porta era chiusa a chiave, ma sbirciando da una finestra si vedevano pile di casse e barili sigillati in attesa di essere scaricati.  Un cartello sulla porta invitava i visitatori a tornare presto per la grande inaugurazione."}
+{"id": "31190:3", "it": "Importazioni Impareggiabili "}
+{"id": "31200:2", "it": "L'Incudine"}
+{"id": "32000:2", "it": "Merci di Michelle "}
+{"id": "32010:2", "it": "Il Viandante "}
+{"id": "32020:2", "it": "Locanda del Ponte Coperto "}
+{"id": "32030:2", "it": "L'Armeria "}
+{"id": "32040:2", "it": "Osteria sul Fiume "}
+{"id": "32050:2", "it": "L'Erborista "}
+{"id": "32060:2", "it": "Locanda del Palco di Cervo "}
+{"id": "32070:2", "it": "Cocca e Tendi "}
+{"id": "32080:2", "it": "Armi Fidate "}
+{"id": "32090:2", "it": "Locanda del Respiro di Henne "}
+{"id": "32100:2", "it": "Pietre Perfette "}
+{"id": "32110:2", "it": "Da Berjon "}
+{"id": "32120:2", "it": "Corrieri di Baxter "}
+{"id": "32130:2", "it": "Vigneto di Jacob "}
+{"id": "33000:2", "it": "Locanda della Promessa del Cavaliere "}
+{"id": "33010:2", "it": "Locanda dell'Ombra di Henne "}
+{"id": "33020:2", "it": "Locanda del Verde e Bianco "}
+{"id": "33030:2", "it": "Chiavi e Chiavistelli "}
+{"id": "33040:2", "it": "Affondo e Parata "}
+{"id": "33050:2", "it": "Armature Scelte di Ticor "}
+{"id": "33060:2", "it": "Il Corpo di Guardia "}
+{"id": "33070:2", "it": "Merci Pregiate "}
+{"id": "33080:2", "it": "La Bottega all'Angolo "}
+{"id": "33090:2", "it": "La Legatoria "}
+{"id": "33100:2", "it": "Compagnia Mantigua "}
+{"id": "33110:2", "it": "Gioielli di Ticoro "}

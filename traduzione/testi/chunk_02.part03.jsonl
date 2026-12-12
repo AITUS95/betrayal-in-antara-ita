@@ -1,0 +1,70 @@
+{"id": "10002:13", "it": "Salva la partita attuale nello spazio selezionato"}
+{"id": "10004:1", "it": "Non esiste una sequenza a fumetti per la fine del capitolo 8."}
+{"id": "10004:2", "it": "Rivedi la storia selezionata"}
+{"id": "10006:0", "it": "Attiva i suoni d'ambiente nel mondo 3D."}
+{"id": "10006:1", "it": "Inserisce automaticamente un'annotazione sulla mappa quando si incontra un forziere."}
+{"id": "10006:2", "it": "Mantiene le impostazioni di combattimento automatico tra un combattimento e l'altro,"}
+{"id": "10006:3", "it": "Riproduce l'audio delle sequenze di dialogo."}
+{"id": "10006:5", "it": "Inserisce automaticamente un'annotazione sulla mappa quando si incontra una locanda o una taverna."}
+{"id": "10006:6", "it": "Mantiene il pannello di controllo principale bloccato in alto."}
+{"id": "10006:7", "it": "Alterna tra finestra singola e finestre multiple."}
+{"id": "10006:8", "it": "Vai alla pagina di opzioni successiva."}
+{"id": "10006:9", "it": "Inserisce automaticamente un'annotazione sulla mappa quando si incontra un nuovo personaggio non giocante."}
+{"id": "10006:10", "it": "Vai alla pagina di opzioni precedente."}
+{"id": "10006:11", "it": "Imposta il livello di risoluzione grafica per il movimento nel mondo 3D."}
+{"id": "10006:12", "it": "Ripristina le impostazioni precedenti delle opzioni di questa pagina."}
+{"id": "10006:13", "it": "Inserisce automaticamente un'annotazione sulla mappa quando si lascia cadere un sacco."}
+{"id": "10006:14", "it": "Inserisce automaticamente un'annotazione sulla mappa quando si incontra un negozio."}
+{"id": "10006:15", "it": "Decide automaticamente quali abilità studiare e quanto tempo dedicarvi.  Questa opzione rende più facile lo sviluppo dei personaggi, ma toglie il divertimento di personalizzarli da sé."}
+{"id": "10006:16", "it": "Se attivata, il pannello di controllo scatta tra la posizione alta e quella bassa invece di scorrere tra le due."}
+{"id": "10006:17", "it": "Decide automaticamente quali incantesimi studiare.  Questa opzione garantisce di non perdere mai gli incantesimi che si è in grado di creare, ma toglie il divertimento di scoprirli da sé."}
+{"id": "10006:18", "it": "Imposta il numero di caselle percorse a ogni passo nel mondo 3D:\r\nPiccolo = 1 casella\r\nMedio = 3 caselle\r\nGrande = 6 caselle"}
+{"id": "10006:19", "it": "Inserisce automaticamente un'annotazione sulla mappa quando si incontra un tempio."}
+{"id": "10006:20", "it": "Imposta di quanto ruota il gruppo a ogni giro nel mondo 3D:\r\nPiccolo\r\nMedio\r\nGrande"}
+{"id": "10006:21", "it": "Inserisce automaticamente un'annotazione sulla mappa quando si incontra un ingresso sotterraneo."}
+{"id": "10008:0", "it": "Torna al menu principale"}
+{"id": "10008:1", "it": "Antara adatta la difficoltà dei combattimenti e i prezzi degli oggetti per offrire un livello di sfida variabile.  Scegli il livello di difficoltà che preferisci.  ATTENZIONE: una volta iniziata la partita, il livello di difficoltà non può essere cambiato!"}
+{"id": "10008:2", "it": "Antara adatta l'interfaccia e gli aiuti automatici al gioco in base alla tua esperienza con i giochi di ruolo per computer.  Scegli il livello di esperienza che ti descrive meglio.  Puoi cambiare le impostazioni durante il gioco selezionando Opzioni dalla schermata principale del Sommario."}
+{"id": "10008:3", "it": "Perdere la partita in corso?"}
+{"id": "10008:4", "it": "Inizia la partita"}
+{"id": "10120:0", "it": "Continua la partita in corso"}
+{"id": "10120:1", "it": "Gli autori di Betrayal in Antara"}
+{"id": "10120:2", "it": "Carica una partita salvata"}
+{"id": "10120:3", "it": "Abbandonare la partita in corso e iniziarne una nuova?"}
+{"id": "10120:4", "it": "Inizia una nuova partita"}
+{"id": "10120:5", "it": "Modifica le impostazioni di gioco"}
+{"id": "10120:6", "it": "Uscire senza salvare la partita in corso?"}
+{"id": "10120:7", "it": "Esci da Betrayal in Antara"}
+{"id": "10120:8", "it": "Salva la partita in corso"}
+{"id": "10120:9", "it": "Rivedi le sequenze della storia"}
+{"id": "10120:10", "it": "Visita il sito web di Sierra"}
+{"id": "10150:0", "it": "Scorre le voci dell'elenco di una pagina nella direzione della freccia."}
+{"id": "10150:1", "it": "Barra di scorrimento"}
+{"id": "10200:0", "it": "Parte del cibo del gruppo è andata a male."}
+{"id": "10200:1", "it": "@ brontolò frustrat$ quando il piccone si spezzò nella sua mano."}
+{"id": "10200:2", "it": "Cespuglio"}
+{"id": "10200:3", "it": "@ tastò il piccolo cumulo.  \"Ci servirà una pala per vedere cosa c'è sepolto qui.\""}
+{"id": "10200:4", "it": "Nascondiglio sepolto"}
+{"id": "10200:5", "it": "Accampamento: accampati per riposare e guarire.  Non disponibile sulle strade o vicino ai nemici."}
+{"id": "10200:6", "it": "Calderone alchemico"}
+{"id": "10200:7", "it": "con enigma di perline"}
+{"id": "10200:8", "it": "È un forziere %s, %s, %s. %s"}
+{"id": "10200:9", "it": "grande"}
+{"id": "10200:10", "it": "con enigma a leve"}
+{"id": "10200:11", "it": "chiuso a chiave"}
+{"id": "10200:12", "it": "medio"}
+{"id": "10200:13", "it": "normale"}
+{"id": "10200:14", "it": "Non sembra avere trappole."}
+{"id": "10200:15", "it": "piccolo"}
+{"id": "10200:16", "it": "Sembra avere una trappola."}
+{"id": "10200:17", "it": "Non ci sono trappole evidenti."}
+{"id": "10200:18", "it": "aperto"}
+{"id": "10200:19", "it": "Cadavere"}
+{"id": "10200:20", "it": "Esaurite le ultime forze, i compagni crollarono dov'erano.  Davanti ai loro occhi turbinavano immagini di famiglie abbandonate, pensieri mai espressi, promesse non mantenute.  Quel viaggio, lo sapevano, era giunto alla fine.  Chiusero gli occhi e si abbandonarono alla luce dell'abbraccio di Kor."}
+{"id": "10200:21", "it": "Ad Aren formicolarono le dita mentre allungava la mano verso il forziere. \"Fermi-- questo forziere ha una trappola. Se proviamo ad aprirlo senza disinnescarla, potremmo pentircene.\"\r\n\r\nAprirlo comunque?"}
+{"id": "10200:22", "it": "Aren tenne la testa all'indietro mentre lavorava sul meccanismo. Quando una molla e un pezzo di filo gli caddero in mano, buttò fuori il fiato che non si era accorto di trattenere e aprì il forziere."}
+{"id": "10200:23", "it": "Le dita sottili di Kaelyn manovrarono il grimaldello con abilità e precisione, disinnescando rapidamente la trappola. Il forziere si aprì senza incidenti."}
+{"id": "10200:24", "it": "Raal accostò l'orecchio alla serratura, i suoi acuti sensi di Grrrlf all'erta per cogliere i rivelatori scatti e sfregamenti che lo guidavano. Alla fine si fece da parte con un grugnito e aprì il forziere senza tante cerimonie."}
+{"id": "10200:25", "it": "William fece cenno di fare silenzio mentre lavorava, sondando con cura il meccanismo nascosto. Alla fine rivolse ai compagni un sorriso soddisfatto e sollevò fiero il coperchio del forziere."}
+{"id": "10200:26", "it": "Il gruppo è affaticato e ha bisogno di riposare."}
+{"id": "10200:27", "it": "Un tremendo boato ruppe il silenzio quando il forziere esplose, danneggiando o distruggendo il suo contenuto e investendo il gruppo di schegge e frammenti."}

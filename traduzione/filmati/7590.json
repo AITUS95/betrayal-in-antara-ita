@@ -1,0 +1,129 @@
+{
+ "_note": "\"Aurora...\" (id 89, 90, dissolvenza fino a fine filmato) restano identici (id 71 \"Aurora.\" reso identico solo per evitare fantasmi di id 72) in italiano: non toccati. Qui the Consort = Farril, maschio: 'il Consorte'. clean.png rifatto (fotogramma 35 + zona destra piatta + sfocatura righe 84-105; originale in clean_orig.png) perché il piano pulito automatico conteneva testo e immagini.",
+ "1": {
+  "it": "\"E ora, Maestà, principessa, dame e gentiluomini di corte, e buona gente di Antara, permettetemi di presentarvi",
+  "over_pic": false
+ },
+ "0": {
+  "it": "Farril Kalibanque, terzo erede al Trono di Luce,",
+  "over_pic": false,
+  "align": "center"
+ },
+ "6": {
+  "it": "amato dal regno,",
+  "over_pic": false
+ },
+ "10": {
+  "it": "Principe di Chail.\"",
+  "over_pic": false,
+  "align": "center"
+ },
+ "12": {
+  "it": "\"Si è ripulito bene.\"",
+  "over_pic": false
+ },
+ "13": {
+  "it": "\"Maestà, vi porto...\"",
+  "over_pic": false,
+  "align": "center"
+ },
+ "14": {
+  "it": "Gli occhi del Consorte si strabuzzarono mentre cadeva in ginocchio, stringendosi disperatamente il collo.",
+  "pitch": 18
+ },
+ "15": {
+  "it": "\"Farril?\"",
+  "over_pic": false,
+  "align": "center"
+ },
+ "23": "D'un tratto gettò indietro la testa,",
+ "36": {
+  "it": "e dalla sua bocca spalancata salì vorticando una colonna di gas viola, che si condensò in un'orrenda forma eterea, con una sfera di energia ribollente al suo interno.",
+  "over_pic": true
+ },
+ "39": {
+  "it": "Qualcuno tra la folla riconobbe quella forma.",
+  "over_pic": false,
+  "align": "center"
+ },
+ "42": {
+  "it": "\"Per i tre Volti, è uno Spettro!\"",
+  "over_pic": false,
+  "align": "center"
+ },
+ "49": {
+  "it": "Lo Spettro si avventò verso\nl'Imperatore. Ma la Principessa,",
+  "mbox": [
+   100,
+   272,
+   350,
+   304
+  ]
+ },
+ "48": {
+  "it": "accorrendo al fianco del suo\nConsorte, lo intercettò.",
+  "keep": [
+   [
+    60,
+    230,
+    400,
+    270
+   ]
+  ]
+ },
+ "51": {
+  "it": "Lo Spettro la avvolse, poi scomparve giù per la sua gola.",
+  "over_pic": false
+ },
+ "52": {
+  "it": "\"Aurora, stai--\"",
+  "over_pic": false,
+  "align": "center"
+ },
+ "57": {
+  "it": "Pochi istanti dopo ne uscì di nuovo,",
+  "over_pic": false,
+  "align": "center"
+ },
+ "55": {
+  "it": "con una seconda sfera luminosa visibile al suo interno.",
+  "over_pic": false
+ },
+ "56": {
+  "it": "Lo Spettro sfrecciò verso l'Imperatore,",
+  "over_pic": false
+ },
+ "59": {
+  "it": "ma un'improvvisa barriera scintillante lo respinse.",
+  "over_pic": false,
+  "align": "center"
+ },
+ "64": "Le Ombre agivano all'unisono, mantenendo lo scudo",
+ "66": {
+  "it": "mentre tessevano una trappola per la creatura. Ma lo Spettro, dibattendosi contro la loro rete magica, allentò la presa delle Ombre e riuscì a liberarsi.",
+  "over_pic": true
+ },
+ "68": {
+  "it": "Lo Spettro lanciò uno sguardo rovente alle Ombre, incapace di infrangere il loro scudo sopra l'Imperatore.",
+  "over_pic": false
+ },
+ "67": {
+  "it": "Con un sibilo terribile si voltò e fuggì dal Palazzo.",
+  "over_pic": false
+ },
+ "69": "Le Ombre rimasero all'erta mentre l'Imperatore accorreva al fianco della figlia immobile, cullandola affranto tra le braccia.",
+ "72": "\"Dobbiamo inseguirlo!\"",
+ "73": "\"Sei impazzito? Dopo quello che ha appena fatto? E poi, quando avrai calpestato tutti e sarai uscito, sarà già lontano.\"",
+ "75": {
+  "it": "\"Non muoverti, ragazzo.",
+  "over_pic": false,
+  "align": "center"
+ },
+ "77": {
+  "it": "Mi sono appena venute in mente altre domande. Prendeteli!\"",
+  "over_pic": false
+ },
+ "71": {
+  "it": "\"Aurora.\""
+ }
+}

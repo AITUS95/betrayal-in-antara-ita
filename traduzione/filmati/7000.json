@@ -1,0 +1,160 @@
+{
+ "_note": "Rilevamenti non elencati: frammenti/dissolvenze delle stesse frasi o non testo (ornamenti, immagini). 'frames' esplicito per ogni didascalia. clean.png: pagina sinistra (x20-230, y20-265) sostituita con il fotogramma 0 (pagina vuota): elimina il fantasma di id 8 nei fotogrammi 0-2.",
+ "_titoli": "Pagina-titolo gotica 'Chapter Seven' (fotogrammi 0-11, in dissolvenza 5-11 con l'immagine), non toccata.",
+ "8": {
+  "it": "\"Grazie per il letto e per il cibo, Garvin.\"",
+  "frames": {
+   "3": 1.0,
+   "4": 1.0,
+   "5": 1.0,
+   "6": 1.0,
+   "7": 1.0,
+   "8": 1.0,
+   "9": 1.0,
+   "10": 1.0,
+   "11": 1.0,
+   "12": 1.0,
+   "13": 1.0,
+   "14": 1.0,
+   "15": 1.0
+  }
+ },
+ "14": {
+  "it": "\"Considera sempre casa mia come la tua seconda tana.\"",
+  "frames": {
+   "16": 1.0
+  }
+ },
+ "18": {
+  "it": "\"Credo che dovremmo rimetterci in cammino. Grazie di tutto, papà.\"",
+  "frames": {
+   "17": 1.0
+  }
+ },
+ "17": {
+  "it": "\"Kaelyn, la vita è troppo incerta perché tu parta lasciando questa distanza tra noi.",
+  "frames": {
+   "18": 1.0,
+   "19": 1.0,
+   "20": 1.0,
+   "21": 1.0,
+   "22": 1.0,
+   "23": 1.0,
+   "24": 1.0,
+   "25": 1.0,
+   "26": 1.0,
+   "27": 1.0,
+   "28": 1.0,
+   "29": 1.0,
+   "30": 1.0,
+   "31": 1.0,
+   "32": 1.0,
+   "33": 1.0
+  }
+ },
+ "38": {
+  "it": "Devi cercare di capire. Dalla morte di tua madre, ogni mia decisione è stata presa per il tuo bene. Vedi, non pensavo che sarebbe mai venuto il giorno in cui mi sarebbe servita di nuovo la mia vecchia magia arrugginita.\"",
+  "frames": {
+   "20": 1.0,
+   "21": 1.0,
+   "22": 1.0,
+   "23": 1.0,
+   "24": 1.0,
+   "25": 1.0,
+   "26": 1.0,
+   "27": 1.0,
+   "28": 1.0,
+   "29": 1.0,
+   "30": 1.0,
+   "31": 1.0,
+   "32": 1.0,
+   "33": 1.0,
+   "34": 1.0,
+   "35": 1.0
+  }
+ },
+ "41": {
+  "it": "\"E così, alla fine non hai avuto altra scelta che dirmi la verità!\"",
+  "frames": {
+   "36": 1.0
+  }
+ },
+ "45": {
+  "it": "\"Che male ci sarebbe stato se non l'avessi mai saputo?\"",
+  "frames": {
+   "37": 1.0
+  }
+ },
+ "44": {
+  "it": "\"Be', io... sarebbe... tu...\"",
+  "frames": {
+   "38": 1.0
+  }
+ },
+ "48": {
+  "it": "Hai cercato di risparmiarmi... Ora capisco. Sono contenta che tu me l'abbia detto. Che fardello terribile da portare da solo.\"",
+  "frames": {
+   "39": 1.0
+  }
+ },
+ "49": {
+  "it": "\"Su, su, mio piccolo topolino dei campi. Ho avuto la tua compagnia perché la vita non mi pesasse troppo. E di certo non è mai stata noiosa!\"",
+  "frames": {
+   "40": 1.0
+  }
+ },
+ "51": {
+  "it": "\"Sì, l'uomo che sposerà la nostra Kaelyn non morirà di vecchiaia nel suo letto, di questo sono certo!\"",
+  "frames": {
+   "41": 1.0
+  }
+ },
+ "50": {
+  "it": "\"Raal, per questa battuta oggi ti farò correre finché quel tuo sedere peloso non crollerà!\"",
+  "frames": {
+   "42": 1.0
+  }
+ },
+ "53": {
+  "it": "\"Papà, dobbiamo andare. Mi dispiace ripartire così presto.\"",
+  "frames": {
+   "43": 1.0
+  }
+ },
+ "57": {
+  "it": "\"Vorrei che avessi questo, Kaelyn. È solo un semplice ciondolo che feci per tua madre. Niente di speciale, ma ha un certo potere di proteggere chi lo indossa.",
+  "frames": {
+   "44": 1.0
+  }
+ },
+ "58": {
+  "it": "Ma fa' attenzione. Sono tempi strani.",
+  "frames": {
+   "45": 1.0,
+   "46": 1.0,
+   "47": 1.0,
+   "48": 1.0,
+   "49": 1.0,
+   "50": 1.0,
+   "51": 1.0
+  }
+ },
+ "60": {
+  "it": "\"Guardati le spalle e sta' attenta a chi concedi la tua fiducia.\"",
+  "frames": {
+   "47": 1.0,
+   "48": 1.0,
+   "49": 1.0,
+   "50": 1.0,
+   "51": 1.0,
+   "52": 1.0,
+   "53": 1.0
+  }
+ },
+ "61": {
+  "it": "\"Lo farò.\"",
+  "frames": {
+   "54": 1.0
+  }
+ }
+}

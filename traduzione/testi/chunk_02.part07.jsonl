@@ -1,0 +1,65 @@
+{"id": "10501:32", "it": "Durata: # ore\r\n\r\nRileva i forzieri con trappole prima che vengano aperti."}
+{"id": "10501:33", "it": "Settimo Senso"}
+{"id": "10501:34", "it": "Durata: # ore\r\n\r\nRileva le gemme grezze nelle formazioni rocciose."}
+{"id": "10501:35", "it": "Risonanza della Fortuna"}
+{"id": "10501:36", "it": "Danni: $ punti                       Bersaglio: nemico in linea di vista\r\n\r\nSgretola le ossa del bersaglio, riducendone la DIFESA del 20% fino alla sua azione successiva."}
+{"id": "10501:37", "it": "Emulsione"}
+{"id": "10501:38", "it": "Danni: $ punti                       Bersaglio: nemico in linea di vista\r\n\r\nScaglia una palla di fuoco esplosiva che infligge danni pieni nel punto d'impatto, il 30-50% dei danni a 1 casella di distanza e il 10-25% a 2 caselle.  L'esplosione danneggia gli oggetti di legno e cuoio equipaggiati."}
+{"id": "10501:39", "it": "Palla di Fuoco"}
+{"id": "10501:40", "it": "Durata: @ fasi                     Danni: 1-@ punti\r\n\r\nCrea un muro di fuoco circolare largo 3 caselle.  Il muro infligge a chiunque lo attraversi danni pari alla sua durata residua."}
+{"id": "10501:41", "it": "Barricata Ardente"}
+{"id": "10501:42", "it": "Capacità: $ danni\r\n\r\nCrea una cupola protettiva larga 3 caselle che assorbe tutti i danni degli attacchi esterni.  La cupola crolla dopo aver assorbito la sua capacità."}
+{"id": "10501:43", "it": "Cupola di Forza"}
+{"id": "10501:44", "it": "Danni: $ punti                       Bersaglio: nemico in linea di vista\r\n\r\nCrea un torrenziale geyser d'acqua sotto il bersaglio, spegne le armi infuocate e annulla gli incantesimi di fuoco attivi."}
+{"id": "10501:45", "it": "Geyser"}
+{"id": "10501:46", "it": "Danni: $ punti                       Bersaglio: nemico\r\n\r\nAccende un fuoco sotto il bersaglio, che viene spostato in una casella adiacente casuale se subisce 10 o più punti di danno."}
+{"id": "10501:47", "it": "Piedi Roventi"}
+{"id": "10501:48", "it": "Danni: $ punti più ustioni      Bersaglio: nemico in linea di vista\r\n\r\nScaglia una sfera esplosiva di lava che infligge danni pieni nel punto d'impatto e danni minori entro un raggio di due caselle.  Le vittime e/o gli oggetti di legno e cuoio equipaggiati possono subire ustioni."}
+{"id": "10501:49", "it": "Sfera di Lava"}
+{"id": "10501:50", "it": "Danni: 40 punti                      Bersaglio: nemico in linea di vista\r\n\r\nRichiama un fulmine dal cielo per colpire un avversario.  Possono essere bersagliati solo i nemici che impugnano armi di metallo."}
+{"id": "10501:51", "it": "Fulmine"}
+{"id": "10501:52", "it": "Danni: 25 punti per colpo\r\n\r\nCrea una tempesta elettrica che dura fino alla fine del combattimento.  I fulmini della tempesta possono colpire qualunque nemico che impugni armi di metallo."}
+{"id": "10501:53", "it": "Tempesta di Fulmini"}
+{"id": "10501:54", "it": "Durata: # fasi   Forza iniziale: $   Bersaglio: qualsiasi casella\r\n\r\nCrea una nube mobile di pioggia torrenziale larga 3 caselle, che infligge danni casuali fino alla sua forza attuale e raddoppia i danni elettrici.  Il Monsone annulla qualsiasi effetto di fuoco esistente."}
+{"id": "10501:55", "it": "Monsone"}
+{"id": "10501:56", "it": "Durata: # ore\r\n\r\nCirconda il gruppo di luce lunare."}
+{"id": "10501:57", "it": "Chiarore Lunare"}
+{"id": "10501:58", "it": "Bersaglio: alleato o nemico adiacente\r\n\r\nDissolve tutti gli effetti magici temporanei dal bersaglio e dal suo equipaggiamento."}
+{"id": "10501:59", "it": "Annullamento"}
+{"id": "10501:60", "it": "Durata: 8 fasi   Aumenta la VELOCITÀ di: $   Bersaglio: incantatore o alleato\r\n\r\nAumenta la VELOCITÀ del bersaglio fino al doppio del suo livello normale.  Aumenta MISCHIA e DIFESA nella stessa proporzione.  A ogni fase il bersaglio perde 1 punto di resistenza per ogni punto di VELOCITÀ aggiunto."}
+{"id": "10501:61", "it": "Argento Vivo"}
+{"id": "10501:62", "it": "Bersaglio: nemico o alleato adiacente\r\n\r\nAnnulla l'effetto di un incantesimo di Fascino."}
+{"id": "10501:63", "it": "Chiarezza d'Intenti"}
+{"id": "10501:64", "it": "Riduce il veleno del: @%\r\n\r\nRiduce la percentuale di veleno dell'incantatore o di un alleato di 1 punto per ogni punto speso."}
+{"id": "10501:65", "it": "Purificazione"}
+{"id": "10501:66", "it": "Durata: @ fasi                     Bersaglio: incantatore o alleato\r\n\r\nProtegge il bersaglio dagli incantesimi di Fascino."}
+{"id": "10501:67", "it": "Filtro di Kagro"}
+{"id": "10501:68", "it": "Durata: @ fasi                     Bersaglio: incantatore o alleato\r\n\r\nProtegge il bersaglio dai danni da freddo."}
+{"id": "10501:69", "it": "Involucro Termico"}
+{"id": "10501:70", "it": "Durata: @ fasi                     Bersaglio: incantatore o alleato\r\n\r\nProtegge il bersaglio dai danni elettrici."}
+{"id": "10501:71", "it": "Aura Isolante"}
+{"id": "10501:72", "it": "Durata: @ fasi                     Bersaglio: incantatore o alleato\r\n\r\nProtegge il bersaglio dai danni da fuoco."}
+{"id": "10501:73", "it": "Bacio d'Inverno"}
+{"id": "10501:74", "it": "Durata: # fasi                     Bersaglio: alleato\r\n\r\nRende il bersaglio immune a tutti i danni e gli effetti magici, compresi quelli benefici di armature, pozioni ecc.  Dissolve gli effetti di pozioni o incantesimi già presenti."}
+{"id": "10501:75", "it": "Mantello dei Magi"}
+{"id": "10501:76", "it": "Durata: @ fasi\r\n\r\nL'incantatore o l'alleato bersaglio non può essere avvelenato per 1 fase per ogni punto speso.  Non ha effetto sul veleno già presente nell'organismo del bersaglio."}
+{"id": "10501:77", "it": "Stasi Metabolica"}
+{"id": "10501:78", "it": "Distanza: ^ caselle                     Bersaglio: nemico o alleato adiacente\r\n\r\nSpinge indietro il bersaglio."}
+{"id": "10501:79", "it": "Spinta"}
+{"id": "10501:80", "it": "Durata: # fasi                     Bersaglio: qualsiasi nemico\r\n\r\nDimezza VELOCITÀ e GITTATA del bersaglio.  Riduce MISCHIA e DIFESA del 25%."}
+{"id": "10501:81", "it": "Passo di Tartaruga"}
+{"id": "10501:82", "it": "Danni: $ punti                       Bersaglio: nemico adiacente\r\n\r\nSprigiona una scarica elettrica folgorante."}
+{"id": "10501:83", "it": "Scarica Statica"}
+{"id": "10501:84", "it": "Danni: $ punti distribuiti a caso tra tutti i bersagli\r\n\r\nEvoca uno sciame di insetti che mordono e pungono intorno all'incantatore."}
+{"id": "10501:85", "it": "Sciame"}
+{"id": "10501:86", "it": "Durata: @ fasi                     Bersaglio: casella in linea di vista\r\n\r\nCrea una nube tossica di 3 caselle di diametro, che infligge 1-2 danni da veleno a ogni fase.  Chiunque si trovi nella nube o la attraversi ha il 25% di probabilità di essere avvelenato."}
+{"id": "10501:87", "it": "Nube Tossica"}
+{"id": "10501:88", "it": "Trasferimento: $ salute                     Bersaglio: alleato\r\n\r\nTrasferisce salute dall'incantatore all'alleato bersaglio.  Il costo di questo incantesimo si paga in salute, non in resistenza."}
+{"id": "10501:89", "it": "Dono di Sen"}
+{"id": "10501:90", "it": "Bersaglio: nemico adiacente\r\n\r\nAvvelena il bersaglio."}
+{"id": "10501:91", "it": "Veleno"}
+{"id": "10501:92", "it": "Riduce la forza di: $ punti          Bersaglio: nemico\r\n\r\nRiduce la forza del bersaglio (fino a un minimo di 0).  Il bersaglio recupera 2 punti di forza a ogni sua azione."}
+{"id": "10501:93", "it": "Decadimento Muscolare"}
+{"id": "10501:94", "it": "Durata: 10 fasi      Caselle: ~      Bersaglio: casella in linea di vista\r\n\r\nCrea una ragnatela adesiva di forma casuale.  Chiunque entri o esca da una casella coperta dalla ragnatela consuma tutto il movimento rimanente."}
+{"id": "10501:95", "it": "Ragnatela"}
+{"id": "10501:96", "it": "Percentuale di avanzamento"}

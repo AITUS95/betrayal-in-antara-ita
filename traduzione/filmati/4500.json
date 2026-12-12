@@ -1,0 +1,32 @@
+{
+ "0": {
+  "it": "ta succedendo qualcosa!\"",
+  "keep": [
+   [
+    114,
+    260,
+    156,
+    302
+   ]
+  ],
+  "tbox": [
+   159,
+   284,
+   404,
+   299
+  ],
+  "align": "left",
+  "valign": "top",
+  "indent": 0
+ },
+ "2": {
+  "it": "\"Si sta aprendo!\"",
+  "tbox": [
+   83,
+   89,
+   240,
+   106
+  ]
+ },
+ "16": "\"Ehi!\""
+}

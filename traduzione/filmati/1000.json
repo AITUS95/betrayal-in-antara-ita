@@ -1,0 +1,122 @@
+{
+ "0": {
+  "it": "ridosso di Briala, una costa rocciosa.",
+  "keep": [
+   [
+    70,
+    262,
+    104,
+    304
+   ]
+  ],
+  "tbox": [
+   108,
+   286,
+   404,
+   301
+  ],
+  "align": "left",
+  "valign": "top",
+  "indent": 0
+ },
+ "2": "Aren Cordelaine veniva qui a pescare in tanti miti pomeriggi d'estate.",
+ "3": "Qui Aren trovava la pace e la quiete per sognare terre lontane,",
+ "5": "eroi possenti e imprese ben più audaci di quelle narrate davanti a boccali di birra al Leone Sputante.",
+ "4": "Eppure...",
+ "7": "proprio quel pomeriggio, la prima grande avventura della sua vita gli stava piombando addosso.",
+ "6": "\"Ehi, cos'era quello?\"",
+ "9": "Un uomo giaceva immobile sulla spiaggia,",
+ "11": "mentre un giovane nobile cercava di respingere un'enorme bestia volante, come Aren non ne aveva mai viste.",
+ "12": "Aren vide che l'uomo stava avendo la peggio.",
+ "13": "Sguainato il coltello da squamare, Aren si lanciò all'attacco.",
+ "15": "Il grido di Aren e la sua comparsa improvvisa spaventarono la bestia, ma la sorpresa durò solo un istante.",
+ "16": "\"Aaaaahhhhhh!\"",
+ "20": "\"Indietro! Ucciderà anche te!\"",
+ "21": "Aren ignorò l'avvertimento. Mentre si chinava a sorreggere lo straniero ferito,",
+ "23": "la bestia piombò su di lui.",
+ "24": "Un colpo della sua enorme zampa anteriore scaraventò Aren lontano sulla sabbia.",
+ "25": "Stordito, Aren cercò una via di scampo dall'attacco della bestia... ma non c'era dove fuggire.",
+ "29": "Aren si voltò, proteggendosi la testa con le braccia, sopraffatto dal terrore.",
+ "30": "Terrore... e qualcos'altro.",
+ "31": "AAAAAAHHHHHH!!!!",
+ "33": "\"Cos'è successo?\"",
+ "34": "Poco lontano, lo straniero era inginocchiato accanto al compagno morente.",
+ "35": "\"Con... Con...\"",
+ "38": "\"Non parlare. Andremo a cercare aiuto.\"",
+ "40": "Ma l'uomo a terra sapeva che era troppo tardi.",
+ "42": "Con le ultime forze,",
+ "43": "premette un medaglione nella mano del nobile.",
+ "44": "\"Il Consorte...\"",
+ "45": "\"Mmm...\"",
+ "48": "\"Vale la vita di un uomo, questo?\"",
+ "49": {
+  "it": "Intascato il medaglione, il giovane nobile raggiunse Aren,",
+  "mbox": [
+   48,
+   86,
+   175,
+   198
+  ]
+ },
+ "53": {
+  "it": "ancora stordito, accanto a un solco vetroso nella sabbia.",
+  "mbox": [
+   48,
+   86,
+   175,
+   198
+  ]
+ },
+ "55": "\"Bel trucco.\"",
+ "54": "\"Come... cosa ho fatto?\"",
+ "56": "\"Cos'era quella cosa?\"",
+ "57": "\"Tanto per cominciare, probabilmente mi hai salvato la vita!\"",
+ "59": "\"Non lo so. Ma ha sganciato una specie di bomba incendiaria sulla nostra nave. Abbiamo dovuto salire sulle scialuppe.",
+ "58": "Sembrava interessata soprattutto a Gregor, e io ho avuto la sfortuna di stare sulla sua stessa barca.\"",
+ "60": "\"Era Gregor?\"",
+ "62": "\"Sì. Mi ha dato questo prima di morire. Hai idea di cosa sia?",
+ "63": "Se è un oggetto magico, pensavo che potessi riconoscerlo.\"",
+ "64": "\"E allora come spieghi...\"",
+ "65": "\"Io? Sono solo un garzone e stalliere nella locanda di mio padre!\"",
+ "66": "\"Non lo so!\"",
+ "67": "\"Magia? Io?\"",
+ "70": "\"Mmm. Ho sentito dire che il dono della magia può manifestarsi all'improvviso, senza preavviso...",
+ "71": "\"Come ti chiami?\"",
+ "73": "\"Sono Aren Cordelaine di Briala, milord.\"",
+ "74": "\"Ebbene, Aren, il mio nome è William Escobar di Panizo, e sono in debito con te.",
+ "75": "Considero mio dovere, in quanto quarto figlio della casata Escobar, aiutarti con questo... questo... tuo talento nascosto.\"",
+ "76": "\"Ehm, non serve. Dovrei proprio tornare alla locanda, ora...\"",
+ "78": "\"Non dire sciocchezze. Puoi venire con me a casa di mio padre e ti presenterò al nostro mago.",
+ "79": "Lui ti insegnerà a dominare e controllare la tua magia... prima che tu ti faccia del male.\"",
+ "81": "\"Come desiderate, milord. Però, se non vi dispiace, vorrei prima passare da casa ad avvisare i miei genitori.\"",
+ "83": "\"Certo. Ma basta con questa storia del 'milord', Aren.",
+ "85": {
+  "it": "Per principio, rinuncio a simili formalità quando qualcuno mi ha appena salvato la vita!\"",
+  "frames": {
+   "105": 1.0,
+   "106": 1.0,
+   "107": 1.0,
+   "108": 1.0,
+   "109": 1.0,
+   "110": 1.0,
+   "111": 1.0,
+   "112": 1.0,
+   "113": 1.0,
+   "114": 1.0,
+   "115": 1.0,
+   "116": 1.0,
+   "117": 0.5,
+   "118": 0.5,
+   "119": 0.5,
+   "120": 0.5,
+   "121": 0.5,
+   "122": 0.5,
+   "123": 0.5,
+   "124": 0.5,
+   "125": 0.5,
+   "126": 0.5,
+   "127": 0.5,
+   "128": 0.5
+  }
+ }
+}

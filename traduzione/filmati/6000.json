@@ -1,0 +1,135 @@
+{
+ "_note": "Capolettera gotica W di id 1 non riproducibile in italiano: cancellata e frase scritta per intero. 2,3,16,17,18 = parti/dissolvenze di 1 e 15; 0,4,5,13,14,19 non sono testo.",
+ "1": {
+  "it": "\"Che cos'è questa roba?\"",
+  "mbox": [
+   130,
+   255,
+   320,
+   300
+  ],
+  "tbox": [
+   134,
+   280,
+   315,
+   296
+  ],
+  "align": "center",
+  "valign": "center",
+  "pitch": 16,
+  "over_pic": true,
+  "frames": {
+   "3": 0.5,
+   "4": 1.0,
+   "5": 1.0,
+   "6": 1.0,
+   "7": 1.0,
+   "8": 1.0,
+   "9": 0.5,
+   "10": 0.5
+  }
+ },
+ "6": {
+  "it": "\"Muschio lucente. Cresce in molte grotte marine. Anche il lago dev'essere un ambiente adatto.",
+  "over_pic": true
+ },
+ "7": {
+  "it": "Ho esplorato parecchie grotte vicino a casa.\"",
+  "over_pic": true
+ },
+ "8": {
+  "it": "\"Se la caverà, sai.\"",
+  "over_pic": true
+ },
+ "9": {
+  "it": "\"Cosa?!\"",
+  "tbox": [
+   80,
+   89,
+   200,
+   101
+  ],
+  "align": "center",
+  "over_pic": true
+ },
+ "10": {
+  "it": "\"Kaelyn. Starà bene.\"",
+  "over_pic": true
+ },
+ "11": {
+  "it": "\"Già, be', abbiamo abbastanza problemi nostri senza doverci preoccupare anche di lei.\"",
+  "over_pic": true
+ },
+ "12": {
+  "it": "\"Dobbiamo essere scesi sotto il livello del mare. Il muschio comincia a diradarsi.\"",
+  "over_pic": true
+ },
+ "15": {
+  "it": "\"E allora perché più avanti c'è sempre più luce?\"",
+  "over_pic": true,
+  "frames": {
+   "19": 1.0,
+   "20": 1.0,
+   "21": 1.0,
+   "22": 1.0,
+   "23": 1.0,
+   "24": 1.0,
+   "25": 1.0,
+   "26": 1.0,
+   "27": 1.0,
+   "28": 1.0,
+   "29": 1.0,
+   "30": 1.0,
+   "31": 1.0,
+   "32": 1.0,
+   "33": 1.0,
+   "34": 1.0,
+   "35": 1.0,
+   "36": 1.0,
+   "37": 1.0,
+   "38": 1.0,
+   "39": 1.0,
+   "40": 1.0,
+   "41": 1.0,
+   "42": 1.0,
+   "43": 1.0,
+   "44": 1.0,
+   "45": 1.0,
+   "46": 1.0,
+   "47": 1.0,
+   "48": 1.0,
+   "49": 1.0,
+   "50": 1.0,
+   "51": 1.0
+  }
+ },
+ "16": {
+  "it": "\"E allora perché più avanti c'è sempre più luce?\"",
+  "_why": "solo cancellazione dell'inglese durante la dissolvenza finale",
+  "best": 44,
+  "frames": {
+   "38": 1.0,
+   "39": 1.0,
+   "40": 1.0,
+   "41": 1.0,
+   "42": 1.0,
+   "43": 1.0,
+   "44": 1.0,
+   "45": 1.0,
+   "46": 1.0,
+   "47": 1.0,
+   "48": 1.0,
+   "49": 1.0,
+   "50": 1.0,
+   "51": 1.0
+  },
+  "mbox": [
+   74,
+   282,
+   372,
+   304
+  ],
+  "over_pic": true
+ },
+ "_titoli": "fotogrammi 0-8: pagina-titolo gotica 'Chapter Six' (non toccata)"
+}

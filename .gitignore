@@ -1,0 +1,10 @@
+# file del gioco e generati: non vanno nel repository
+*.VMD
+*.vmd
+*.ZIP
+*.zip
+*.msg
+*.fon
+*.v56
+*.p56
+__pycache__/

@@ -1,0 +1,178 @@
+{
+ "_titoli": "Pagina-titolo gotica 'Chapter Four' ai fotogrammi 1-6 circa (in dissolvenza; non toccata)",
+ "6": {
+  "it": "\"Be', ho visto posti peggiori.\"",
+  "frames": {
+   "27": 0.5,
+   "30": 1.0
+  }
+ },
+ "7": {
+  "it": "\"Oh, prima o poi devi mostrarmeli.\"",
+  "frames": {
+   "28": 0.5,
+   "30": 1.0
+  }
+ },
+ "9": {
+  "it": "\"Era ora.\"",
+  "align": "center",
+  "indent": 0,
+  "over_pic": false,
+  "mbox": [
+   70,
+   86,
+   206,
+   104
+  ]
+ },
+ "13": "\"Dov'è?!\"",
+ "15": "\"Meglio che ci pensi io.\"",
+ "16": {
+  "it": "\"Non lo sappiamo, noi non c'entriamo.\"",
+  "align": "center",
+  "indent": 0,
+  "over_pic": false
+ },
+ "17": "\"Bugiardo!\"",
+ "18": "\"Non sapevamo nulla del rapimento del Consorte finché non ci hanno buttati giù dal letto nel cuore della notte! Ma ho motivo di credere che c'entri un culto chiamato i Pastori.\"",
+ "19": "\"Non fare giochetti con me, moccioso degli Escobar!",
+ "20": "Da quando sei arrivato in città non fai che domande. Domande sui Pastori, sul Consorte, sul mio agente Gregor.",
+ "21": "Vai mostrando un medaglione dei Pastori a tutta Ticoro!",
+ "22": "E qualcuno con un medaglione simile è stato visto vicino alla locanda del Consorte poco prima del rapimento. Voglio risposte!\"",
+ "24": {
+  "it": "\"Anche noi! Sapevamo di un complotto contro il Consorte, e volevamo sventarlo!",
+  "pitch": 17
+ },
+ "25": {
+  "it": "Ma prima dovevamo scoprire di cosa si trattava. L'unico indizio era il medaglione che Gregor mi ha dato prima di morire.\"",
+  "pitch": 17
+ },
+ "26": "\"Dunque! Ammetti di essere coinvolto nella morte di Gregor! Tuo padre è in combutta con i Pastori, non è vero?",
+ "28": "Scommetto che c'è dentro anche Sheffield, e che li finanzia per scompigliare gli affari ticorani e indebolire la mia posizione nella Shira.",
+ "29": {
+  "it": "Ebbene, questo rapimento, palese tentativo di mettermi in imbarazzo e farmi perdere il favore dell'Imperatore, si ritorcerà contro Pianda quando sarete portati davanti alle Ombre Imperiali e al Gran Tribunale!\"",
+  "tbox": [
+   55,
+   223,
+   395,
+   305
+  ],
+  "align": "center",
+  "indent": 0
+ },
+ "42": "\"Il Gran Tribunale?!\"",
+ "48": {
+  "it": "\"Avrei preferito risolvere la cosa... in privato, ma la voce si è sparsa per la città come",
+  "frames": {
+   "50": 0.5,
+   "51": 0.5,
+   "52": 0.5,
+   "53": 0.5,
+   "54": 0.5,
+   "55": 0.5,
+   "56": 0.5,
+   "57": 0.5,
+   "58": 0.5,
+   "59": 1.0,
+   "60": 1.0,
+   "61": 1.0,
+   "62": 1.0,
+   "63": 1.0,
+   "64": 1.0,
+   "65": 1.0,
+   "66": 1.0,
+   "67": 1.0,
+   "68": 1.0,
+   "69": 1.0,
+   "70": 1.0,
+   "71": 1.0,
+   "72": 1.0,
+   "73": 1.0,
+   "74": 1.0
+  }
+ },
+ "52": "la peste d'estate. I soldati imperiali stanno già venendo a scortarvi a palazzo per... un interrogatorio.",
+ "56": {
+  "it": "La magia delle Ombre può penetrarvi la mente e scoprire i vostri veri pensieri. Un processo doloroso, dicono, specie se resistete. Ed estenuante -- la usano di rado. Ma nel vostro caso, di certo faranno un'eccezione.\"",
+  "tbox": [
+   60,
+   224,
+   390,
+   305
+  ],
+  "align": "center",
+  "indent": 0
+ },
+ "63": "\"Direi che è andata piuttosto bene, non trovi?\"",
+ "64": "Nell'oscurità, lo sguardo omicida di William passò inosservato.",
+ "68": {
+  "it": "Più tardi quel giorno, i soldati imperiali caricarono il terzetto",
+  "over_pic": true
+ },
+ "73": {
+  "it": "su un carro per il viaggio verso la capitale. Quella notte, la colonna si fermò per accamparsi,",
+  "over_pic": false
+ },
+ "74": {
+  "it": "lasciando due guardie a sorvegliare i prigionieri.",
+  "over_pic": false
+ },
+ "76": {
+  "it": "\"Maledetti insetti.\"",
+  "align": "center",
+  "indent": 0,
+  "over_pic": false
+ },
+ "77": {
+  "it": "\"AHI! Schifosi insetti. Hanno punto anche te?\"",
+  "align": "center",
+  "indent": 0,
+  "over_pic": false
+ },
+ "78": {
+  "it": "\"Hai detto qualcosa, Eric?\"",
+  "align": "center",
+  "indent": 0,
+  "over_pic": false
+ },
+ "79": {
+  "it": "\"Eric?\"",
+  "align": "center",
+  "indent": 0,
+  "frames": {
+   "119": 1.0,
+   "120": 1.0,
+   "121": 0.9,
+   "122": 0.8
+  },
+  "over_pic": false
+ },
+ "88": {
+  "it": "\"C'è posto su quel carro per un altro, piccola arciera?\"",
+  "frames": {
+   "128": 0.5,
+   "130": 1.0
+  },
+  "over_pic": false,
+  "tbox": [
+   50,
+   89,
+   215,
+   302
+  ]
+ },
+ "_note": "'frames' sovrascritto per 6, 7, 79, 88 per evitare fantasmi italiani nei fotogrammi 26 e 126 (finestra 'near' del renderer); 86 e 89 reinseriti con lo stesso testo per proteggerli dalla dissolvenza di 79",
+ "86": {
+  "it": "\"Ohhh...\"",
+  "align": "center",
+  "indent": 0,
+  "over_pic": false
+ },
+ "89": {
+  "it": "\"Raal!\"",
+  "align": "center",
+  "indent": 0,
+  "over_pic": false
+ }
+}

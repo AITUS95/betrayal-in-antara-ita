@@ -1,0 +1,117 @@
+{
+ "_titoli": "Pagina-titolo gotica 'Chapter Three' (fotogrammi 0-10 circa, in dissolvenza con l'immagine), non toccata.",
+ "_note": "id 30: l'originale scrive 'Ticor' (sic), mantenuto. id 37 duplicato in dissolvenza di 36. clean.png: pagina sinistra ricomposta da fotogrammi senza testo (mediana conteneva 'I almost forgot...'). 'frames' espliciti (semantica 'fixed') su id 8, 14, 16, 20, 25, 35, 36: elimina alfa spurie e copre la dissolvenza finale.",
+ "8": {
+  "it": "h, guarda! Un banco di frecce.\nMe ne servirebbero di nuove.\"",
+  "keep": [
+   [
+    114,
+    250,
+    157,
+    270
+   ],
+   [
+    114,
+    270,
+    151,
+    286
+   ]
+  ],
+  "tbox": [
+   100,
+   271,
+   370,
+   302
+  ],
+  "align": "left",
+  "valign": "top",
+  "indent": 52,
+  "pitch": 15,
+  "frames": {
+   "13": 1.0
+  }
+ },
+ "9": "\"Non preferiresti un nastro di seta per i capelli? Te ne compro uno... verde, direi, intonato ai tuoi occhi.\"",
+ "11": "Kaelyn scrutò il volto di William in cerca di un segno di scherno ma, non trovandone, decise di cambiare argomento.",
+ "12": "\"Ehi, abbiamo perso qualcuno.\"",
+ "15": "\"Non ci sono feste di primavera dalle tue parti, Aren?\"",
+ "14": {
+  "it": "\"Non come questa. Non so nemmeno dove guardare prima.\"",
+  "frames": {
+   "18": 1.0
+  }
+ },
+ "16": {
+  "it": "\"Prima rifocilliamo l'uomo che è in noi, poi facciamo un giro.\"",
+  "frames": {
+   "19": 1.0
+  }
+ },
+ "19": "\"Direi che anche la donna che è in me è d'accordo!\"",
+ "20": {
+  "it": "\"Mmmm. Buono.\"",
+  "frames": {
+   "23": 1.0
+  }
+ },
+ "25": {
+  "it": "Con tutto quel cibo meraviglioso che cuoceva intorno a loro, non sapevano da dove cominciare -- finché un divino profumo d'aglio ed erbe li attirò al banco di un cuoco di Ravenne.",
+  "tbox": [
+   60,
+   241,
+   390,
+   305
+  ],
+  "pitch": 16,
+  "valign": "top",
+  "align": "center",
+  "frames": {
+   "21": 1.0
+  }
+ },
+ "26": "\"Grazie! Adoro le tortine d'agnello di Ravenne.\"",
+ "28": "Con lo stomaco pieno, continuarono a esplorare,",
+ "29": "\"Sono vere piume di falco stellato?\"",
+ "30": "\"Le migliori di tutta Ticor.\"",
+ "35": {
+  "it": "L'arrivo alle porte della città riportò William ai suoi doveri.",
+  "mbox": [
+   100,
+   271,
+   350,
+   302
+  ],
+  "frames": {
+   "27": 1.0
+  }
+ },
+ "36": {
+  "it": "\"Quasi dimenticavo... siamo qui per un motivo. Andiamo.\"",
+  "frames": {
+   "28": 1.0,
+   "29": 1.0,
+   "30": 1.0,
+   "31": 1.0,
+   "32": 1.0,
+   "33": 1.0,
+   "34": 1.0,
+   "35": 1.0,
+   "36": 1.0,
+   "37": 1.0,
+   "38": 1.0,
+   "39": 1.0,
+   "40": 1.0,
+   "41": 1.0,
+   "42": 1.0,
+   "43": 1.0,
+   "44": 1.0,
+   "45": 1.0,
+   "46": 1.0,
+   "47": 1.0,
+   "48": 1.0,
+   "49": 1.0,
+   "50": 1.0,
+   "51": 1.0
+  }
+ }
+}

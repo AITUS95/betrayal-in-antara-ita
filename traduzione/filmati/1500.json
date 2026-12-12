@@ -1,0 +1,504 @@
+{
+ "_titoli": "nessuna pagina-titolo gotica",
+ "17": {
+  "it": "iente male, questa catapecchia... Un po' piccola, forse, ma non si può avere tutto...\"",
+  "keep": [
+   [
+    58,
+    66,
+    112,
+    88
+   ],
+   [
+    58,
+    89,
+    109,
+    100
+   ]
+  ],
+  "tbox": [
+   62,
+   89,
+   228,
+   160
+  ],
+  "align": "left",
+  "indent": 52,
+  "over_pic": true
+ },
+ "22": {
+  "it": "\"Ah, il giovane padrone! Bentornato a casa, signore.\"",
+  "over_pic": true,
+  "tbox": [
+   50,
+   90,
+   226,
+   302
+  ],
+  "align": "center"
+ },
+ "23": {
+  "it": "\"Salve, Janson.\"",
+  "over_pic": true,
+  "tbox": [
+   50,
+   89,
+   226,
+   302
+  ],
+  "align": "center"
+ },
+ "26": {
+  "it": "\"Vostro padre è a cena, milord. Comunque, se volete...\"",
+  "over_pic": true,
+  "tbox": [
+   49,
+   89,
+   227,
+   302
+  ]
+ },
+ "25": {
+  "it": "\"Non disturbarti, Janson, amico mio. Gli farò una sorpresa!\"",
+  "over_pic": true,
+  "tbox": [
+   50,
+   88,
+   226,
+   302
+  ]
+ },
+ "28": {
+  "it": "\"Se gli armatori pensano di ottenere qualcosa scioperando,",
+  "over_pic": false,
+  "tbox": [
+   80,
+   271,
+   371,
+   304
+  ],
+  "align": "center",
+  "valign": "bottom"
+ },
+ "29": {
+  "it": "hanno allungato troppo la birra con l'acqua di mare.\"",
+  "over_pic": false,
+  "tbox": [
+   92,
+   272,
+   356,
+   301
+  ],
+  "align": "center",
+  "valign": "bottom"
+ },
+ "30": {
+  "it": "\"Proprio quando pensavi di esserti liberato di me per sempre ...\"",
+  "over_pic": false,
+  "tbox": [
+   96,
+   272,
+   368,
+   304
+  ],
+  "align": "center",
+  "valign": "bottom"
+ },
+ "34": {
+  "it": "\"Ti sono mancato?\"",
+  "over_pic": false,
+  "tbox": [
+   42,
+   286,
+   404,
+   298
+  ],
+  "align": "center",
+  "valign": "bottom"
+ },
+ "35": {
+  "it": "\"Oh, non molto. Vieni qui e abbraccia tua madre, briccone.\"",
+  "over_pic": false,
+  "tbox": [
+   72,
+   272,
+   380,
+   304
+  ],
+  "align": "center",
+  "valign": "bottom"
+ },
+ "39": {
+  "it": "\"Mamma, lui è Aren. Se non fosse per il suo coraggio, avresti un figlio in meno.",
+  "over_pic": true,
+  "tbox": [
+   66,
+   259,
+   381,
+   293
+  ],
+  "align": "center",
+  "valign": "bottom"
+ },
+ "38": {
+  "it": "E lei è Kaelyn, la nostra damigella in pericolo di turno.\"",
+  "over_pic": false,
+  "tbox": [
+   99,
+   258,
+   349,
+   289
+  ],
+  "align": "center",
+  "valign": "bottom"
+ },
+ "40": {
+  "it": "\"Benvenuti. A quanto pare avete vissuto delle avventure. Ce le racconterete a cena.",
+  "over_pic": false,
+  "tbox": [
+   53,
+   262,
+   399,
+   296
+  ],
+  "align": "center",
+  "valign": "bottom"
+ },
+ "41": {
+  "it": "Linaya, per favore, aggiungi tre posti a tavola.\"",
+  "over_pic": false,
+  "tbox": [
+   114,
+   258,
+   330,
+   293
+  ],
+  "align": "center",
+  "valign": "bottom"
+ },
+ "43": {
+  "it": "\"Damigella in pericolo? Gliela do io, la damigella\"",
+  "over_pic": false,
+  "tbox": [
+   42,
+   288,
+   404,
+   300
+  ],
+  "align": "center",
+  "valign": "bottom",
+  "size": 15
+ },
+ "44": {
+  "it": "\"Salve, padre.\"",
+  "over_pic": false,
+  "tbox": [
+   42,
+   286,
+   404,
+   300
+  ],
+  "align": "center",
+  "valign": "bottom"
+ },
+ "45": {
+  "it": "\"Un momento, figliolo.\"",
+  "over_pic": false,
+  "tbox": [
+   42,
+   284,
+   404,
+   296
+  ],
+  "align": "center",
+  "valign": "bottom"
+ },
+ "46": {
+  "it": "\"Allora, comincia dall'inizio. Che ne pensi di Selana Sheffield?\"",
+  "over_pic": true,
+  "tbox": [
+   50,
+   88,
+   226,
+   302
+  ]
+ },
+ "47": {
+  "it": "\"Oh, era carina. Ma sembrava avercela con me. Forse l'idea di un matrimonio combinato non piace a lei più di quanto piaccia a me.\"",
+  "over_pic": true,
+  "tbox": [
+   50,
+   89,
+   226,
+   302
+  ]
+ },
+ "48": {
+  "it": "\"William, sai bene quali vantaggi porterebbe alla nostra casata un'alleanza con Lord Sheffield.\"",
+  "over_pic": true,
+  "tbox": [
+   48,
+   89,
+   229,
+   302
+  ]
+ },
+ "50": {
+  "it": "\"Sì, padre.\"",
+  "over_pic": true,
+  "tbox": [
+   50,
+   89,
+   226,
+   302
+  ],
+  "align": "center"
+ },
+ "51": {
+  "it": "\"Non è il momento di discuterne. Raccontaci dei tuoi viaggi. Non pensavamo che saresti stato via così a lungo.\"",
+  "over_pic": true,
+  "tbox": [
+   50,
+   89,
+   226,
+   302
+  ]
+ },
+ "55": {
+  "it": "William raccontò ai genitori il suo viaggio.",
+  "over_pic": false,
+  "tbox": [
+   42,
+   286,
+   404,
+   302
+  ],
+  "align": "center",
+  "valign": "bottom"
+ },
+ "57": {
+  "it": "Irritato dalle notizie sulle scorrerie dei Montari, Nathan giurò di mandare truppe a ricacciarli nelle loro caverne.",
+  "over_pic": true,
+  "tbox": [
+   66,
+   256,
+   388,
+   305
+  ],
+  "align": "center",
+  "valign": "bottom"
+ },
+ "58": {
+  "it": "Mostrò però solo un vago interesse per l'attacco in mare, finché William non gli parlò",
+  "over_pic": false,
+  "tbox": [
+   45,
+   273,
+   403,
+   302
+  ],
+  "align": "center",
+  "valign": "bottom"
+ },
+ "63": {
+  "it": "della magia usata da Aren per sconfiggere l'enorme creatura.",
+  "over_pic": true,
+  "tbox": [
+   50,
+   91,
+   226,
+   302
+  ]
+ },
+ "67": {
+  "it": "\"...e ho pensato che Finch potesse insegnare ad Aren a usare il suo potere.\"",
+  "over_pic": false,
+  "tbox": [
+   80,
+   274,
+   368,
+   306
+  ],
+  "align": "center",
+  "valign": "bottom"
+ },
+ "68": {
+  "it": "\"Senza dubbio, un mago non addestrato è un pericolo per sé e per chiunque gli stia intorno.",
+  "over_pic": true,
+  "tbox": [
+   50,
+   89,
+   226,
+   302
+  ]
+ },
+ "70": {
+  "it": "Purtroppo il nostro illustre mago di corte si è rintanato nella sua buca a nord di Midova, accidenti a lui.",
+  "over_pic": true,
+  "tbox": [
+   47,
+   89,
+   230,
+   302
+  ]
+ },
+ "69": {
+  "it": "William, porta Aren da Finch. Domattina, presto, prima che abbia occasione di trasformare per sbaglio qualcuno in pietra.\"",
+  "over_pic": true,
+  "tbox": [
+   50,
+   89,
+   226,
+   302
+  ]
+ },
+ "71": {
+  "it": "Aren arrossì alle parole di Lord Escobar. Per aiutare l'amico a nascondere l'imbarazzo,",
+  "over_pic": true,
+  "tbox": [
+   50,
+   89,
+   226,
+   302
+  ]
+ },
+ "74": {
+  "it": "William riprese il racconto, riferendo le enigmatiche ultime parole di Gregor. Dopo aver chiesto al figlio ogni dettaglio, il padre di William si appoggiò allo schienale per riflettere.",
+  "over_pic": true,
+  "tbox": [
+   47,
+   90,
+   226,
+   302
+  ]
+ },
+ "75": {
+  "it": "\"Il Consorte Imperiale passerà per Ticoro, in viaggio verso il Palazzo. Il messaggio di questo Gregor potrebbe significare che il Consorte è in pericolo, oppure che è una minaccia.",
+  "over_pic": true,
+  "tbox": [
+   50,
+   89,
+   228,
+   302
+  ]
+ },
+ "73": {
+  "it": "In entrambi i casi, Lord Caverton si troverebbe in grande imbarazzo.",
+  "over_pic": true,
+  "tbox": [
+   50,
+   89,
+   227,
+   302
+  ]
+ },
+ "77": {
+  "it": "Per quanto mi piacerebbe veder Caverton contorcersi, averlo in debito con me sarebbe molto più soddisfacente.",
+  "over_pic": true,
+  "tbox": [
+   50,
+   89,
+   226,
+   302
+  ]
+ },
+ "85": {
+  "it": "Devo scoprire il significato di quel messaggio.\"",
+  "over_pic": true,
+  "tbox": [
+   50,
+   90,
+   226,
+   302
+  ]
+ },
+ "86": {
+  "it": "\"Poiché Gregor ha affidato a me le sue ultime parole, sento che è mio dovere...\"",
+  "over_pic": true,
+  "tbox": [
+   50,
+   89,
+   226,
+   302
+  ]
+ },
+ "88": {
+  "it": "\"Graham è via e Matthew sta trattando con la Gilda degli Armatori...\"",
+  "over_pic": true,
+  "tbox": [
+   50,
+   91,
+   226,
+   302
+  ]
+ },
+ "87": {
+  "it": "\"Padre, credo davvero di...\"",
+  "over_pic": true,
+  "tbox": [
+   50,
+   90,
+   226,
+   302
+  ],
+  "align": "center"
+ },
+ "89": {
+  "it": "\"Che il Cancelliere Garek mi raggiunga nello studio.\"",
+  "over_pic": true,
+  "tbox": [
+   48,
+   90,
+   226,
+   302
+  ],
+  "align": "center"
+ },
+ "94": {
+  "it": "\"Meglio andare a dormire. Domattina ci aspetta un lungo viaggio.\"",
+  "over_pic": false,
+  "tbox": [
+   70,
+   261,
+   382,
+   294
+  ],
+  "align": "center",
+  "valign": "bottom"
+ },
+ "107": {
+  "it": "\"Mi accompagnerai tu dal mago Finch?\"",
+  "over_pic": true,
+  "tbox": [
+   48,
+   90,
+   227,
+   302
+  ],
+  "align": "center"
+ },
+ "108": {
+  "it": "\"Certo. È ciò che desidera mio padre, no?\"",
+  "over_pic": true,
+  "tbox": [
+   50,
+   90,
+   226,
+   302
+  ]
+ },
+ "_over_pic": "over_pic=true ovunque: clean.png contiene ombre di testo (didascalie quasi sempre presenti nello stesso punto), quindi si usa l'inpainting invece della lastra pulita",
+ "31": {
+  "it": "\"Willy!\"",
+  "_n": "identico all'originale; serve perché la 34 non 'sanguini' nel fotogramma 26",
+  "over_pic": false,
+  "tbox": [
+   42,
+   286,
+   404,
+   298
+  ],
+  "align": "center",
+  "valign": "bottom"
+ }
+}

@@ -1,0 +1,65 @@
+{"id": "10501:97", "it": "Incantesimo in studio"}
+{"id": "10600:0", "it": "Lancio dell'incantesimo:  seleziona un incantesimo, imposta la potenza e fai clic con il pulsante principale del mouse.  "}
+{"id": "10600:1", "it": "Esci senza lanciare l'incantesimo."}
+{"id": "10600:2", "it": "Creazione incantesimi: studia nuovi incantesimi."}
+{"id": "10600:4", "it": "Lancia l'incantesimo scelto."}
+{"id": "10600:5", "it": "Lancia incantesimo"}
+{"id": "10600:6", "it": "Costo dell'incantesimo in punti di Resistenza o di Salute."}
+{"id": "10600:7", "it": "Potenza:"}
+{"id": "10600:8", "it": "La freccia in su aumenta la potenza dell'incantesimo attuale.\r\nLa freccia in giù diminuisce la potenza dell'incantesimo attuale.\r\n"}
+{"id": "10600:9", "it": "Fai clic su una gemma attiva per impostare la potenza dell'incantesimo attuale.  Le gemme grigie non sono attive."}
+{"id": "10600:10", "it": "Fai clic su uno spicchio per mostrare tutti gli incantesimi disponibili di quel gruppo."}
+{"id": "10600:11", "it": "Incantesimi ad area"}
+{"id": "10600:12", "it": "Incantesimi a contatto"}
+{"id": "10600:13", "it": "Incantesimi a vista"}
+{"id": "10600:14", "it": "Incantesimi vari"}
+{"id": "10600:15", "it": "Incantesimi non di combattimento"}
+{"id": "10600:16", "it": "Incantesimi di protezione"}
+{"id": "10700:0", "it": "Annullare l'incantesimo?"}
+{"id": "10700:1", "it": "Annullare il tiro?"}
+{"id": "10700:2", "it": "Annullare il turno di @?"}
+{"id": "10700:3", "it": "Annulla"}
+{"id": "10700:4", "it": "Controllato dal computer"}
+{"id": "10700:5", "it": "Se selezionato, il computer controlla il personaggio in combattimento senza chiedere l'intervento del giocatore.\r\n\r\nSe nella schermata Opzioni è selezionata l'opzione Mantieni impostazioni combattimento automatico, queste impostazioni restano valide tra una battaglia e l'altra.  Altrimenti, all'inizio di ogni combattimento i personaggi sono controllati dal giocatore."}
+{"id": "10700:6", "it": "Pulsante combattimento automatico"}
+{"id": "10700:8", "it": "Controllato dal giocatore"}
+{"id": "10700:9", "it": "I nemici uscirono allo scoperto per affrontarli da ogni lato, ma i compagni avevano già avvertito la loro presenza.  Non avrebbero potuto evitare lo scontro, ma almeno erano pronti."}
+{"id": "10700:10", "it": "I nemici comparvero tutt'intorno, uscendo dall'ombra per circondarli.  @ ebbe appena il tempo di maledirsi per essere finit$ dritt$ nell'imboscata prima che piombassero su #."}
+{"id": "10700:11", "it": "Tiro con l'arco/Proiettili"}
+{"id": "10700:13", "it": "A questa distanza, @ non riusciva a capire nulla delle capacità del nemico."}
+{"id": "10700:21", "it": "A quella distanza, @ riuscì a valutare quanto segue:"}
+{"id": "10700:22", "it": "Pulsante d'attacco."}
+{"id": "10700:23", "it": "Combattimento automatico: stabilisci quali personaggi sono controllati dal giocatore e quali dal computer durante il combattimento."}
+{"id": "10700:24", "it": "Incantesimi: lancia un incantesimo dal repertorio di un incantatore."}
+{"id": "10700:25", "it": "Difesa: concentrati solo sul parare gli attacchi nemici."}
+{"id": "10700:26", "it": "Riposo: recupera la resistenza perduta."}
+{"id": "10700:27", "it": "Ritirata: tenta di far ritirare il gruppo dal combattimento."}
+{"id": "10700:28", "it": "Tira: scocca una freccia."}
+{"id": "10700:29", "it": "Modalità d'attacco attuale: Taglio (danni alti, precisione bassa)\r\n\r\nPremendo questo pulsante si passa da una modalità d'attacco in mischia all'altra."}
+{"id": "10700:30", "it": "Modalità d'attacco attuale: Fendente (danni e precisione normali)\r\n\r\nPremendo questo pulsante si passa da una modalità d'attacco in mischia all'altra."}
+{"id": "10700:31", "it": "Modalità d'attacco attuale: Affondo (danni bassi, precisione alta)\r\n\r\nPremendo questo pulsante si passa da una modalità d'attacco in mischia all'altra."}
+{"id": "10700:35", "it": "Ad Aren si annebbiò la vista mentre William lo aiutava a rialzarsi.  \"Non ce la...\" rantolò.  \"Sto... morendo...\"\r\n\r\nWilliam lo interruppe.  \"Non parlare così.  Forza, andiamo a cercarti aiuto.\""}
+{"id": "10700:36", "it": "Kaelyn si sforzò di mettere a fuoco.  Le sue ferite erano profonde.  Prese un respiro affannoso e si rimise in piedi barcollando.  \"Sto bene\", disse per rassicurarli.  Ma mentre il mondo le si sfocava davanti agli occhi, si corresse in fretta: \"Però forse un po' d'aiuto non guasterebbe.\""}
+{"id": "10700:37", "it": "Raal aveva la testa in fiamme.  Reggendosi a stento in piedi, concentrò tutte le energie rimaste nel controllare la follia delle ferite che minacciava di travolgerlo.  Quando Kaelyn si avvicinò, cercò di scostarla.  \"Va', Kaelyn\", riuscì a dire.  \"Lasciami.\"\r\n\r\nKaelyn lo sorresse con decisione.  \"Mi conosci meglio di così, Raal.  Forza, andiamo a cercarti aiuto.\""}
+{"id": "10700:38", "it": "William gemette mentre Aren lo tirava in piedi, con il mondo che gli girava intorno.  \"Ugh... lasciami, Aren\", mormorò.  \"Sono ferito troppo gravemente--\"\r\n\r\nAren si passò il braccio di William sulle spalle.  \"Non ti lascio.  Ce la farai, dobbiamo solo trovarti aiuto.\""}
+{"id": "10700:39", "it": "Kaelyn si inginocchiò accanto ad Aren, preoccupata.  \"Aren, stai bene?  Riesci a muoverti?\"\r\n\r\nAren si strinse il fianco.  \"Non... ne sono sicuro\", rantolò mentre Kaelyn lo tirava in piedi.  \"Fa male.\"\r\n\r\n\"Piano\", gli consigliò Kaelyn.  \"Dovremo trovarti aiuto.\"\r\n\r\n\"Nemmeno io ballerò per un po', se a qualcuno interessa\", gridò William poco lontano.\r\n\r\n\"Troveremo aiuto anche per te\", lo rassicurò Kaelyn.  Mentre aiutava Aren a camminare, William si mise al passo accanto a loro."}
+{"id": "10700:40", "it": "@ crollò a terra, le ferite ebbero infine la meglio sulla sua resistenza.  Cercando con lo sguardo i compagni, vide di essere l'ultim$ a cadere.  Mentre l'oscurità avvolgeva #, @ inveì contro l'ingiustizia di tutto questo e provò una fitta di rimpianto al pensiero di non poter dire addio alla sua famiglia."}
+{"id": "10700:41", "it": "William cercò di rimettersi in piedi, ma le ferite erano troppo gravi.  Vide i compagni accasciati a terra poco lontano.  Mentre l'oscurità lo inghiottiva, William provò un rimpianto angoscioso per averli delusi proprio quando avevano più bisogno di lui."}
+{"id": "10700:42", "it": "Kaelyn si strinse debolmente il petto, maledicendo i capricci volubili di Henne che l'avevano portata a Ticoro.  Il suo corpo sarebbe stato trovato in un canale di scolo e gettato in qualche fossa senza nome.  Non avrebbe mai più rivisto suo padre, e lui non avrebbe mai saputo che fine avesse fatto.  \"Maledizione\", pensò mentre il gelo la stringeva.  \"Odio le città.\""}
+{"id": "10700:43", "it": "Ad Aren si annebbiò la vista mentre le forze lo abbandonavano, e capì che la sua ora era giunta.  Avrebbe voluto passare un'altra sera con i suoi genitori accanto al focolare del Leone Sputante, ma il suo rimpianto più grande era che non avrebbe mai saputo che cosa era successo al Consorte."}
+{"id": "10700:44", "it": "Raal ansimava, il pelo impastato di sangue.  Krrrfrrrlaak lo avrebbe rimproverato per aver seguito una via di violenza.  Ma non avrebbe più rivisto Krrrfrrrlaak, e non si sarebbe mai unito al legame ancestrale dei Grrrlf.  La testa gli ricadde di lato mentre la morte lo prendeva, e l'ultima cosa che vide fu il corpo immobile di Kaelyn accanto a lui."}
+{"id": "10700:45", "it": "William si strinse il petto e fissò le mani intrise di sangue.  Senza dubbio la loro morte sarebbe stata vista come una sorta di giustizia, dando credito alle accuse contro di loro.  Non avrebbe mai riscattato il suo nome, mai dimostrato la sua innocenza.  La vista gli si offuscò.  Mentre perdeva i sensi, William credette di vedere suo padre che, alla fine, lo guardava dall'alto con delusione negli occhi."}
+{"id": "10700:46", "it": "Kaelyn strinse i denti contro il dolore.  Si trascinò fino al corpo insanguinato di Raal, gli occhi colmi di lacrime per la lealtà e il sacrificio dell'amico.  E tutto per nulla.  Sarebbe morta nel disonore, il suo nome infangato da una falsa accusa, il suo debito con William e Aren non saldato.  Allungò la mano mentre la vita la lasciava, stringendo la mano senza vita di Raal in un ultimo addio."}
+{"id": "10700:47", "it": "William avrebbe voluto urlare-- non di dolore, ma di rabbia.  Erano così vicini!  Avevano fatto tanta strada, solo per finire così.  Vide Kaelyn e Aren lì accanto, quasi senza più forze, e lesse la stessa angoscia nei loro occhi.  Il loro fallimento era costato loro la vita-- e le anime di due innocenti."}
+{"id": "10700:49", "it": "@ trasse un profondo respiro e sfoderò l'arma mentre gli avversari avanzavano verso di loro.  Sembrava che si finisse sempre così.  Piantando bene i piedi a terra, si preparò alla battaglia. "}
+{"id": "10700:50", "it": "Mentre gli avversari li stringevano da presso, i compagni si prepararono alla battaglia.  @ strinse i denti, giurando che, se qualcuno fosse uscito vivo da quello scontro, sarebbe stat$ ^."}
+{"id": "10700:51", "it": "Mancato"}
+{"id": "10700:52", "it": "@ cercò di ritirarsi, ma ogni via di fuga si chiudeva man mano che si avvicinava.  Per ora, la ritirata era impossibile."}
+{"id": "10700:53", "it": "'Ripiegate!' gridò @.  I membri del gruppo manovrarono finché non ebbero la strada libera da dove erano venuti.  Poi corsero via.  A @ bruciava, ma non c'era onore nel morire inutilmente."}
+{"id": "10700:54", "it": "Taglio"}
+{"id": "10700:55", "it": "Fendente"}
+{"id": "10700:56", "it": "Affondo"}
+{"id": "10700:57", "it": "un nemico"}
+{"id": "10700:58", "it": "un alleato"}
+{"id": "10700:59", "it": "Precisione: %d%% - Difesa nemica"}
+{"id": "10700:60", "it": "Precisione: %d%%-%d%% - Difesa nemica"}
