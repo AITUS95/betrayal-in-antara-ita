@@ -3,12 +3,14 @@
 The text is cleaned and split into sentences; each sentence is synthesized without its final period
 (XTTS sometimes pronounces "punto"), then the pieces are joined with natural pauses."""
 import re, numpy as np
+from pronuncia import respell
 
 VOICES = {1: 'Zacharie Aimilios', 3: 'Viktor Menelaos', 4: 'Rosemary Okafor', 23: 'Damien Black', 'narratore': 'Baldur Sanjin'}
 SR_TTS = 24000
 
 def clean(text):
     t = re.sub(r'\([^)]*\)', ' ', text)                 # stage directions: (SARCASTIC), (WHISPER)...
+    t = respell(t)
     t = t.replace('“', '"').replace('”', '"').replace('«', '"').replace('»', '"')
     t = re.sub(r'(^|\s)["\']+|["]+(?=\s|$|[.,!?])', ' ', t)  # quotes (keep apostrophes inside words)
     t = t.replace('. . .', '...').replace('…', '...')

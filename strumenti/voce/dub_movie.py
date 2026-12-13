@@ -67,16 +67,19 @@ for n in sys.argv[1:]:
     out_voc = np.zeros_like(voc); keep = np.ones_like(voc); t_free = 0.0
     for i, L in enumerate(lines):
         nxt = lines[i + 1]['s'] if i + 1 < len(lines) else len(voc) / rate
+        avail0 = nxt - L['s'] - 0.1; w = L['w']; dur = len(w) / rate
+        # natural speed always: if the line is longer than its slot, start it a little earlier (up to 0.8 s, only
+        # into silence already free) and let it end later; the following lines shift accordingly
         start = max(L['s'], t_free + 0.12)
-        avail = max(0.3, nxt - start - 0.1); w = L['w']; dur = len(w) / rate
-        if dur > avail:   # too long: say it again faster (the synthesizer itself speeds up, no time-stretch)
-            f = dur / avail
-            f = min(1.4, f) if dur / 1.25 - avail > 1.0 else min(1.25, f)
-            wer2, w2, heard2 = render(L['it'], L['voice'][0], L['voice'][1], rate, speed=f * 1.03)
+        if dur > avail0: start = max(t_free + 0.12, L['s'] - min(0.8, dur - avail0))
+        if start + dur > nxt - 0.1 + 0.3:   # would lag: let the synthesizer speak at most 10% faster
+            f = min(1.10, dur / max(0.3, nxt - 0.1 - start))
+            wer2, w2, heard2 = render(L['it'], L['voice'][0], L['voice'][1], rate, speed=f)
             if wer2 <= L['wer'] + 0.05 and len(w2) < len(w):
-                w = w2 * (rms(L['w'][np.abs(L['w']) > 0.02]) / max(1e-4, rms(w2[np.abs(w2) > 0.02]))); L.update(wer=round(wer2, 3), heard=heard2)
-            dur = len(w) / rate
-        L.update(start=round(start, 2), dur=round(dur, 2), stretch=round(len(L['w']) / max(1, len(w)), 3), late=round(start + dur - nxt, 2))
+                w = w2 * (rms(w[np.abs(w) > 0.02]) / max(1e-4, rms(w2[np.abs(w2) > 0.02]))); dur = len(w) / rate
+                L.update(wer=round(wer2, 3), heard=heard2, speed=round(f, 2))
+        if start + dur > len(voc) / rate - 0.1: start = max(t_free + 0.05, len(voc) / rate - 0.1 - dur)   # never cut at the end
+        L.update(start=round(start, 2), dur=round(dur, 2), late=round(start + dur - nxt, 2))
         a = int(start * rate); b = min(len(voc), a + len(w)); out_voc[a:b] += w[:b - a]; t_free = start + dur
         # mute the original voice for this caption
         m0, m1 = int((L['s'] - 0.05) * rate), int((L['e'] + 0.2) * rate); keep[max(0, m0):m1] = 0
@@ -90,5 +93,5 @@ for n in sys.argv[1:]:
     assert len(orig) == len(mix)
     replace(v, mix, f'game/ita/{n}.VMD')
     chk, _ = decode(VMD(open(f'game/ita/{n}.VMD', 'rb').read()))
-    print(n, 'battute', len(lines), 'ritardo max', max([L['late'] for L in lines] + [0]), 'accelerate', sum(L['stretch'] > 1.01 for L in lines),
+    print(n, 'battute', len(lines), 'ritardo max', max([L['late'] for L in lines] + [0]), 'anticipate', sum(L['start'] < L['s'] - 0.05 for L in lines),
           'wer>10%', sum(L['wer'] > 0.1 for L in lines), 'verifica', float(np.abs(chk - np.clip(np.round(mix * 128) / 128, -1, 127 / 128)).max()) < 0.01, flush=True)
