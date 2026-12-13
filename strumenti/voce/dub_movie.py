@@ -22,11 +22,10 @@ def strip_interj(it):
     while i < len(ws) - 1 and interj(ws[i]): i += 1
     out = ' '.join(ws[i:]); return (('"' + out.lstrip('"')) if it.startswith('"') and not out.startswith('"') else out)
 
-def render(text, voice, shift, rate):
+def render(text, voice, shift, rate, speed=1.0):
     exp = ' '.join(c for c, _ in pieces(text)); best = None
     for temp in (0.65, 0.55, 0.75):
-        w = synth(tts, text, voice, temperature=temp)
-        if shift: w = librosa.effects.pitch_shift(w, sr=SR_TTS, n_steps=shift)
+        w = synth(tts, text, [voice, shift], temperature=temp, speed=speed)
         w = librosa.resample(w, orig_sr=SR_TTS, target_sr=rate)
         heard = transcribe(librosa.resample(w, orig_sr=rate, target_sr=16000)); d, wer = diff(exp, heard)
         if best is None or wer < best[0]: best = (wer, w, heard)
@@ -70,10 +69,13 @@ for n in sys.argv[1:]:
         nxt = lines[i + 1]['s'] if i + 1 < len(lines) else len(voc) / rate
         start = max(L['s'], t_free + 0.12)
         avail = max(0.3, nxt - start - 0.1); w = L['w']; dur = len(w) / rate
-        if dur > avail:
+        if dur > avail:   # too long: say it again faster (the synthesizer itself speeds up, no time-stretch)
             f = dur / avail
-            f = min(1.4, f) if dur / 1.25 - avail > 1.0 else min(1.25, f)   # faster only to avoid lagging >1 s
-            w = librosa.effects.time_stretch(w, rate=f); dur = len(w) / rate
+            f = min(1.4, f) if dur / 1.25 - avail > 1.0 else min(1.25, f)
+            wer2, w2, heard2 = render(L['it'], L['voice'][0], L['voice'][1], rate, speed=f * 1.03)
+            if wer2 <= L['wer'] + 0.05 and len(w2) < len(w):
+                w = w2 * (rms(L['w'][np.abs(L['w']) > 0.02]) / max(1e-4, rms(w2[np.abs(w2) > 0.02]))); L.update(wer=round(wer2, 3), heard=heard2)
+            dur = len(w) / rate
         L.update(start=round(start, 2), dur=round(dur, 2), stretch=round(len(L['w']) / max(1, len(w)), 3), late=round(start + dur - nxt, 2))
         a = int(start * rate); b = min(len(voc), a + len(w)); out_voc[a:b] += w[:b - a]; t_free = start + dur
         # mute the original voice for this caption

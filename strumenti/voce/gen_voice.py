@@ -20,8 +20,7 @@ def rms_active(a):
     return float(np.sqrt(np.mean(act ** 2))) if len(act) else 0.0
 
 def render(text, voice, shift, rate, temp):
-    w = synth(tts, text, voice, temperature=temp)
-    if shift: w = librosa.effects.pitch_shift(w, sr=SR_TTS, n_steps=shift)
+    w = synth(tts, text, [voice, shift], temperature=temp)
     w = librosa.resample(w, orig_sr=SR_TTS, target_sr=rate)
     pad = np.zeros(int(rate * 0.12), np.float32)
     return np.concatenate([pad, w, pad])

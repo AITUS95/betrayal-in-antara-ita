@@ -37,13 +37,31 @@ def pieces(text):
         last = merged.pop(); merged[-1] = (merged[-1][0] + ', ' + last[0], last[1])
     return merged
 
-def synth(tts, text, voice, temperature=0.65):
-    parts = []
+_F0 = None; _FEMALE = None
+def latents(tts, voice):
+    """voice = name or [name, variant]. variant != 0: a new voice made by blending the speaker latents with a
+    lower (variant < 0) or higher (variant > 0) voice of the same gender: no signal processing, no artifacts."""
+    global _F0, _FEMALE
+    import json, torch
+    m = tts.synthesizer.tts_model; sp = m.speaker_manager.speakers
+    name, var = (voice, 0) if isinstance(voice, str) else voice
+    g, e = sp[name]['gpt_cond_latent'], sp[name]['speaker_embedding']
+    if not var: return g, e
+    if _F0 is None:
+        _F0 = json.load(open('audio/gallery/f0.json')); _FEMALE = set(json.load(open('audio/voice_cand.json'))['female'])
+    same = [n for n in sp if (n in _FEMALE) == (name in _FEMALE) and n != name and n in _F0
+            and n not in ('Andrew Chipper', 'Badr Odhiambo', 'Suad Qasim')]
+    side = [n for n in same if (_F0[n] < _F0[name]) == (var < 0)] or same
+    partner = min(side, key=lambda n: abs(_F0[n] - _F0[name] * 2 ** (var * 2 / 12)))
+    a = 0.6
+    return a * g + (1 - a) * sp[partner]['gpt_cond_latent'], a * e + (1 - a) * sp[partner]['speaker_embedding']
+
+def synth(tts, text, voice, temperature=0.65, speed=1.0):
+    m = tts.synthesizer.tts_model; g, e = latents(tts, voice); parts = []
     for chunk, pause in pieces(text):
-        w = np.asarray(tts.tts(text=chunk, speaker=voice, language='it', temperature=temperature,
-                                repetition_penalty=5.0, split_sentences=False), np.float32)
-        w = trim(w)
-        parts += [w, np.zeros(int(SR_TTS * pause), np.float32)]
+        out = m.inference(chunk, 'it', g, e, temperature=temperature, repetition_penalty=5.0, speed=speed)
+        w = trim(np.asarray(out['wav'], np.float32))
+        parts += [w, np.zeros(int(SR_TTS * pause / speed), np.float32)]
     if not parts: return np.zeros(int(SR_TTS * 0.3), np.float32)
     return np.concatenate(parts[:-1])
 
