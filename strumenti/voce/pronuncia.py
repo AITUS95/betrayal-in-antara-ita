@@ -24,7 +24,7 @@ P = {
  'Valorian': 'Valòrian', 'Octomont': 'Òctomont', 'Enkudi': 'Enkùdi', 'Imazi': 'Imàzi', 'Panizo': 'Panìzo',
 }
 # interjections XTTS cannot say: dropped
-INTERJ = r"\b(?:m+h*|h+m+|hmph|hm+ff|mpf|ehm)\b[.,!]*"
+INTERJ = r"\b(?:h+m+|hmph|hm+ff|mpf)\b[.,!]*"   # "Ehm" and "Mmm" are kept: XTTS says them well inside a sentence
 _rx = re.compile(r'\b(' + '|'.join(sorted(map(re.escape, P), key=len, reverse=True)) + r')\b')
 def respell(t):
     t = re.sub(INTERJ, ' ', t, flags=re.I)

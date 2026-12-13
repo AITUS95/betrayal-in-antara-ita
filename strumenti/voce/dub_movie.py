@@ -10,7 +10,8 @@ from vmdaudio import VMD, decode, replace, info, insert_holds
 from TTS.api import TTS
 V = json.load(open('audio/voices.json')); NARR = ['Baldur Sanjin', 0]
 OVR = json.load(open('audio/movoverride.json'))  # speaker fixes from story context
-TXT = json.load(open('audio/movtext.json'))      # spoken-text fixes (drop-cap letters)
+TXT = json.load(open('audio/movtext.json'))      # spoken-text fixes (drop-cap letters); null = keep the original voice
+TIM = json.load(open('audio/movtime.json'))      # manual speech times for captions the aligner missed
 os.makedirs('audio/movdub', exist_ok=True)
 tts = TTS("tts_models/multilingual/multi-dataset/xtts_v2").to("cuda")
 
@@ -53,7 +54,10 @@ def rms(a): return float(np.sqrt(np.mean(a ** 2))) if len(a) else 0.0
 for n in sys.argv[1:]:
     P = json.load(open(f'audio/movplan/{n}.json'))
     voc, rate = sf.read(f'audio/vmdsep/{n}_voc.wav', dtype='float32'); bg, _ = sf.read(f'audio/vmdsep/{n}_bg.wav', dtype='float32')
-    caps = [c for c in P['caps'] if c['s'] is not None and c['it'].strip()]
+    for c in P['caps']:
+        if f"{n}:{c['id']}" in TIM: c['s'], c['e'] = TIM[f"{n}:{c['id']}"]
+    keep_orig = [c for c in P['caps'] if TXT.get(f"{n}:{c['id']}", 0) is None]
+    caps = [c for c in P['caps'] if c['s'] is not None and c['it'].strip() and c not in keep_orig]
     # merge duplicates (same Italian text, overlapping speech)
     caps.sort(key=lambda c: c['s']); M = []
     for c in caps:
@@ -73,7 +77,7 @@ for n in sys.argv[1:]:
         else:
             near = [k for k, s in c.get('near', []) if k != '99'] or ['1']
             who = OVR.get(f"{n}:{c['id']}", near[0]); voice = V[who]
-        lines.append(dict(id=c['id'], it=it, s=c['s'], e=c['e'], t1=c['t1'], who=who, voice=voice))
+        lines.append(dict(id=c['id'], it=it, s=c['s'], e=c['e'], t0=c['t0'], t1=c['t1'], who=who, voice=voice))
     # synthesize
     for L in lines:
         wer, w, heard = render(L['it'], L['voice'][0], L['voice'][1], rate)
@@ -98,6 +102,13 @@ for n in sys.argv[1:]:
         L.update(start=round(start, 2), dur=round(dur, 2), hold=round(over, 2) if over > 0.1 else 0)
         t_free = start + dur
         m0, m1 = int((L['s'] - 0.05) * rate), int((L['e'] + 0.2) * rate); keep[max(0, m0):m1] = 0
+    # the original English voice is also silenced over the whole time every caption is on screen (speech the
+    # recogniser missed), except captions kept in the original language
+    for c in P['caps']:
+        if c['it'].strip() and c not in keep_orig and not is_noise(c['it'].replace('\n', ' ')):
+            keep[max(0, int((c['t0'] - 0.2) * rate)):int((c['t1'] + 0.3) * rate)] = 0
+    for c in keep_orig:
+        if c['s'] is not None: keep[max(0, int((c['s'] - 0.1) * rate)):int((c['e'] + 0.2) * rate)] = 1
     keep = np.convolve(keep, np.ones(int(rate * 0.03)) / int(rate * 0.03), mode='same')   # soft edges
     orig_mix = bg + voc * keep
     base = splice(orig_mix, holds, slc, rate)

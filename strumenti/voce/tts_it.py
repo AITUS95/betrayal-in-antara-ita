@@ -34,6 +34,8 @@ def pieces(text):
     for chunk, pause in out:
         if merged and len(re.sub(r'\W', '', merged[-1][0])) < 10 and merged[-1][0][-1] not in '?!':
             merged[-1] = (merged[-1][0].rstrip(',') + ', ' + chunk, pause)
+        elif merged and len(re.sub(r'\W', '', merged[-1][0])) < 5:     # "Ehm!", "Oh!": keep the "!" and go on
+            merged[-1] = (merged[-1][0] + ' ' + chunk, pause)
         else: merged.append((chunk, pause))
     if len(merged) > 1 and len(re.sub(r'\W', '', merged[-1][0])) < 10 and merged[-2][0][-1] not in '?!':
         last = merged.pop(); merged[-1] = (merged[-1][0] + ', ' + last[0], last[1])
