@@ -27,10 +27,11 @@ if (-not (Test-Path (Join-Path $Game 'ITA\500.FON'))) { Write-Host 'Cartella ITA
 if (-not (Test-Path $bak)) { Copy-Item $rw $bak }
 $out = @()
 foreach ($x in Get-Content $bak) {
-  if ($x -match '^\s*font\s*=') { continue }
+  if ($x -match '^\s*(font|map)\s*=') { continue }
+  if ($x -match '^\s*resAud\s*=') { $out += 'resAud=.\ITA\'; continue }
   if ($x -match '^\s*(view|pic|message|moviedir)\s*=\s*(.*)$') {
     $out += "$($matches[1])=.\ITA;$($matches[2])"
-    if ($matches[1] -eq 'message') { $out += 'font=.\ITA;CD:\resource' }
+    if ($matches[1] -eq 'message') { $out += 'font=.\ITA;CD:\resource'; $out += 'map=.\ITA' }
   } else { $out += $x }
 }
 Set-Content -Path $rw -Value $out -Encoding ASCII

@@ -8,8 +8,9 @@ RW=$(ls "$G" 2>/dev/null | grep -i "^resource\.win$" | head -1); RW=${RW:-resour
 [ "$(cd "$G" && pwd)" = "$HERE" ] || cp -r "$HERE/ITA" "$G/"
 [ -f "$G/RESOURCE.ENG" ] || cp "$G/$RW" "$G/RESOURCE.ENG"
 tr -d '\r' < "$G/RESOURCE.ENG" | awk '
-  /^font[ \t]*=/ {next}
-  /^(view|pic|message|moviedir)[ \t]*=/ { split($0,a,"="); k=a[1]; gsub(/[ \t]/,"",k); v=substr($0,index($0,"=")+1); print k "=.\\ITA;" v; if(k=="message") print "font=.\\ITA;CD:\\resource"; next }
+  /^(font|map)[ \t]*=/ {next}
+  /^resAud[ \t]*=/ {print "resAud=.\\ITA\\"; next}
+  /^(view|pic|message|moviedir)[ \t]*=/ { split($0,a,"="); k=a[1]; gsub(/[ \t]/,"",k); v=substr($0,index($0,"=")+1); print k "=.\\ITA;" v; if(k=="message") { print "font=.\\ITA;CD:\\resource"; print "map=.\\ITA" }; next }
   {print}' | sed 's/$/\r/' > "$G/$RW"
 echo "Patch installata. Per tornare all'inglese: ./disinst.sh \"$G\""
 if [ "$2" = "--fix-cpu" ]; then

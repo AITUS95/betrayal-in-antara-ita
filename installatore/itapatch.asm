@@ -231,7 +231,7 @@ install:
         je  .kz2
         inc di
         jmp .kz
-.kz2:   mov cl, [di+1]           ; codice: 1=view/pic/moviedir 2=message 3=font
+.kz2:   mov cl, [di+1]           ; codice: 1=view/pic/moviedir 2=message 3=font/map (tolte) 4=resAud
         mov [valp], ax
         ; scrivi chiave originale (senza spazi finali)
         mov si, bp
@@ -249,7 +249,13 @@ install:
         jmp .wk
 .wk2:   stosb
         call putpath
-        mov al, ';'
+        cmp cl, 4
+        jne .wk3
+        mov al, '\'              ; resAud=<gioco>\ITA\  (archivio audio italiano)
+        stosb
+        call crlf
+        jmp .next
+.wk3:   mov al, ';'
         stosb
         mov si, [valp]
 .wv:    cmp si, [lend]
@@ -265,6 +271,10 @@ install:
         call putpath
         mov si, s_fontv
         call scopy
+        call crlf
+        mov si, s_map            ; map=<gioco>\ITA  (mappe del parlato italiano)
+        call scopy
+        call putpath
         call crlf
         jmp .next
 .copy:  mov si, [lstart]
@@ -659,13 +669,14 @@ f_itachk db 'ITA\500.FON',0
 f_exe    db 'ANTARAR.EXE',0
 f_exeorg db 'ANTARAR.ORG',0
 s_font   db 'font=',0
+s_map    db 'map=',0
 s_ita    db 'ITA',0
 s_itas   db 'ITA\',0
 s_chk    db '500.FON',0
 s_all    db '*.*',0
 defdir   db 'C:\SIERRA\ANTARA',0
 s_fontv  db ';CD:\resource',0
-keys    db 'view',0,1, 'pic',0,1, 'moviedir',0,1, 'message',0,2, 'font',0,3, 0
+keys    db 'view',0,1, 'pic',0,1, 'moviedir',0,1, 'message',0,2, 'font',0,3, 'map',0,3, 'resaud',0,4, 0
 patches dw 0180h,0, 2
         db 00h,0C2h
         dw 64A2h,0Eh, 5

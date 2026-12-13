@@ -1,0 +1,782 @@
+{
+ "9101:18:14:1:1": {
+  "talker": 1,
+  "it": "Ma che mi salta in mente?",
+  "en_ascoltato": "What am I thinking?"
+ },
+ "9101:17:14:1:1": {
+  "talker": 1,
+  "it": "Non va bene.",
+  "en_ascoltato": "That's not right."
+ },
+ "9102:20:14:1:1": {
+  "talker": 3,
+  "it": "Sto sbagliando qualcosa.",
+  "en_ascoltato": "I'm doing something wrong."
+ },
+ "9102:21:14:1:1": {
+  "talker": 3,
+  "it": "Ma dove ho la testa?",
+  "en_ascoltato": "What am I using for brains?"
+ },
+ "9103:1:14:0:1": {
+  "talker": 4,
+  "it": "Chi si è mangiato tutto il cibo?  Oh, lasciate perdere... Però faremmo meglio a procurarcene dell'altro prima che cominci a rosicchiare uno di voi.",
+  "en_ascoltato": "Who ate all the food? Oh, never mind. Only we'd better get some more before I start gnawing on one of you."
+ },
+ "9103:6:14:0:1": {
+  "talker": 4,
+  "it": "Un momento.  Ho sentito un rumore di passi strascicati.  Non vorrei proprio cadere in un'imboscata quaggiù.",
+  "en_ascoltato": "Hold it. I heard a scuffling sound. I sure wouldn't want to be ambushed down here."
+ },
+ "9103:7:14:0:1": {
+  "talker": 4,
+  "it": "(LOW VOICE) Questo posto mi dà una strana sensazione.  Faremmo meglio a essere prudenti.",
+  "en_ascoltato": "I've got a gut feeling about this place. We'd best be cautious."
+ },
+ "9103:8:14:0:1": {
+  "talker": 4,
+  "it": "Questo non è un buon punto per guadare il fiume.  Vedete com'è veloce e profonda l'acqua?  Verremmo trascinati via di sicuro.",
+  "en_ascoltato": "This is not a good place to ford the river. See how swift and deep the water runs? We'd be swept away for sure."
+ },
+ "9103:9:14:0:1": {
+  "talker": 4,
+  "it": "Hai mai visto un animale risucchiato in una buca di sabbie mobili?  Non è un bello spettacolo.  Credo che dovremmo evitare di attraversare le distese di fango.",
+  "en_ascoltato": "Ever seen an animal suck down into a sinkhole? Not a pretty sight. I think we should avoid crossing the mudflats."
+ },
+ "9103:10:14:0:1": {
+  "talker": 4,
+  "it": "Fermi dove siete.  Vedete il filo d'inciampo?  Prendiamo un'altra strada e teniamo gli occhi aperti.",
+  "en_ascoltato": "Stop where you are. See the tripwire? Let's take a different path and keep our eyes open."
+ },
+ "9103:6:5:0:1": {
+  "talker": 4,
+  "it": "Un momento.  Ho sentito un rumore di passi strascicati.  Non vorrei proprio cadere in un'imboscata quaggiù.",
+  "en_ascoltato": "Hold it. I heard a scuffling sound. I sure wouldn't want to be ambushed down here."
+ },
+ "9103:7:5:0:1": {
+  "talker": 4,
+  "it": "(LOW VOICE) Questo posto mi dà una strana sensazione.  Faremmo meglio a essere prudenti.",
+  "en_ascoltato": "I've got a gut feeling about this place. We'd best be cautious."
+ },
+ "9103:8:5:0:1": {
+  "talker": 4,
+  "it": "Questo non è un buon punto per guadare il fiume.  Vedete com'è veloce e profonda l'acqua?  Verremmo trascinati via di sicuro.",
+  "en_ascoltato": "This is not a good place to ford the river. See how swift and deep the water runs? We'd be swept away for sure."
+ },
+ "9103:9:5:0:1": {
+  "talker": 4,
+  "it": "Hai mai visto un animale risucchiato in una buca di sabbie mobili?  Non è un bello spettacolo.  Credo che dovremmo evitare di attraversare le distese di fango.",
+  "en_ascoltato": "Ever seen an animal suck down into a sinkhole? Not a pretty sight. I think we should avoid crossing the mudflats."
+ },
+ "9103:5:14:0:1": {
+  "talker": 4,
+  "it": "(QUIET BUT URGENT) Aspettate qui.  Mi è sembrato di vedere qualcosa più avanti.  Potremmo finire dritti in un'imboscata.",
+  "en_ascoltato": "Wait here. I thought I saw something up ahead. We could be walking right into an ambush."
+ },
+ "9103:2:14:0:1": {
+  "talker": 4,
+  "it": "(SPITS) Solo un verme dei campi mangerebbe questa roba!  È rancida!  Ci serve cibo fresco o delle razioni, e in fretta.",
+  "en_ascoltato": "Only a field worm would eat this stuff. It's rancid. We need to get fresh food or rations quick."
+ },
+ "9103:4:14:0:1": {
+  "talker": 4,
+  "it": "(SOFT BUT URGENT)  Attenzione!  Ho sentito delle foglie frusciare... e non c'è un filo di vento.",
+  "en_ascoltato": "Careful. I heard some leaves rustling, and there isn't any breeze."
+ },
+ "9103:3:14:0:1": {
+  "talker": 4,
+  "it": "(UNSTEADY) Maledizione.  Sono stata avvelenata.  Se non facciamo qualcosa alla svelta, sono nei guai.",
+  "en_ascoltato": "Damn! I've been poisoned. If we don't do something soon, I'm in trouble."
+ },
+ "9103:10:5:0:1": {
+  "talker": 4,
+  "it": "Fermi dove siete.  Vedete il filo d'inciampo?  Prendiamo un'altra strada e teniamo gli occhi aperti.",
+  "en_ascoltato": "Stop where you are. See the tripwire? Let's take a different path and keep our eyes open."
+ },
+ "9103:13:5:3:1": {
+  "talker": 4,
+  "it": "Non so voi, ma io sono distrutta!  Troviamo un posto sicuro dove fermarci a dormire.",
+  "en_ascoltato": "I don't know about you, but I'm bushed. Let's find a safe place to stop and get some sleep."
+ },
+ "9103:14:5:0:1": {
+  "talker": 4,
+  "it": "Addio a questo ferrovecchio.  Se non riesco a ripararlo, è ora di pensare a sostituirlo.",
+  "en_ascoltato": "So much for this piece of junk. Time to think about replacing it. If I can't repair it..."
+ },
+ "9103:16:5:0:1": {
+  "talker": 4,
+  "it": "Cosa?  Salvare la mia pelle mentre un amico è in pericolo?  Non ci penso nemmeno!",
+  "en_ascoltato": "What? Save my own skin while a friend is in danger? I don't think so."
+ },
+ "9103:1:5:0:1": {
+  "talker": 4,
+  "it": "Chi si è mangiato tutto il cibo?  Oh, lasciate perdere... Però faremmo meglio a procurarcene dell'altro prima che cominci a rosicchiare uno di voi.",
+  "en_ascoltato": "Who ate all the food? Oh, never mind. Only we'd better get some more before I start gnawing on one of you."
+ },
+ "9103:2:5:0:1": {
+  "talker": 4,
+  "it": "(SPITS) Solo un verme dei campi mangerebbe questa roba!  È rancida!  Ci serve cibo fresco o delle razioni, e in fretta.",
+  "en_ascoltato": "Only a field worm would eat this stuff. It's rancid. We need to get fresh food or rations quick."
+ },
+ "9103:3:5:0:1": {
+  "talker": 4,
+  "it": "(UNSTEADY) Maledizione.  Sono stata avvelenata.  Se non facciamo qualcosa alla svelta, sono nei guai.",
+  "en_ascoltato": "Damn! I've been poisoned. If we don't do something soon, I'm in trouble."
+ },
+ "9103:4:5:0:1": {
+  "talker": 4,
+  "it": "(SOFT BUT URGENT)  Attenzione!  Ho sentito delle foglie frusciare... e non c'è un filo di vento.",
+  "en_ascoltato": "Careful. I heard some leaves rustling, and there isn't any breeze."
+ },
+ "9103:5:5:0:1": {
+  "talker": 4,
+  "it": "(QUIET BUT URGENT) Aspettate qui.  Mi è sembrato di vedere qualcosa più avanti.  Potremmo finire dritti in un'imboscata.",
+  "en_ascoltato": "Wait here. I thought I saw something up ahead. We could be walking right into an ambush."
+ },
+ "9103:20:5:1:1": {
+  "talker": 4,
+  "it": "Perché non funziona?",
+  "en_ascoltato": "Why doesn't this work?"
+ },
+ "9103:20:14:1:1": {
+  "talker": 4,
+  "it": "Perché non funziona?",
+  "en_ascoltato": "Why doesn't this work?"
+ },
+ "9103:21:5:1:1": {
+  "talker": 4,
+  "it": "Dev'essere rotto o qualcosa del genere.",
+  "en_ascoltato": "It must be broken or something."
+ },
+ "9103:21:14:1:1": {
+  "talker": 4,
+  "it": "Dev'essere rotto o qualcosa del genere.",
+  "en_ascoltato": "It must be broken or something."
+ },
+ "9103:13:14:3:1": {
+  "talker": 4,
+  "it": "Non so voi, ma io sono distrutta!  Troviamo un posto sicuro dove fermarci a dormire.",
+  "en_ascoltato": "I don't know about you, but I'm bushed. Let's find a safe place to stop and get some sleep."
+ },
+ "9103:14:14:0:1": {
+  "talker": 4,
+  "it": "Addio a questo ferrovecchio.  Se non riesco a ripararlo, è ora di pensare a sostituirlo.",
+  "en_ascoltato": "So much for this piece of junk. Time to think about replacing it. If I can't repair it..."
+ },
+ "9103:16:14:0:1": {
+  "talker": 4,
+  "it": "Cosa?  Salvare la mia pelle mentre un amico è in pericolo?  Non ci penso nemmeno!",
+  "en_ascoltato": "What? Save my own skin while a friend is in danger? I don't think so."
+ },
+ "9104:20:5:1:1": {
+  "talker": 23,
+  "it": "Così non riesco a farlo funzionare.",
+  "en_ascoltato": "I can't get it to work this way."
+ },
+ "9104:21:5:1:1": {
+  "talker": 57,
+  "it": "Non pensavo che avrebbe funzionato.",
+  "en_ascoltato": "I didn't think that would work."
+ },
+ "10810:7:14:6:1": {
+  "talker": 1,
+  "it": "Ripensandoci, credo di potermela cavare con quello che ho.",
+  "en_ascoltato": "On second thought, I'm sure I can make do with what I have."
+ },
+ "10810:7:14:7:2": {
+  "talker": 10,
+  "it": "Splendido.  Ricordate: sessanta giorni.  Detesto quando le cose si fanno spiacevoli, riscossionisticamente parlando.",
+  "en_ascoltato": "Splendid. Remember. 60 days. I dislike it when things become unpleasant. Collection-wise."
+ },
+ "10810:7:14:7:1": {
+  "talker": 1,
+  "it": "Molto bene.  Accetto le vostre condizioni.",
+  "en_ascoltato": "Very well. I accept your terms."
+ },
+ "10810:7:14:6:2": {
+  "talker": 10,
+  "it": "Come preferite.",
+  "en_ascoltato": "As you choose."
+ },
+ "10812:7:14:4:1": {
+  "talker": 2,
+  "it": "(DRAMATIC) In quel campo, il mio campo migliore, badate bene, gli uomini dicono d'aver visto strane luci ballare di notte.  E pure sentito delle cose.  E uno di loro giura d'aver visto un fantasma!  L'ombra del bracciante di Garson che è morto l'anno scorso in un incidente durante la trebbiatura.  Non riesco a far mettere piede ai miei uomini su quella terra... Ve lo dico io, quel pezzo di terra potrebbe proprio essere la mia rovina.",
+  "en_ascoltato": "In that field, my best field, mind you, the men say they've seen weird lights a-dancin' by night. Heard things, too. And one of them swears he's seen a ghost. The shade of Garson's farmhand, what died last year in the Threshing accident. I can't get my men to step foot on that soil. I tell you, that piece of land could well be the ruination of me."
+ },
+ "10812:8:14:4:1": {
+  "talker": 2,
+  "it": "Ah, amici miei.  Che bello vedervi.",
+  "en_ascoltato": "Ah, my friends, how wonderful to see you."
+ },
+ "10812:8:14:5:1": {
+  "talker": 2,
+  "it": "Ah, amici miei.  Temo che mi abbiate restituito la fattoria solo perché la perda un'altra volta.",
+  "en_ascoltato": "Oh, my friends, I'm afraid you may have returned my farm to me just so I can lose it all over again."
+ },
+ "10812:8:14:6:1": {
+  "talker": 1,
+  "it": "Fattore Brunia, che piacere vedervi di nuovo al lavoro.",
+  "en_ascoltato": "Farmer Brunia, good to see you back in the traces."
+ },
+ "10812:8:14:6:2": {
+  "talker": 2,
+  "it": "Oh, miei buoni amici, benvenuti!  Casa mia è casa vostra.  Vi prego, restate quanto volete.",
+  "en_ascoltato": "Oh, my good friends, welcome. My home is your home. Please, stay as long as you like."
+ },
+ "10812:9:14:3:2": {
+  "talker": 2,
+  "it": "Era come se avessi seminato sassi invece di semi. Non è spuntato neanche un germoglio.  Ne ho passate di brutte stagioni, prima d'ora, tempi di siccità, tempi di gelate assassine, ma mai una stagione così sterile da non lasciar niente da raccogliere.",
+  "en_ascoltato": "\"'Twas like I sowed stones instead of seed. \"'Not a single sprout came up. \"'I've lived through bad seasons afore, \"'times of drought, times of the killing frost, \"'but never a season so barren \"'there was not to harvest at all.'\""
+ },
+ "10812:8:14:3:4": {
+  "talker": 2,
+  "it": "Di natura io son coltivatore di grano, mio signore.  Ma con le cose come stanno...",
+  "en_ascoltato": "I'm a wheat farmer by nature, my lord, but things bein' what they is."
+ },
+ "10812:8:14:3:2": {
+  "talker": 2,
+  "it": "Ai vostri ordini, signore.",
+  "en_ascoltato": "I'll take your order sir"
+ },
+ "10812:9:14:3:1": {
+  "talker": 1,
+  "it": "Cos'è successo la stagione scorsa?",
+  "en_ascoltato": "What happened last season?"
+ },
+ "10812:8:14:7:1": {
+  "talker": 4,
+  "it": "Come va, Fattore Brunia?",
+  "en_ascoltato": "What ho, Farmer Brunia!"
+ },
+ "10812:8:14:7:2": {
+  "talker": 2,
+  "it": "Buongiorno, mia signora.  Ditemi se c'è qualcosa che posso portarvi.",
+  "en_ascoltato": "G'day, m'lady. Let me know if there's aught I can bring you."
+ },
+ "10812:8:14:3:3": {
+  "talker": 1,
+  "it": "Starai scherzando!  Hai l'aria del garzone di taverna quanto ce l'ho io!",
+  "en_ascoltato": "Surely you jest. You look as likely a tavern boy as I do."
+ },
+ "10812:8:14:8:1": {
+  "talker": 1,
+  "it": "Barone Terriero Brunia, come ve la passate?",
+  "en_ascoltato": "Land Baron Brunia, how fare you?"
+ },
+ "10812:1:14:1:2": {
+  "talker": 4,
+  "it": "Sì, davvero.  È vostra, per tornarci, coltivarla e lasciarla ai vostri figli.",
+  "en_ascoltato": "Yes, truly. Yours to return to, to farm, and to pass on to your children."
+ },
+ "10812:1:14:1:3": {
+  "talker": 2,
+  "it": "(CHOKING UP A LITTLE) Io... io... io vi ringrazio.  Devo dimostrarvi la mia gratitudine in qualche modo.  Che cos'ho?  Ecco, prendete queste bottiglie.  Qualcuno le ha lasciate qui settimane fa e non è più tornato a riprenderle.  Non è granché, lo so, ma magari vi possono servire.",
+  "en_ascoltato": "I... I thank you. I must show my gratitude somehow. What do I have? Here, take these bottles. Someone left them behind weeks ago and he hasn't come back to claim them. It's not much, I know, but maybe you can use them. And if you ever come to Imatsu, you must stay with me. The farmhouse. My farmhouse is not grand, but it is warm and comfortable. It would be an honor to host my benefactors."
+ },
+ "10812:8:14:8:2": {
+  "talker": 2,
+  "it": "Buongiorno e benvenuti!  Grazie a voi e ai vostri amici, mio signore, qui tutto fila liscio come un orologio.  Il raccolto di quest'anno è abbondantissimo.  I miei uomini e la gente del villaggio lavorano alla miniera, e anche quel raccolto promette molto bene.  Vi prego, lasciate che vi dimostri la mia gratitudine offrendovi alloggio per la notte.  O per una settimana, o per un anno!",
+  "en_ascoltato": "Good morrow and welcome. Thanks to you and your friends, my lord, we're ticking along right as clockwork. This season's crop is a bumper. My men and the other folk from the village are working the mine, and that crop looks most promising as well. Please, allow me to show my gratitude by putting you up for the night. Or a week, or a year!"
+ },
+ "10812:11:14:3:1": {
+  "talker": 4,
+  "it": "Così adesso lavorate in questa taverna?  Che sfortuna.",
+  "en_ascoltato": "So now you're working in this tavern. Rough luck."
+ },
+ "10812:11:14:3:2": {
+  "talker": 2,
+  "it": "I soldati di Lord Garson m'hanno cacciato dalla terra che arava mio padre e suo padre prima di lui.  Questa locanda è di mio cugino.  È lui che m'ha dato questo lavoro e un tetto sopra la testa.  (RUEFUL) Mi sa che servo a poco come una capra con le zampe storte... Coltivare la terra è tutto quel che so fare.",
+  "en_ascoltato": "Lord Garson's soldiers marched me off the land till by my father and his father afore him. My cousin owns this inn. It's him what give me this work and the roof over my head. Reckon I'm about as helpful as a bow-legged goat. Farming's all I know."
+ },
+ "10812:7:14:4:2": {
+  "talker": 4,
+  "it": "Terremo gli occhi e le orecchie aperti.  Se scopriamo qualcosa su questo spettro dell'ettaro, ve lo faremo sapere.",
+  "en_ascoltato": "We'll keep our eyes and ears open. If we learn anything about this Hector Spector, we'll let you know."
+ },
+ "10812:8:14:1:1": {
+  "talker": 39,
+  "it": "Bentornati.",
+  "en_ascoltato": "Welcome back."
+ },
+ "10812:8:14:3:1": {
+  "talker": 1,
+  "it": "(JOVIAL) Ci serve della birra per lavarci la polvere della strada dalla bocca!  Mandaci la cameriera, buon uomo!",
+  "en_ascoltato": "We need some ale to wash the road dust from our mouths. Send out the serving girl, my man."
+ },
+ "10812:3:14:3:1": {
+  "talker": 1,
+  "it": "Grano?  A Balmestri?  Credevo che qui il terreno fosse troppo sabbioso per coltivare il grano.",
+  "en_ascoltato": "Wheat? In Balmestri? I thought the soil was too sandy to grow wheat here."
+ },
+ "10812:3:14:3:2": {
+  "talker": 2,
+  "it": "Sì, è vero.  Io sono Mattai Brunia.  La mia fattoria è a Imazi. (SNORTS) Dovrei dire la fattoria di Lord Garson, immagino, ma le vecchie abitudini sono dure a morire.  Dalla stagione scorsa è sua.",
+  "en_ascoltato": "Aye, that's true enough. I'm Matai Brunea. My farm's in Emotsi. Should be saying Lord Garson's farm, I suppose. But old habits die hard. Since last season, it's his now."
+ },
+ "10812:4:14:4:1": {
+  "talker": 1,
+  "it": "La vostra fattoria sembra in ottimo stato, Fattore Brunia.  I campi così ben arati e seminati... Solo che non abbiamo potuto fare a meno di notarne uno lasciato in balia delle erbacce e dei rovi.",
+  "en_ascoltato": "Your farm looks to be in excellent shape, Farmer Brunia, the field so nicely plowed and planted. Except we couldn't help but notice one that's been left to run to weeds and cowthorn."
+ },
+ "10812:4:14:4:2": {
+  "talker": 2,
+  "it": "E senza quel campo riesco a malapena a raccogliere abbastanza da tirare avanti.  Ah, quel campo sarà la mia rovina!",
+  "en_ascoltato": "And without it, I'm barely growing enough to keep my head above ground. Oh, that field will be the ruin of me."
+ },
+ "10812:4:14:4:3": {
+  "talker": 4,
+  "it": "Be', perché non lo seminate?",
+  "en_ascoltato": "Well, why not plant it?"
+ },
+ "10812:4:14:4:4": {
+  "talker": 2,
+  "it": "Dovrei far tutto da me.  I miei braccianti non ci si avvicinano.  Quelle zucche vuote credono che sia stregato!",
+  "en_ascoltato": "I'd have to do all the work myself. My field hands won't go near it. The danderheads believe it's haunted."
+ },
+ "10812:5:14:5:1": {
+  "talker": 3,
+  "it": "Lord Garson ha scoperto una miniera d'oro sulla vostra proprietà!  Naturalmente vuole tenerla segreta, non solo a voi, che ne siete il legittimo proprietario, ma anche agli esattori imperiali.",
+  "en_ascoltato": "Lord Garson discovered a gold mine on your property. Naturally, he wants to keep it a secret, not only from you, the legal owner, but from the Imperial tax collectors as well."
+ },
+ "10812:5:14:5:2": {
+  "talker": 2,
+  "it": "Be', che mi venga un colpo e mi chiamino palo di staccionata!  Adesso sì che sono fritto.  Anche se quella miniera è MIA, non oso mettermi contro un lord in un tribunale.",
+  "en_ascoltato": "Well, knock me down and call me a fence post. I'm fixed for sure. Now, even though that mine is mine, I don't dare go up against a lord in a court of law."
+ },
+ "10812:5:14:5:3": {
+  "talker": 1,
+  "it": "Non ce n'è bisogno, amico mio.  Abbiamo già dato lo sfratto ai minatori di Lord Garson.  La miniera d'oro è vostra, e potete farne quel che volete.",
+  "en_ascoltato": "No need, my friend. We've already handed Lord Garson's miners their eviction notice. The gold mine is yours to do with as you see fit."
+ },
+ "10812:8:5:1:1": {
+  "talker": 2,
+  "it": "(STUNNED)  Madre Senaedrin!  L'atto di proprietà della mia terra!  È davvero di nuovo mia?",
+  "en_ascoltato": "Mother Sanadrin, the deed to the land, is it truly mine again?"
+ },
+ "10812:8:5:1:2": {
+  "talker": 4,
+  "it": "Sì, davvero.  È vostra, per tornarci, coltivarla e lasciarla ai vostri figli.",
+  "en_ascoltato": "Yes, truly. Yours to return to, to farm, and to pass on to your children."
+ },
+ "10812:8:5:1:3": {
+  "talker": 2,
+  "it": "(CHOKING UP A LITTLE) Io... io... io vi ringrazio.  Devo dimostrarvi la mia gratitudine in qualche modo.  Che cos'ho?  Ecco, prendete queste bottiglie.  Qualcuno le ha lasciate qui settimane fa e non è più tornato a riprenderle.  Non è granché, lo so, ma magari vi possono servire.",
+  "en_ascoltato": "I... I thank you. I must show my gratitude somehow. What do I have? Here, take these bottles. Someone left them behind weeks ago and he hasn't come back to claim them. It's not much, I know, but maybe you can use them. And if you ever come to Imatsu, you must stay with me. The farmhouse. My farmhouse is not grand, but it is warm and comfortable. It would be an honor to host my benefactors."
+ },
+ "10817:10:14:3:1": {
+  "talker": 44,
+  "it": "Le nostre ricerche mostrano che lo Specchio originale era ovale, alto circa sei piedi e largo quattro.  Era fatto di cristallo fumé e incastonato in una cornice d'argento.  Appariva scuro e opaco all'umano comune, ma aveva un'affinità con chi usava l'energia magica.",
+  "en_ascoltato": "Our research shows that the original mirror was oval, approximately six feet tall and four feet wide. It was made from smoky crystal and set in a silver frame. Appearing dark and dim to the typical human, it had an affinity for users of magical energy."
+ },
+ "10817:10:14:3:2": {
+  "talker": 17,
+  "it": "(FASCINATED) A cosa serviva?",
+  "en_ascoltato": "What was it used for?"
+ },
+ "10817:10:14:3:3": {
+  "talker": 44,
+  "it": "Guardando nello Specchio, un mago poteva mettersi in contatto mentale con un altro mago in qualsiasi parte del mondo.  E con un certo dispendio di potere, poteva anche inviare oggetti fisici attraverso il vetro al mago contattato.",
+  "en_ascoltato": "By looking into the mirror, a mage could mentally contact another mage anywhere in the world, and with some expenditure of power, he could also send physical items through the glass to the contacted mage."
+ },
+ "10820:8:0:1:5": {
+  "talker": 4,
+  "it": "Ora, perché non ci abbiamo pensato noi?",
+  "en_ascoltato": "Now why didn't we think of that?"
+ },
+ "10820:8:0:1:6": {
+  "talker": 3,
+  "it": "Kaelyn!",
+  "en_ascoltato": "Kaelin!"
+ },
+ "10820:8:14:1:9": {
+  "talker": 1,
+  "it": "Capisco, Alto Fratello.  Spero solo che non dovremo pentircene.",
+  "en_ascoltato": "I understand, high brother. I just hope we won't regret it."
+ },
+ "10820:8:14:1:10": {
+  "talker": 20,
+  "it": "Non possiamo pentirci di nulla che faccia parte del disegno del Triune, figliolo.",
+  "en_ascoltato": "We can regret nothing that is part of the Triune's plan, son."
+ },
+ "10822:6:14:0:5": {
+  "talker": 1,
+  "it": "A quanto pare non tutti la pensano così.  Sembra che l'abbiano colpito con una freccia.",
+  "en_ascoltato": "Apparently, not everyone shares that viewpoint. Looks like he's been shot."
+ },
+ "10822:6:14:0:9": {
+  "talker": 3,
+  "it": "Come possiamo aiutarlo?",
+  "en_ascoltato": "How can we help him?"
+ },
+ "10822:6:14:0:6": {
+  "talker": 4,
+  "it": "Questo non spiega... Oh no, dev'essere il krrrshkuf!  La follia da ferita.  L'ho già visto una volta!",
+  "en_ascoltato": "that doesn't explain oh no it must be kershkoof wound madness i've seen it once before"
+ },
+ "10822:6:14:0:8": {
+  "talker": 4,
+  "it": "I Grrrlf hanno passato gli ultimi secoli a lottare per vincere la propria natura bestiale, ma una ferita grave o un dolore intenso possono accendere una furia primordiale che in un istante manda in frantumi l'autocontrollo.  È del tutto al di là del loro controllo, come cercare di non soffrire il solletico, solo che la perdita di freno di un Grrrlf non è affatto una cosa da ridere. ",
+  "en_ascoltato": "The Grolf have spent the last few centuries fighting to conquer their bestial nature. But a serious injury or intense pain can ignite a primal rage that shatters self-control in an instant. It's completely beyond their control, like trying not to be ticklish. Only the Grolf's loss of restraint is no laughing matter."
+ },
+ "10822:6:14:0:10": {
+  "talker": 4,
+  "it": "L'adrenalina peggiora la situazione.  In qualche modo dobbiamo calmarlo, dargli modo di riprendere il controllo.",
+  "en_ascoltato": "Adrenaline worsens the condition. Somehow we've got to calm him down, give him a chance to regain control."
+ },
+ "10822:6:14:0:1": {
+  "talker": 3,
+  "it": "Guardate là!  È una specie di bestia.",
+  "en_ascoltato": "Look there! It's a beast of some sort!"
+ },
+ "10822:6:14:0:2": {
+  "talker": 4,
+  "it": "Aspettate!  Non è un animale, è un Grrrlf!",
+  "en_ascoltato": "Wait! It's not an animal. It's a grulf."
+ },
+ "10822:6:14:0:3": {
+  "talker": 3,
+  "it": "(DUBIOUS)  A me sembra parecchio selvaggio.",
+  "en_ascoltato": "He looks pretty wild to me."
+ },
+ "10822:6:14:0:4": {
+  "talker": 4,
+  "it": "C'è qualcosa che non va.  I Grrrlf aborriscono la violenza.",
+  "en_ascoltato": "Something's wrong here. Girl, abhor violence."
+ },
+ "10823:3:14:5:3": {
+  "talker": 4,
+  "it": "Chissà se deve strizzarli prima di stirarli...",
+  "en_ascoltato": "Wonder if he has to ring them out before he presses them."
+ },
+ "10823:3:14:5:2": {
+  "talker": 1,
+  "it": "(DOOR SHUTS)  Faccende pressanti, eh?  Più probabile che debba stirare il suo fazzoletto.  Chissà quanti ne consuma in un giorno?",
+  "en_ascoltato": "Pressing business, eh? Pressing his handkerchief is more likely. Wonder how many of those things he goes through in a day."
+ },
+ "10823:3:14:5:1": {
+  "talker": 5,
+  "it": "Se non c'è altro, temo di dovervi chiedere di andarvene.  Certe faccende piuttosto pressanti... Porgete i miei omaggi a vostro padre, William.",
+  "en_ascoltato": "If there's nothing further, I'm afraid I must ask you to leave. Some rather pressing business. Pay my respects to your father, William."
+ },
+ "10823:4:14:1:3": {
+  "talker": 1,
+  "it": "Non esattamente, signore.  Sono il figlio minore di Lord Escobar.",
+  "en_ascoltato": "Not exactly, sir. I'm the youngest son of Lord Escobar."
+ },
+ "10823:4:14:1:4": {
+  "talker": 5,
+  "it": "Oh, sì, naturalmente.  Vi riconoscerei ovunque.  Benvenuto nella mia tenuta.",
+  "en_ascoltato": "Oh yes, of course. Know you anywhere, I would. Welcome to my estate."
+ },
+ "10823:4:14:6:1": {
+  "talker": 5,
+  "it": "Così siete tornato, giovane Escobar.  Cosa volete adesso?",
+  "en_ascoltato": "So you're back, young Escobar. What do you want now?"
+ },
+ "10823:4:14:6:2": {
+  "talker": 1,
+  "it": "Avevamo solo qualche altra domanda per voi, signore.",
+  "en_ascoltato": "We just had a few more questions for you, sir."
+ },
+ "10829:1:14:1:4": {
+  "talker": 6,
+  "it": "Oh, adesso facciamo le educate, eh, signorina?  No, non mi viene in mente nessun nome, ma le erbe con cui mi ha pagata erano buone.",
+  "en_ascoltato": "Ah, how gonna be civil now, are we, Missy? Ah, I can't think of a name. But the herbs he paid me was decent."
+ },
+ "10829:8:14:1:1": {
+  "talker": 3,
+  "it": "Ho sentito parlare di una cosa chiamata bacca intorpidente.  Che cos'è?",
+  "en_ascoltato": "I've heard tell of something called a nutberry. What is that?"
+ },
+ "10829:8:14:1:2": {
+  "talker": 6,
+  "it": "Le bacche intorpidenti, eh?  Be', questa è facile!  Le usavo sempre per fare le medicine, proprio così.  La bacca intorpidente non ha un buon sapore, ma se la mangi ti si addormenta la bocca, poi il petto, poi le braccia e le gambe.  Ti mette in pace anche la testa.  Fa venire il sonno facile e profondo.  La radice intorpidente non è così aspra sulla lingua, ma d'altra parte non funziona nemmeno tanto bene.",
+  "en_ascoltato": "nut berries is it? Well, that's an easy one. Used them all the time to make medicines I did. A nut berry don't taste so good, but if you eat it, your mouth gets numb, then your chest and your arms and legs. Set your mind at rest too. Make sleep come easy and deep. The nut ruts not so sharp on the tongue, but then again, it don't work so well neither."
+ },
+ "10829:1:0:1:2": {
+  "talker": 4,
+  "it": "(FLUSTERED) Non se la mettete in questi termini.",
+  "en_ascoltato": "Well, when you put it that way..."
+ },
+ "10829:1:14:1:3": {
+  "talker": 4,
+  "it": "Vi ricordate il nome del nobile?",
+  "en_ascoltato": "Do you remember the noble's name?"
+ },
+ "10833:8:14:6:1": {
+  "talker": 1,
+  "it": "Siete arrivate sane e salve ad Aspreza.  Bene.",
+  "en_ascoltato": "You made it safely to Espreza. That's good."
+ },
+ "10833:4:14:4:2": {
+  "talker": 7,
+  "it": "Grazie, figliola.  Ogni dono offerto liberamente è una benedizione.  Partiremo subito per Aspreza.  Prego che non sia troppo tardi.",
+  "en_ascoltato": "Thank you, child. Any gift freely given is a blessing. We will set out for Espreza immediately. I pray we are not too late."
+ },
+ "10833:8:14:6:2": {
+  "talker": 7,
+  "it": "(SADLY) Sì, siamo salve, anche se stremate fino al midollo.  Purtroppo il nostro lungo viaggio è stato vano.  Siamo arrivate troppo tardi per fare molto più che prenderci cura delle anime dei defunti, che Senaedrin dia riposo alle loro spoglie mortali.",
+  "en_ascoltato": "Yes, we are safe, though weary through and through. Sadly, our long journey was in vain. We arrived too late to do much more than care for the souls of the departed. Sinadrin rest their mortal remains."
+ },
+ "10833:9:14:1:3": {
+  "talker": 7,
+  "it": "Oh, ma siete feriti.  Non permetterò che si dica che una del Circolo di Senaedrin non ha avuto la forza di guarire chi l'ha salvata.",
+  "en_ascoltato": "Oh, but you are wounded. I would not have it said that one of Sanadrin's circle did not have the strength to heal those who rescued her."
+ },
+ "10833:9:14:1:4": {
+  "talker": 1,
+  "it": "Grazie, Venerata Sorella.  Vi saremmo grati.",
+  "en_ascoltato": "Thank you, revered sister. We would be grateful."
+ },
+ "10833:9:14:7:1": {
+  "talker": 1,
+  "it": "Come procede il vostro viaggio, venerata sorella?",
+  "en_ascoltato": "How fair is your journey, revered sister?"
+ },
+ "10833:9:14:7:2": {
+  "talker": 7,
+  "it": "Viaggiamo più in fretta che possiamo.",
+  "en_ascoltato": "We travel as quickly as we can."
+ },
+ "10833:8:14:5:2": {
+  "talker": 7,
+  "it": "Sì, in gran parte grazie a voi.  Siamo arrivate giusto in tempo per salvare la vita a molte persone.",
+  "en_ascoltato": "Yes, much thanks to you. We arrived just in time to save the lives of many people."
+ },
+ "10833:7:14:1:2": {
+  "talker": 1,
+  "it": "Che succede?  State bene?",
+  "en_ascoltato": "What's the matter? Are you alright?"
+ },
+ "10833:7:14:1:3": {
+  "talker": 7,
+  "it": "Sto... bene.  Solo che non mi aspettavo... Hai superato la peste.  Ne avverto l'ombra dentro di te.",
+  "en_ascoltato": "I'm...fine. I just did not expect... You've survived the pox. I can sense its shadow within you."
+ },
+ "10833:7:14:1:4": {
+  "talker": 1,
+  "it": "Sì, ma ho avuto fortuna.  Le vostre sorelle mi hanno curato quando era ancora all'inizio.  Mio fratello maggiore non ha avuto la stessa fortuna.",
+  "en_ascoltato": "Yes, but I was lucky. Your sisters healed me while it was still in its early stage. My eldest brother was not as fortunate."
+ },
+ "10833:7:14:1:5": {
+  "talker": 7,
+  "it": "Mi dispiace.  Possa il tuo ricordo di lui vivere nell'amore di Senaedrin.",
+  "en_ascoltato": "I am sorry. May your memory of him live on in Sinadrin's love."
+ },
+ "10833:8:14:5:1": {
+  "talker": 1,
+  "it": "Sono felice di vedere voi e le Sorelle al sicuro ad Aspreza.  State bene?",
+  "en_ascoltato": "I am happy to see you and the sisters safe in Espreza. You are well?"
+ },
+ "10841:6:14:5:2": {
+  "talker": 8,
+  "it": "Avete tutta la mia attenzione.",
+  "en_ascoltato": "You have my undivided attention."
+ },
+ "10841:6:14:7:1": {
+  "talker": 8,
+  "it": "Mi dispiace, ma come vedete sono stato troppo occupato a rimettere in ordine per fare ordinazioni.  Forse fra qualche giorno...",
+  "en_ascoltato": "I'm sorry, but as you can see, I've been too busy cleaning up to put in any orders. Perhaps in a few days."
+ },
+ "10841:6:14:8:2": {
+  "talker": 4,
+  "it": "Be', ci sarebbe la questione di un po' di tè Chailan...",
+  "en_ascoltato": "Well, there was the matter of some Chalin tea."
+ },
+ "10841:6:14:8:3": {
+  "talker": 8,
+  "it": "È arrivato, e naturalmente vi rimborserò per intero.  Vediamo cos'altro posso darvi... (PAUSE) Ah, ecco una curiosità, una polvere dai presunti poteri magici.  Non so nulla della sua natura né della sua origine, solo che la donna che me l'ha data mi ha detto che avrei capito io quando passarla ad altri.  Credo che, fra tutti gli oggetti della mia bottega, sia questo quello che vi servirà meglio.",
+  "en_ascoltato": "It has arrived, and naturally, I will give you a full refund. Let me see what else I can give you. Ah, here is a curiosity, a powder of reputed magic powers. I know nothing of its nature or origins, just that the woman who gave it to me said I would know when to pass it along. I think that of all the objects in my shop, this is the one that will serve you best."
+ },
+ "10841:6:14:4:3": {
+  "talker": 8,
+  "it": "(EXPANSIVELY) Possano le offerte della mia umile bottega deliziare i vostri occhi e solleticare le vostre narici.",
+  "en_ascoltato": "May the offerings of my humble shop serve to delight your eyes and tickle your nostrils."
+ },
+ "10841:6:14:4:4": {
+  "talker": 1,
+  "it": "Quello è zafferano antarano?  E questi tappeti vengono da Januli, non è vero?  Vendete una varietà di merci notevole.",
+  "en_ascoltato": "Is that Antaran saffron? And these rugs, they are from Januli, are they not? You sell an impressive variety of goods."
+ },
+ "10841:6:14:8:1": {
+  "talker": 8,
+  "it": "Oh, miei cari amici e benefattori!  Sono sopraffatto!  Un tale gesto di bontà verso uno sconosciuto!  Come potrò mai ripagarvi?",
+  "en_ascoltato": "Oh, my dear friends and benefactors, I am overwhelmed. Such an act of kindness for a stranger. Whatever can I do to repay you?"
+ },
+ "10841:6:14:1:2": {
+  "talker": 25,
+  "it": "(INCOHERENT) Perché mai l'hanno fatto?  Io il denaro l'ho restituito!",
+  "en_ascoltato": "Why would they do this? I paid back the money!"
+ },
+ "10841:6:14:3:1": {
+  "talker": 8,
+  "it": "Benvenuti!  Non vi aspettavo di ritorno così presto.",
+  "en_ascoltato": "Welcome! I was not expecting you back so soon."
+ },
+ "10841:6:14:4:1": {
+  "talker": 8,
+  "it": "Saluti e omaggi!  Benvenuti all'Emporio Impareggiabile di Verazza!  Come posso servirvi?",
+  "en_ascoltato": "Greetings and salutations. Welcome to Verrazza's Peerless Imports. How may I help you?"
+ },
+ "10841:6:14:4:2": {
+  "talker": 1,
+  "it": "Oh, stiamo solo dando un'occhiata.",
+  "en_ascoltato": "Oh, we're just browsing."
+ },
+ "10841:6:14:4:5": {
+  "talker": 8,
+  "it": "E voi avete un occhio esperto, mio signore.  Concedetemi il piacere di presentarmi.  Sono Paolo Verazza, proprietario, direttore e garzone di questo esercizio.",
+  "en_ascoltato": "And you have a discerning eye, my lord. Allow me the pleasure of an introduction. I am Paolo Verrazza, the owner, manager, and stock boy of this establishment."
+ },
+ "10841:6:14:5:1": {
+  "talker": 1,
+  "it": "Buongiorno, Paolo.  Abbiamo notizie per voi.",
+  "en_ascoltato": "Good day, Paolo. We have news for you."
+ },
+ "10811:9:14:3:1": {
+  "talker": 30,
+  "it": "Bene.  Farò distribuire subito queste provviste.  Quando tornate, ringraziate Lokath da parte mia.",
+  "en_ascoltato": "Fine. I'll have these provisions distributed immediately. Tell Locat thanks on your return."
+ },
+ "10824:2:5:4:4": {
+  "talker": 23,
+  "it": "Ho detto qualcosa di divertente?",
+  "en_ascoltato": "Did I say something funny?"
+ },
+ "10824:2:5:4:2": {
+  "talker": 23,
+  "it": "(UNINTENTIONAL JOKE) Sì, Garvin.  Il tuo incantesimo ha funzionato per incanto.",
+  "en_ascoltato": "Yes, Garvin. Your enchantment worked like a charm."
+ },
+ "10824:2:5:3:1": {
+  "talker": 24,
+  "it": "Già di ritorno?  Sento ancora il pericolo nella foresta.  Forse dovreste riposare un po' e poi tornare al vostro compito.",
+  "en_ascoltato": "Back so soon? I still sense danger in the forest. Perhaps you should rest a bit and then return to the task at hand."
+ },
+ "10824:2:5:4:1": {
+  "talker": 26,
+  "it": "Oh, sono felice di vedervi tutti e due!  Siete illesi?",
+  "en_ascoltato": "Oh, I am glad to see you both. Are you unharmed?"
+ },
+ "10813:3:14:1:3": {
+  "talker": 52,
+  "it": "(MUSING) Ormai è fatta... ho vinto.  Perché no?  (TO PARTY) L'Imperatore non significava nulla per me, era solo un mezzo per raggiungere un fine.  Io volevo colpire le Ombre!  Dicevano che avrei fallito, che era impossibile.  Mi hanno umiliato!  Ma gliel'ho fatta vedere io.  Li ho battuti al loro stesso gioco.",
+  "en_ascoltato": "The deed is done. I've won. Why not? The Emperor was nothing to me. Merely a means to an end. I was after the shadows. They'd said I'd fail. That it couldn't be done. They embarrassed me, but I showed them. I beat them at their own game."
+ },
+ "10813:2:14:2:1": {
+  "talker": 14,
+  "it": "(SARCASTIC) Le mie più sentite scuse, ma proprio non posso permettervi di andarvene di qui.",
+  "en_ascoltato": "My deepest apologies, but I really can't permit you to leave here."
+ },
+ "10813:2:14:2:2": {
+  "talker": 4,
+  "it": "(MAJOR EDGE) Che buffo... Io la penso allo stesso modo su di voi.",
+  "en_ascoltato": "How amusing. I feel the same way about you."
+ },
+ "10813:2:14:3:1": {
+  "talker": 52,
+  "it": "(DYING) Meglio la morte per mano vostra che per mano delle Ombre...",
+  "en_ascoltato": "Better death from your hand, than the shadows."
+ },
+ "10814:2:14:1:1": {
+  "talker": 50,
+  "it": "In che condizioni era il Consorte quando l'avete trovato?",
+  "en_ascoltato": "What was the consort's condition when you found him?"
+ },
+ "10814:1:14:1:2": {
+  "talker": 48,
+  "it": "Capitano...",
+  "en_ascoltato": "Captain!"
+ },
+ "10814:1:14:1:3": {
+  "talker": 50,
+  "it": "(INTERRUPTING)  Sono sollevato di vedervi in buona salute, Vostra Altezza, e sono molto interessato a sentire tutto ciò che potete dirmi sul vostro rapimento.  Ma prima credo sia prudente farvi visitare dal nostro mago di corte Colere.  Solo per pura formalità, s'intende.  Sono certo che capirete.",
+  "en_ascoltato": "I am relieved to see you well, your highness, and am most interested in hearing anything you can tell me about your abduction. But first, I think it prudent to have you examined by our court mage, Kulir. Just as a matter of form, of course. I'm sure you understand."
+ },
+ "10814:1:14:1:4": {
+  "talker": 48,
+  "it": "(SIGHS)  E sia.  Sono certo che Gazrim insisterebbe perché Mashu facesse lo stesso.  Prima ci togliamo il pensiero...",
+  "en_ascoltato": "Very well. I'm sure Garzrim would insist that Mahshu do the same. The sooner we get this over with,"
+ },
+ "10814:1:14:1:5": {
+  "talker": 50,
+  "it": "Dunque, credo che steste per rispondere ad alcune domande.",
+  "en_ascoltato": "Now then, I believe you were about to answer some questions."
+ },
+ "10814:2:14:1:2": {
+  "talker": 1,
+  "it": "Era immerso in un sonno magico o in una specie di incantamento.  Aren l'ha fatto rinvenire, poi siamo scappati di lì più in fretta che potevamo.",
+  "en_ascoltato": "He was in a magical sleep or enchantment of some sort. Aaron brought him too, then we got out of there as fast as we could."
+ },
+ "10814:2:14:1:3": {
+  "talker": 50,
+  "it": "Che comodo per voi che il Consorte fosse privo di sensi al momento del rapimento, e quindi non possa identificare i suoi rapitori.  Forse il vostro piano è andato storto e avete deciso di spacciarvi per i suoi salvatori per non farvi scoprire.",
+  "en_ascoltato": "How convenient for you that the consort was unconscious at the time of his abduction and so cannot identify his kidnappers. Perhaps your plan went awry and you decided to pose as his rescuers to avoid detection."
+ },
+ "10814:3:14:1:3": {
+  "talker": 50,
+  "it": "Oh, ne sono certo... in un modo o nell'altro.",
+  "en_ascoltato": "Oh, I'm sure you will, one way or another."
+ },
+ "10814:1:14:1:1": {
+  "talker": 50,
+  "it": "A quanto pare conoscete già la risposta a questa domanda, Mastro Escobar.  Forse non vi dispiacerà rispondere ad alcune delle mie.",
+  "en_ascoltato": "Apparently you already know the answer to that question, Master Escobar. Perhaps you wouldn't mind answering some of my own."
+ },
+ "10814:2:14:1:4": {
+  "talker": 3,
+  "it": "Non è andata affatto così!",
+  "en_ascoltato": "It was nothing like that."
+ },
+ "10814:3:14:1:2": {
+  "talker": 1,
+  "it": "Intendiamo collaborare pienamente con voi, Capitano.",
+  "en_ascoltato": "We intend to fully cooperate with you, Captain."
+ },
+ "10814:3:14:1:1": {
+  "talker": 50,
+  "it": "(MUSING)  Oppure la cospirazione potrebbe essere più profonda.  Voi potreste essere solo la punta dell'iceberg.  Tante possibilità, tante domande.  E io intendo ottenere delle risposte.",
+  "en_ascoltato": "Or the conspiracy could run deeper. You could just be the tip of the iceberg. So many possibilities. So many questions. And I intend to get some answers."
+ },
+ "10843:1:0:1:2": {
+  "talker": 34,
+  "it": "La Fair Current non esiste più.  Perciò, se ammettessi di essere davvero Poul, primo ufficiale della Fair Current, ammetterei anche la mia stessa inesistenza.  E questo, signore, mi rifiuto categoricamente di farlo prima dell'ora di chiusura.",
+  "en_ascoltato": "The fair current is no more. Therefore, if I concur that I am indeed Pole, first mate of the fair current, I will be acknowledging my own non-existence as well. And that, sir, I absolutely refuse to do before closing time."
+ },
+ "10843:1:14:4:1": {
+  "talker": 1,
+  "it": "Non ti ricordi di me?  Sono William Escobar.",
+  "en_ascoltato": "Don't you remember me? I'm William Escobar."
+ },
+ "10843:1:14:4:2": {
+  "talker": 34,
+  "it": "No, non mi ricordo di te.  Per ricordarmi di tutta la gente insignificante che incontro nei miei viaggi, dovrei prima dimenticare un gran numero di cose importanti, per farle spazio nel cervello.",
+  "en_ascoltato": "No, I do not remember you. In order to remember all the inconsequential people I meet on my travels, I should first have to forget a great many important things to make room in my brain."
+ },
+ "10843:1:14:5:1": {
+  "talker": 1,
+  "it": "Non sei più cordiale come una volta.",
+  "en_ascoltato": "You're not as friendly as you used to be."
+ },
+ "10843:1:14:5:2": {
+  "talker": 34,
+  "it": "Allora probabilmente non sono più ubriaco come una volta.",
+  "en_ascoltato": "Then I'm probably not as drunk as I used to be."
+ },
+ "10843:5:14:1:2": {
+  "talker": 34,
+  "it": "Tu offri la birra, io offro la storia.",
+  "en_ascoltato": "You supply the ale, I'll supply the tale."
+ },
+ "10843:1:14:3:2": {
+  "talker": 34,
+  "it": "Ma guarda, se non è William Escobar!  Siediti, amico mio, siediti.",
+  "en_ascoltato": "Thank you kindly. Why, if it isn't William Escobar. Sit down, my friend, sit down."
+ },
+ "10843:1:14:3:1": {
+  "talker": 1,
+  "it": "Tieni, Poul, bevi qualcosa, offriamo noi.",
+  "en_ascoltato": "Here, Paul, have a drink on us."
+ }
+}

@@ -6,7 +6,10 @@ Contenuto della patch (cartella ITA):
 - i caratteri del gioco con le lettere accentate (à è é ì ò ù);
 - le didascalie e le pagine-titolo dei filmati (prologo, capitoli, epilogo);
 - i pulsanti e le scritte grafiche dell'interfaccia (menu, opzioni,
-  salvataggi, bussola, targhette, riconoscimenti).
+  salvataggi, bussola, targhette, riconoscimenti);
+- dalla versione 1.2, il parlato in italiano: tutte le battute dei
+  personaggi e del narratore durante il gioco (archivio ITA\RESOURCE.AUD e
+  mappe ITA\*.MAP) e le voci dei filmati, con musica ed effetti originali.
 
 La patch non modifica i file originali del gioco: aggiunge la cartella ITA e
 cambia alcune righe di RESOURCE.WIN (l'originale viene salvato in RESOURCE.ENG).
@@ -57,6 +60,18 @@ DISINSTALLAZIONE
 Windows: DISINST.BAT [cartella del gioco]   -   Linux: ./disinst.sh cartella
 Ripristina RESOURCE.WIN e l'eventuale ANTARAR.EXE originale. Poi puoi
 cancellare la cartella ITA e i file della patch.
+
+VOCI ITALIANE (versione 1.2)
+Le voci italiane sono sintetiche: sono state generate al computer con il
+modello XTTS-v2 di Coqui (licenza Coqui Public Model License, solo uso non
+commerciale) e non imitano le voci degli attori originali. Ogni personaggio ha
+una voce propria e ogni battuta e' stata ricontrollata con un trascrittore
+automatico. Con la patch installata il gioco legge il parlato dal disco fisso
+(cartella ITA) invece che dal CD; il CD serve ancora per tutto il resto.
+Spazio richiesto: circa 500 MB per la cartella ITA.
+Per tornare alle voci inglesi tenendo i testi italiani, togli da RESOURCE.WIN
+le righe "map=" e "resAud=" e rimetti "resAud=CD:\" (puoi copiarla da
+RESOURCE.ENG).
 
 NOTE
 - I messaggi che si riferiscono a un personaggio usano la desinenza maschile o
