@@ -6,10 +6,11 @@ sys.path.insert(0, os.path.dirname(__file__))
 import xtts_fix
 from tts_it import synth, pieces, SR_TTS
 from asr_check import transcribe, diff
-from vmdaudio import VMD, decode, replace
+from vmdaudio import VMD, decode, replace, info, insert_holds
 from TTS.api import TTS
 V = json.load(open('audio/voices.json')); NARR = ['Baldur Sanjin', 0]
 OVR = json.load(open('audio/movoverride.json'))  # speaker fixes from story context
+TXT = json.load(open('audio/movtext.json'))      # spoken-text fixes (drop-cap letters)
 os.makedirs('audio/movdub', exist_ok=True)
 tts = TTS("tts_models/multilingual/multi-dataset/xtts_v2").to("cuda")
 
@@ -22,15 +23,30 @@ def strip_interj(it):
     while i < len(ws) - 1 and interj(ws[i]): i += 1
     out = ' '.join(ws[i:]); return (('"' + out.lstrip('"')) if it.startswith('"') and not out.startswith('"') else out)
 
-def render(text, voice, shift, rate, speed=1.0):
+def render(text, voice, shift, rate):
     exp = ' '.join(c for c, _ in pieces(text)); best = None
     for temp in (0.65, 0.55, 0.75):
-        w = synth(tts, text, [voice, shift], temperature=temp, speed=speed)
+        w = synth(tts, text, [voice, shift], temperature=temp)
         w = librosa.resample(w, orig_sr=SR_TTS, target_sr=rate)
         heard = transcribe(librosa.resample(w, orig_sr=rate, target_sr=16000)); d, wer = diff(exp, heard)
         if best is None or wer < best[0]: best = (wer, w, heard)
         if wer <= 0.05: break
     return best
+
+def splice(x, holds, slc, rate):
+    """insert holds[hb]*slc samples after block hb: the sound just before is repeated, with 40 ms cross-fades"""
+    xf = int(0.04 * rate); up = np.linspace(0, 1, xf, dtype=np.float32); out = []; pos = 0
+    x = x.astype(np.float32).copy()
+    for hb in sorted(holds):
+        cut = (hb + 1) * slc; n = holds[hb] * slc
+        src = x[max(0, cut - max(n + 2 * xf, int(rate * 1.5))):cut]
+        fill = np.resize(src, n + 2 * xf).astype(np.float32)
+        seg = x[pos:cut].copy()
+        seg[-xf:] = seg[-xf:] * (1 - up) + fill[:xf] * up             # fade into the repeated sound
+        nxt = x[cut:cut + xf]; m = len(nxt)
+        x[cut:cut + m] = fill[n + xf:n + xf + m] * (1 - up[:m]) + nxt * up[:m]   # and back into the movie
+        out += [seg, fill[xf:n + xf]]; pos = cut
+    out.append(x[pos:]); return np.concatenate(out)
 
 def rms(a): return float(np.sqrt(np.mean(a ** 2))) if len(a) else 0.0
 
@@ -42,13 +58,14 @@ for n in sys.argv[1:]:
     caps.sort(key=lambda c: c['s']); M = []
     for c in caps:
         if M and M[-1]['it'] == c['it'] and c['s'] <= M[-1]['e'] + 0.5:
-            M[-1]['e'] = max(M[-1]['e'], c['e']); continue
+            M[-1]['e'] = max(M[-1]['e'], c['e']); M[-1]['t1'] = max(M[-1]['t1'], c['t1']); continue
         M.append(dict(c))
     lines = []
     for c in M:
         it = c['it'].replace('\n', ' ').replace('--', ', ').strip()
         if c.get('keep') and it and it[0].islower() and c['spoken']:
             it = c['spoken'].strip()[0].upper() + it          # drop-cap letter (same as the English one)
+        it = TXT.get(f"{n}:{c['id']}", it)
         if is_noise(it): continue
         it = strip_interj(it)
         narr = '"' not in it
@@ -56,42 +73,44 @@ for n in sys.argv[1:]:
         else:
             near = [k for k, s in c.get('near', []) if k != '99'] or ['1']
             who = OVR.get(f"{n}:{c['id']}", near[0]); voice = V[who]
-        lines.append(dict(id=c['id'], it=it, s=c['s'], e=c['e'], who=who, voice=voice))
+        lines.append(dict(id=c['id'], it=it, s=c['s'], e=c['e'], t1=c['t1'], who=who, voice=voice))
     # synthesize
     for L in lines:
         wer, w, heard = render(L['it'], L['voice'][0], L['voice'][1], rate)
         seg = voc[int(L['s'] * rate):int(L['e'] * rate)]
         L['w'] = w * (rms(seg[np.abs(seg) > 0.02]) or 0.1) / max(1e-4, rms(w[np.abs(w) > 0.02]))
         L.update(wer=round(wer, 3), heard=heard)
-    # placement: start at original time, never overlap the next line; speed up (max 1.25x) or delay if needed
-    out_voc = np.zeros_like(voc); keep = np.ones_like(voc); t_free = 0.0
+    # placement at natural speed. When an Italian line is longer than the original one, the movie WAITS for it:
+    # the picture (with its caption) is held still for whole blocks, music and effects are extended meanwhile.
+    v = VMD(open(f'v10/pkg/ITA/{n}.VMD', 'rb').read()); orig, _ = decode(v); assert len(orig) == len(voc)
+    freq, slc, _, _ = info(v); d = slc / rate; T = len(voc) / rate; nb = v.nblocks
+    holds = {}; off = 0.0; t_free = 0.0; keep = np.ones_like(voc)
     for i, L in enumerate(lines):
-        nxt = lines[i + 1]['s'] if i + 1 < len(lines) else len(voc) / rate
-        avail0 = nxt - L['s'] - 0.1; w = L['w']; dur = len(w) / rate
-        # natural speed always: if the line is longer than its slot, start it a little earlier (up to 0.8 s, only
-        # into silence already free) and let it end later; the following lines shift accordingly
-        start = max(L['s'], t_free + 0.12)
-        if dur > avail0: start = max(t_free + 0.12, L['s'] - min(0.8, dur - avail0))
-        if start + dur > nxt - 0.1 + 0.3:   # would lag: let the synthesizer speak at most 10% faster
-            f = min(1.10, dur / max(0.3, nxt - 0.1 - start))
-            wer2, w2, heard2 = render(L['it'], L['voice'][0], L['voice'][1], rate, speed=f)
-            if wer2 <= L['wer'] + 0.05 and len(w2) < len(w):
-                w = w2 * (rms(w[np.abs(w) > 0.02]) / max(1e-4, rms(w2[np.abs(w2) > 0.02]))); dur = len(w) / rate
-                L.update(wer=round(wer2, 3), heard=heard2, speed=round(f, 2))
-        if start + dur > len(voc) / rate - 0.1: start = max(t_free + 0.05, len(voc) / rate - 0.1 - dur)   # never cut at the end
-        L.update(start=round(start, 2), dur=round(dur, 2), late=round(start + dur - nxt, 2))
-        a = int(start * rate); b = min(len(voc), a + len(w)); out_voc[a:b] += w[:b - a]; t_free = start + dur
-        # mute the original voice for this caption
+        nxt = lines[i + 1]['s'] if i + 1 < len(lines) else T
+        dur = len(L['w']) / rate
+        start = max(L['s'] + off, t_free + 0.12)
+        lim = min(nxt - 0.12, max(L['t1'], L['e']) - 0.1) if i + 1 < len(lines) else T - 0.15
+        lim = max(lim, L['s'] + 0.3)
+        over = start + dur - (lim + off)
+        if over > 0.1:
+            hb = min(nb - 1, max(int(lim / d), max(holds) if holds else 0))
+            k = int(np.ceil((over + 0.1) / d)); holds[hb] = holds.get(hb, 0) + k; off += k * d
+        L.update(start=round(start, 2), dur=round(dur, 2), hold=round(over, 2) if over > 0.1 else 0)
+        t_free = start + dur
         m0, m1 = int((L['s'] - 0.05) * rate), int((L['e'] + 0.2) * rate); keep[max(0, m0):m1] = 0
     keep = np.convolve(keep, np.ones(int(rate * 0.03)) / int(rate * 0.03), mode='same')   # soft edges
-    mix = bg + voc * keep + out_voc
+    orig_mix = bg + voc * keep
+    base = splice(orig_mix, holds, slc, rate)
+    out_voc = np.zeros_like(base)
+    for L in lines:
+        a = int(L['start'] * rate); b = min(len(base), a + len(L['w'])); out_voc[a:b] += L['w'][:b - a]
+    mix = base + out_voc
     peak = np.abs(mix).max()
     if peak > 0.99: mix *= 0.99 / peak
     sf.write(f'audio/movdub/{n}.wav', mix, rate)
     json.dump([{k: v for k, v in L.items() if k != 'w'} for L in lines], open(f'audio/movdub/{n}.json', 'w'), ensure_ascii=False, indent=1)
-    v = VMD(open(f'v10/pkg/ITA/{n}.VMD', 'rb').read()); orig, _ = decode(v)
-    assert len(orig) == len(mix)
-    replace(v, mix, f'game/ita/{n}.VMD')
+    v2 = insert_holds(v, holds)
+    replace(v2, mix, f'game/ita/{n}.VMD')
     chk, _ = decode(VMD(open(f'game/ita/{n}.VMD', 'rb').read()))
-    print(n, 'battute', len(lines), 'ritardo max', max([L['late'] for L in lines] + [0]), 'anticipate', sum(L['start'] < L['s'] - 0.05 for L in lines),
-          'wer>10%', sum(L['wer'] > 0.1 for L in lines), 'verifica', float(np.abs(chk - np.clip(np.round(mix * 128) / 128, -1, 127 / 128)).max()) < 0.01, flush=True)
+    print(n, 'battute', len(lines), 'pause', len(holds), 'secondi aggiunti', round(off, 1), 'di', round(T, 1),
+          'wer>10%', sum(L['wer'] > 0.1 for L in lines), 'verifica', len(chk) == len(mix) and float(np.abs(chk - np.clip(np.round(mix * 128) / 128, -1, 127 / 128)).max()) < 0.01, flush=True)

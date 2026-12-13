@@ -46,3 +46,19 @@ def replace(v, new, path):
             rec[6] = 1; p = u8[pos:pos + slc]
         pos += n * slc; blocks[bi][1][ci] = (bytes(rec), p)
     write(v, blocks, path)
+
+def insert_holds(v, holds):
+    """holds: {block: k}: after `block`, insert k audio-only blocks (the picture stays still for k*slice/freq s).
+    Returns a new VMD object (in memory)."""
+    import io, os, tempfile
+    tmpl = None
+    for r6, ch in v.blocks[1:]:
+        if all(rec[0] != 2 for rec, p in ch):
+            tmpl = (r6, [(bytes(rec[:6]) + bytes([1]) + bytes(rec[7:]) if rec[0] == 1 else bytes(16), b'') for rec, p in ch]); break
+    blocks = []
+    for bi, b in enumerate(v.blocks):
+        blocks.append(b)
+        for _ in range(holds.get(bi, 0)): blocks.append(tmpl)
+    hdr = bytearray(v.header); struct.pack_into('<H', hdr, 6, len(blocks))
+    v2 = VMD.__new__(VMD); v2.__dict__.update(v.__dict__); v2.header = hdr; v2.blocks = blocks; v2.nblocks = len(blocks)
+    return v2
