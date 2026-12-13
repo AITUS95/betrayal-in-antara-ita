@@ -20,7 +20,8 @@ Le voci sono sintetiche, generate con il modello [XTTS-v2 di Coqui](https://hugg
 Ogni personaggio ha una voce propria (56 timbri), scelta per sesso e altezza della voce originale;
 ogni battuta è stata ricontrollata con il trascrittore automatico Whisper e rigenerata se diversa dal testo.
 Nei filmati la voce inglese è stata separata dalla musica (Demucs) e sostituita da quella italiana,
-sincronizzata con le didascalie. Il parlato viene letto dal disco fisso (`ITA\RESOURCE.AUD`, circa 300 MB).
+sincronizzata con le didascalie: dalla v1.2.1, se la frase italiana è più lunga, l'immagine resta ferma
+finché la voce non ha finito, senza accelerare il parlato. Il parlato viene letto dal disco fisso (`ITA\RESOURCE.AUD`, circa 300 MB).
 
 I nomi propri di persone e luoghi non sono tradotti. I salvataggi esistenti restano compatibili.
 

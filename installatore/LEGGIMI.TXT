@@ -72,6 +72,9 @@ Spazio richiesto: circa 500 MB per la cartella ITA.
 Per tornare alle voci inglesi tenendo i testi italiani, togli da RESOURCE.WIN
 le righe "map=" e "resAud=" e rimetti "resAud=CD:\" (puoi copiarla da
 RESOURCE.ENG).
+Nei filmati, quando la frase italiana e' piu' lunga di quella inglese,
+l'immagine resta ferma sulla didascalia finche' la voce non ha finito
+(versione 1.2.1).
 
 NOTE
 - I messaggi che si riferiscono a un personaggio usano la desinenza maschile o
